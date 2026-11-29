@@ -1,305 +1,4 @@
 {
-  "2026-11-21": [
-    {
-      "title": "Consumo estancado, compras y más competencia",
-      "summary": "El sector supermercadista argentino enfrenta una transformación estructural impulsada por consumo débil, cambios en patrones de compra y presión por rentabilidad. Esta reconfiguración impacta directam",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Fábricas en ROJO, góndolas con OPTIMISMO: qué pasa con la ECONOMÍA real",
-      "summary": "El INDEC reporta divergencia crítica en confianza empresarial argentina: manufactura cae -20% en octubre mientras retail (supermercados y mayoristas) muestra optimismo marginal (+0,4%). Para la indust",
-      "companies": [],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Norte lidera participação de bebidas alcoólicas nos mercados autônomos",
-      "summary": "En los mercados autónomos del norte de Brasil, las bebidas alcohólicas representan el 45,1% de las unidades entre los 20 productos más vendidos, más que el doble que en la región Sur (21,8%). Este dat",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Bebidas en Colombia: las tendencias de consumo que marcarán el 2027 - Diario del Cauca",
-      "summary": "El artículo analiza las tendencias de consumo de bebidas en Colombia proyectadas para 2027, incluyendo cambios en preferencias de categorías, comportamientos del consumidor y oportunidades de mercado.",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Daiwa cuts China Resources Beer target price to HK$27 on weaker demand outlook",
-      "summary": "Daiwa redujo el precio objetivo de China Resources Beer a HK$27 ante perspectivas de demanda más débil en el mercado chino. El broker mantiene calificación de Compra pero advierte que la recuperación ",
-      "companies": [
-        "China Resources Snow Breweries"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Distribution: Spacemilk Lifts Off In Sprouts, Pepsi Reloads With Hyatt",
-      "summary": "Spacemilk, polvo proteico a base de levadura sin suero, ingresa a distribución minorista a través de Sprouts, marcando su debut en retail. Simultáneamente, Once Upon A Coconut expande su presencia en ",
-      "companies": [
-        "PepsiCo",
-        "Walmart"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Booze News Weekly Roundup: Pause Continues at Jim Beam Facility, Global Wine Output Remains at Record Low, and More",
-      "summary": "Jim Beam mantiene pausa de producción en su planta principal, mientras la producción global de vino proyecta nuevamente niveles históricamente bajos para 2026. Estos movimientos impactan la oferta de ",
-      "companies": [
-        "Beam Suntory"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "No more Red Bull or Monster for NJ teens? New bill could ban sales to kids under 16 - New Jersey 101.5",
-      "summary": "Nueva Jersey estudia legislación para prohibir la venta de bebidas energizantes a menores de 16 años, afectando marcas como Red Bull y Monster. Esta iniciativa regulatoria refleja presión creciente en",
-      "companies": [
-        "Red Bull"
-      ],
-      "segments": [
-        "financial_results",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "W.L. Weller grew 78.1% in tracked U.S. retail channels",
-      "summary": "W.L. Weller, marca de whiskey premium de Sazerac, registró un crecimiento del 78.1% en canales minoristas rastreados de EE.UU. durante 2025, alcanzando 325,000 cajas de nueve litros según datos de Cir",
-      "companies": [
-        "Sazerac Company"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Costco Launches Kirkland Signature Prebiotic Soda: Flavors and Shopper Reactions Inside - Yahoo",
-      "summary": "Costco lanzó Kirkland Signature Prebiotic Soda, su marca propia de bebidas funcionales con prebióticos. Este movimiento refleja la estrategia de los grandes retailers de capturar la creciente demanda ",
-      "companies": [
-        "Poppi",
-        "Costco"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Enotria: Importer to take charge of Constellation Brands’ Craft Spirits portfolio - Harpers Wine & Spirit",
-      "summary": "Enotria, importador especializado, asumirá la gestión del portafolio de bebidas espirituosas artesanales de Constellation Brands. Este cambio de distribución refleja una estrategia de Constellation de",
-      "companies": [
-        "Constellation Brands"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "PepsiCo India's beverage head backs sugar-linked tax on drinks | 'Industry and govt should work together' | Inshorts - Inshorts",
-      "summary": "El jefe de bebidas de PepsiCo India respalda un impuesto vinculado al contenido de azúcar en bebidas y aboga por colaboración entre la industria y el gobierno. Esta posición refleja una estrategia cor",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Pernod Ricard shareholders approve a flexible dividend with a cash-or-stock option",
-      "summary": "Pernod Ricard aprobó un dividendo flexible de €2,35 por acción que permite a accionistas elegir entre efectivo o nuevas acciones, generando potencialmente 9,73 millones de acciones adicionales. Esta e",
-      "companies": [
-        "Pernod Ricard"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Why relaxation could be the next functional beverage frontier",
-      "summary": "El mercado de bebidas funcionales evoluciona hacia productos de relajación y bienestar mental, desplazando el foco histórico en energía y rendimiento. Retailers como Walmart crean categorías dedicadas",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "What happens to Stonegate pubs if Heineken buys them? Tenants, staff and the beer tie explained - Nacionale",
-      "summary": "Heineken evalúa la adquisición de Stonegate, la segunda cadena de pubs más grande del Reino Unido con ~4,400 establecimientos. La operación implicaría cambios en la estructura de suministro de cerveza",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Brown-Forman to ‘relaunch’ Diplomático Rum with global marketing campaign – video - Global Drinks Intel",
-      "summary": "Brown-Forman relanza globalmente su marca Diplomático Rum con una nueva campaña de marketing internacional. Esta iniciativa refleja la estrategia de los grandes conglomerados de bebidas alcohólicas de",
-      "companies": [
-        "Brown-Forman"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "marketing_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. tariffs cut Italian wine exports 6.2% in the first half of 2026",
-      "summary": "Los aranceles estadounidenses redujeron las exportaciones de vino italiano en 6.2% durante el primer semestre de 2026, con caídas más agresivas en EE.UU. (-14.1%, €849M). Italia está diversificando ha",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Costco’s new Kirkland soda packs 6 grams of fiber into every can (watch out Olipop) - NewsBreak: Local News & Alerts",
-      "summary": "Costco lanzó una bebida de marca propia Kirkland con 6 gramos de fibra por lata, posicionándose directamente contra competidores como Olipop en el segmento de bebidas funcionales de alto crecimiento. ",
-      "companies": [
-        "Olipop",
-        "Costco"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "World wine trade group adopted Stellenbosch Principles for sustainable winegrowing",
-      "summary": "Un grupo comercial mundial de vino adoptó los Principios de Stellenbosch para la viticultura sostenible, estableciendo directrices voluntarias que promueven prácticas ambientales sin crear barreras re",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Direct sales propel China’s listed wine producers back to growth in 2026",
-      "summary": "Productores de vino chinos cotizados en bolsa registraron crecimiento acelerado en 2026 impulsado por ventas directas, con un incremento de 79.47% en el primer trimestre y generando más del 60% del au",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Spirits sales in Britain’s pubs fell 23.5% in early November",
-      "summary": "Las ventas de bebidas alcohólicas en pubs británicos cayeron 23,5% en noviembre temprano, según NielsenIQ, impulsadas por caída en consumo de spirits, vino y cerveza. La contracción refleja prudencia ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Bero expands non-alcoholic beer range with limited-edition Big Apple Shandy | FoodBev Media",
-      "summary": "Bero, marca premium de cerveza sin alcohol, lanza Big Apple Shandy, una edición limitada estacional en EE.UU. a partir del 19 de noviembre. La expansión de su línea Shandy responde a la creciente dema",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "marketing_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "IFF launches AI-powered tool for food and beverage concept development | FoodBev Media",
-      "summary": "IFF lanzó Concept Muse, una plataforma impulsada por IA que asiste a fabricantes de bebidas en la identificación de oportunidades de mercado y desarrollo de nuevos productos. La herramienta integra da",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "South African researchers propose a three-tier beer tax that could cut pure alcohol consumption from beer by 14.3%",
-      "summary": "Investigadores sudafricanos proponen un sistema tributario escalonado para cerveza según contenido alcohólico (bandas de 3.5% y 4.5%) que reduciría el consumo de alcohol puro en un 14.3%. El modelo as",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Germany plans a 20% increase in its federal spirits tax for 2027",
-      "summary": "Alemania planea aumentar su impuesto federal a bebidas espirituosas un 20% a partir de 2027. La medida, incluida en el proyecto de presupuesto, exempta al espumante tras revisión parlamentaria, mientr",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Australia’s alcohol consumption fell 2% in early 2026, a steeper drop than the global market",
-      "summary": "El consumo de alcohol en Australia cayó 2% en el primer semestre de 2026, superando la contracción global. Los RTDs (ready-to-drink) fueron la categoría resiliente evitando pérdidas de volumen, mientr",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Spain’s wine export revenue fell 6% to €2 billion in the first nine months of 2026",
-      "summary": "Las exportaciones de vino español cayeron 6% a €2.000 millones en los primeros nueve meses de 2026, alcanzando el nivel más bajo desde 2020. La contracción fue impulsada por debilidad en envíos de vin",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Stonegate agrees £300m sale of 300 pubs to Heineken, reports claim",
-      "summary": "Heineken acuerda la compra de 300 pubs de Stonegate por £300 millones, con cierre previsto para noviembre. La transacción reduce la cartera de Stonegate a 4,000 locales e incluye propiedades de alto v",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    }
-  ],
   "2026-11-22": [
     {
       "title": "Consumo estancado, compras y más competencia",
@@ -2572,6 +2271,275 @@
         "consumer_market_trends"
       ],
       "region": "Regional"
+    }
+  ],
+  "2026-11-29": [
+    {
+      "title": "Resultados e Receita de Embotelladora Andina S.A. Sponsored ADR Pfd Class B – BCS:AKOB_CL0 - TradingView",
+      "summary": "Embotelladora Andina reportó resultados financieros como emisora de ADR en el mercado norteamericano. La compañía es uno de los mayores embotelladoras de Coca-Cola en Sudamérica, con operaciones críti",
+      "companies": [
+        "Embotelladora Andina",
+        "Coca-Cola Andina"
+      ],
+      "segments": [
+        "distribution_execution",
+        "financial_results"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "CCU aplaza la ampliación de su mayor planta en Argentina por la debilidad del consumo - Vinetur",
+      "summary": "CCU postergó la expansión de su principal planta en Argentina ante la contracción del consumo local. La decisión refleja la debilidad de la demanda en el mercado de bebidas argentino, afectando los pl",
+      "companies": [
+        "CCU",
+        "CCU"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Restaurantes estrelados criam coquetéis sem álcool para acompanhar seus pratos",
+      "summary": "Restaurantes de alta cocina con estrellas Michelin están desarrollando cócteles sin alcohol como acompañamiento para sus menús degustación. Esta tendencia refleja la creciente demanda por opciones pre",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Laurent-Perrier Reports a 10.2% Drop in First-Half Operating Profit",
+      "summary": "Laurent-Perrier, productor de champagne francés, registró una caída del 10,2% en su ganancia operativa del primer semestre, a pesar de un crecimiento del 4% en ventas de champagne. La mezcla de produc",
+      "companies": [
+        "Nestle Waters"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Sazerac’s Purchase of Full Sail Ends Brewing at the Oregon Craft Brewery",
+      "summary": "Sazerac adquirió Full Sail, una cervecería artesanal de Oregón, con planes de convertir la instalación de Hood River en centro de producción de bebidas listas para consumir (RTD). Este movimiento refl",
+      "companies": [
+        "Sazerac Company"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Jim Beam Extends Its Distilling Pause at a Historic Kentucky Site Into 2027",
+      "summary": "Jim Beam extiende la pausa de destilación en su sitio histórico de Clermont, Kentucky hasta 2027 debido a trabajos de infraestructura. Esta decisión de uno de los mayores productores de bourbon del mu",
+      "companies": [
+        "Beam Suntory"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Sazerac Builds a 44% Stake in German Distiller Berentzen",
+      "summary": "Sazerac, grupo estadounidense de bebidas alcohólicas, incrementó su oferta de adquisición en Berentzen (destilería alemana) a 64 millones de euros, alcanzando una participación del 44% con respaldo de",
+      "companies": [
+        "Sazerac Company"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. proposal would raise tariffs on most European wines and spirits to 15%, exempting Champagne and Irish whiskey",
+      "summary": "Estados Unidos propone aumentar aranceles a vinos y destilados europeos del 15%, excluyendo Champagne y whiskey irlandés. Esta medida afectaría directamente a Prosecco y Cava, competidores directos en",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "More Than 11,000 South Korean Bar Owners Urge Lawmakers to Keep a Draft Beer Tax Break",
+      "summary": "Más de 11.000 dueños de bares de Corea del Sur presionan a legisladores para mantener una reducción fiscal del 20% en cerveza de barril que vence a fin de año. Los distribuidores advierten que la expi",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Americans Buy More Canned Cocktails Despite a Drop in Drinking",
+      "summary": "Los cócteles listos para beber en lata representan ahora el 10% de las ventas de bebidas alcohólicas en EE.UU. por volumen, duplicando su participación desde 2019 (4%). Este crecimiento ocurre en un c",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombia’s Tax Plan Could Raise Beer Prices by Nearly 50%, Shopkeepers Warn",
+      "summary": "El gobierno colombiano considera un aumento tributario que podría elevar los precios de cerveza hasta 50%, según alertas de comerciantes locales. Las tiendas de barrio representan 92% de las ventas de",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Constellation Brands stock falls but remains a strong value with top beer brands and rising dividends. - Pluang",
+      "summary": "Constellation Brands mantiene su posición de valor estratégico a pesar de caídas puntuales en cotización, con portafolio de marcas cerveceras líderes y política de dividendos ascendente. Para competid",
+      "companies": [
+        "Constellation Brands"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Drinks accounted for 38.1% of a Thanksgiving dinner basket in 2026",
+      "summary": "Las bebidas representaron el 38.1% de la canasta de Acción de Gracias para 10 personas en 2026, alcanzando $127.54 totales. Un aumento del 2% en precios de bebidas impulsó el costo total, contrastando",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Craft Beer Sales Volume Fell 5.3% in the Four Weeks Through Nov. 7",
+      "summary": "Las ventas de cerveza artesanal en EE.UU. cayeron 5,3% en volumen durante las cuatro semanas hasta el 7 de noviembre, con una contracción de 4,0% en dólares según datos de NielsenIQ. Este desempeño re",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombian Shopkeepers Warn That Higher Alcohol Taxes Could Hurt Neighborhood Stores",
+      "summary": "Comerciantes colombianos advierten que aumentos en impuestos al alcohol podrían duplicar precios de cerveza y erosionar ventas en pequeños negocios de barrio. La medida fiscal impactaría directamente ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "ThaiBev’s Annual Profit Rises 1.5% Despite Lower Sales",
+      "summary": "ThaiBev, uno de los principales productores de bebidas alcohólicas de Asia, reportó un crecimiento de 1.5% en ganancias anuales pese a reducción de ventas, impulsado por menores costos de materias pri",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Alcohol Tax Receipts in Great Britain Fell 29% in October",
+      "summary": "Los ingresos fiscales por alcohol en Gran Bretaña cayeron 29% en octubre, con una caída de 29.2% en impuestos a destilados que representó la mayoría de los £334 millones de reducción interanual. Esta ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Cameroon Proposes a New Tax on Every Bottle and Can",
+      "summary": "Camerún propone un impuesto de 5 francos CFA por botella y lata en su presupuesto 2027, con la carga fiscal más elevada enfocada en bebidas gaseosas de producción local. Esta medida tendrá impacto dir",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Beverage Clouding Agent Market To 2035: Clean-Label Shift and Functional Drinks Support Forward Growth - News and Statistics - IndexBox",
+      "summary": "El mercado global de agentes turbidificantes para bebidas crecerá hacia 2035 impulsado por dos tendencias clave: la demanda de formulaciones clean-label y el auge de bebidas funcionales. Los agentes t",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Beverage Ingredients Market to 2035: Sugar Reduction and Clean-Label Demand Drive Formulation Shift - IndexBox",
+      "summary": "El mercado de ingredientes para bebidas experimenta una transformación hacia 2035 impulsada por la reducción de azúcar y la demanda de etiquetas limpias. Esta tendencia obliga a reformulaciones estrat",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "supply_chain_commodities"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Mercado de bebidas alcoólicas da China continua em contração no terceiro trimestre - Vinetur",
+      "summary": "El mercado de bebidas alcohólicas de China registra contracción en el tercer trimestre, continuando una tendencia negativa. Este dato es crítico para productores argentinos exportadores, especialmente",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Peru’s Competition Regulator Inspects Beer Outlets Linked to Backus",
+      "summary": "El regulador de competencia de Perú inspecciona puntos de venta vinculados a Backus (cervecería peruana) tras una denuncia presentada por Heineken sobre posibles prácticas anticompetitivas. La acción ",
+      "companies": [
+        "Heineken",
+        "Backus"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Indecopi inspecciona puntos de venta de cerveza tras denuncia de Heineken contra Backus: ¿qué está bajo evaluación? - El Comercio Perú",
+      "summary": "Indecopi, regulador de competencia peruano, inició inspecciones en puntos de venta de cerveza tras denuncia de Heineken contra Backus (competidor dominante en Perú). La acción busca evaluar posibles p",
+      "companies": [
+        "Heineken",
+        "Backus"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Regulador da concorrência do Peru inspeciona pontos de venda de cerveja ligados à Backus - Vinetur",
+      "summary": "La autoridad de competencia de Perú inspeccionó puntos de venta de cerveza vinculados a Backus, principal cervecera de la región. Este tipo de acciones regulatorias genera riesgo de sanciones antimono",
+      "companies": [
+        "Backus"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Spirits and Beer Lift ThaiBev Full-Year Profit to 31.63 Billion Baht Despite Flat Demand - Nation Thailand",
+      "summary": "ThaiBev reportó ganancias anuales de 31.63 mil millones de baht, impulsadas por spirits y cerveza a pesar de demanda plana en el mercado. El desempeño de categorías alcohólicas premium es clave para m",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
     }
   ]
 }
