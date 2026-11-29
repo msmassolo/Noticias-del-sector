@@ -2276,7 +2276,7 @@
   "2026-11-29": [
     {
       "title": "Resultados e Receita de Embotelladora Andina S.A. Sponsored ADR Pfd Class B – BCS:AKOB_CL0 - TradingView",
-      "summary": "Embotelladora Andina reportó resultados financieros como emisora de ADR en el mercado norteamericano. La compañía es uno de los mayores embotelladoras de Coca-Cola en Sudamérica, con operaciones críti",
+      "summary": "Embotelladora Andina reportó resultados financieros como emisor de ADR (American Depositary Receipts) Class B. Embotelladora Andina es uno de los mayores embotelladoras de Coca-Cola en Sudamérica, ope",
       "companies": [
         "Embotelladora Andina",
         "Coca-Cola Andina"
@@ -2288,21 +2288,8 @@
       "region": "Regional"
     },
     {
-      "title": "CCU aplaza la ampliación de su mayor planta en Argentina por la debilidad del consumo - Vinetur",
-      "summary": "CCU postergó la expansión de su principal planta en Argentina ante la contracción del consumo local. La decisión refleja la debilidad de la demanda en el mercado de bebidas argentino, afectando los pl",
-      "companies": [
-        "CCU",
-        "CCU"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Restaurantes estrelados criam coquetéis sem álcool para acompanhar seus pratos",
-      "summary": "Restaurantes de alta cocina con estrellas Michelin están desarrollando cócteles sin alcohol como acompañamiento para sus menús degustación. Esta tendencia refleja la creciente demanda por opciones pre",
+      "summary": "Restaurantes estrelados Michelin globalmente están desarrollando cócteles sin alcohol diseñados específicamente para acompañar sus menús de lujo, reposicionando bebidas no alcohólicas como experiencia",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2311,8 +2298,20 @@
       "region": "Regional"
     },
     {
+      "title": "El regulador peruano inspecciona puntos de venta de cerveza vinculados a Backus - Vinetur",
+      "summary": "La autoridad regulatoria peruana inspeccionó puntos de venta de cerveza asociados a Backus, principal productor cervecero de Perú y competidor directo en la región andina. La acción regulatoria sugier",
+      "companies": [
+        "Backus"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "Laurent-Perrier Reports a 10.2% Drop in First-Half Operating Profit",
-      "summary": "Laurent-Perrier, productor de champagne francés, registró una caída del 10,2% en su ganancia operativa del primer semestre, a pesar de un crecimiento del 4% en ventas de champagne. La mezcla de produc",
+      "summary": "Laurent-Perrier reportó una caída del 10,2% en su ganancia operativa del primer semestre, impactada por una mezcla de productos menos favorable a pesar del crecimiento del 4% en ventas de champagne. L",
       "companies": [
         "Nestle Waters"
       ],
@@ -2323,7 +2322,7 @@
     },
     {
       "title": "Sazerac’s Purchase of Full Sail Ends Brewing at the Oregon Craft Brewery",
-      "summary": "Sazerac adquirió Full Sail, una cervecería artesanal de Oregón, con planes de convertir la instalación de Hood River en centro de producción de bebidas listas para consumir (RTD). Este movimiento refl",
+      "summary": "Sazerac adquirió Full Sail, una cervecería artesanal de Oregon, con planes de reconvertir la instalación de Hood River para producción de bebidas listas para beber (RTD). Esta movida estratégica refle",
       "companies": [
         "Sazerac Company"
       ],
@@ -2335,7 +2334,7 @@
     },
     {
       "title": "Jim Beam Extends Its Distilling Pause at a Historic Kentucky Site Into 2027",
-      "summary": "Jim Beam extiende la pausa de destilación en su sitio histórico de Clermont, Kentucky hasta 2027 debido a trabajos de infraestructura. Esta decisión de uno de los mayores productores de bourbon del mu",
+      "summary": "Jim Beam extiende la pausa en la producción de su histórica destilería Clermont en Kentucky hasta 2027 debido a obras de infraestructura. Aunque el bourbon enfrenta una demanda creciente en el mercado",
       "companies": [
         "Beam Suntory"
       ],
@@ -2346,7 +2345,7 @@
     },
     {
       "title": "Sazerac Builds a 44% Stake in German Distiller Berentzen",
-      "summary": "Sazerac, grupo estadounidense de bebidas alcohólicas, incrementó su oferta de adquisición en Berentzen (destilería alemana) a 64 millones de euros, alcanzando una participación del 44% con respaldo de",
+      "summary": "Sazerac, el conglomerado estadounidense de bebidas espirituosas, elevó su oferta de adquisición sobre la destilería alemana Berentzen a 64 millones de euros, logrando el respaldo de la junta directiva",
       "companies": [
         "Sazerac Company"
       ],
@@ -2357,7 +2356,7 @@
     },
     {
       "title": "U.S. proposal would raise tariffs on most European wines and spirits to 15%, exempting Champagne and Irish whiskey",
-      "summary": "Estados Unidos propone aumentar aranceles a vinos y destilados europeos del 15%, excluyendo Champagne y whiskey irlandés. Esta medida afectaría directamente a Prosecco y Cava, competidores directos en",
+      "summary": "Estados Unidos propone elevar aranceles a 15% sobre vinos y bebidas alcohólicas europeas, excluyendo Champagne y whiskey irlandés. Esta medida afectaría directamente a Prosecco y Cava, creando una dis",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2367,7 +2366,7 @@
     },
     {
       "title": "More Than 11,000 South Korean Bar Owners Urge Lawmakers to Keep a Draft Beer Tax Break",
-      "summary": "Más de 11.000 dueños de bares de Corea del Sur presionan a legisladores para mantener una reducción fiscal del 20% en cerveza de barril que vence a fin de año. Los distribuidores advierten que la expi",
+      "summary": "Más de 11.000 dueños de bares en Corea del Sur presionan a legisladores para mantener un descuento fiscal del 20% en cerveza de barril que vence fin de año. Los distribuidores advierten que la expirac",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2377,7 +2376,7 @@
     },
     {
       "title": "Americans Buy More Canned Cocktails Despite a Drop in Drinking",
-      "summary": "Los cócteles listos para beber en lata representan ahora el 10% de las ventas de bebidas alcohólicas en EE.UU. por volumen, duplicando su participación desde 2019 (4%). Este crecimiento ocurre en un c",
+      "summary": "Los cócteles listos para beber en lata alcanzaron el 10% de las ventas de bebidas alcohólicas por volumen en EE.UU., aumentando desde el 4% en 2019. Este crecimiento ocurre en un contexto de menor con",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2387,7 +2386,7 @@
     },
     {
       "title": "Colombia’s Tax Plan Could Raise Beer Prices by Nearly 50%, Shopkeepers Warn",
-      "summary": "El gobierno colombiano considera un aumento tributario que podría elevar los precios de cerveza hasta 50%, según alertas de comerciantes locales. Las tiendas de barrio representan 92% de las ventas de",
+      "summary": "El gobierno de Colombia propone aumentos impositivos que podrían elevar los precios de cerveza casi 50%, según alertan comerciantes locales. Las tiendas de barrio, que representan el 92% de las ventas",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2397,7 +2396,7 @@
     },
     {
       "title": "Constellation Brands stock falls but remains a strong value with top beer brands and rising dividends. - Pluang",
-      "summary": "Constellation Brands mantiene su posición de valor estratégico a pesar de caídas puntuales en cotización, con portafolio de marcas cerveceras líderes y política de dividendos ascendente. Para competid",
+      "summary": "Constellation Brands mantiene posición de valor pese a caída accionaria, sustentada en su portafolio de marcas cerveceras líderes y política de dividendos crecientes. La empresa, uno de los mayores pr",
       "companies": [
         "Constellation Brands"
       ],
@@ -2407,8 +2406,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Drinks accounted for 38.1% of a Thanksgiving dinner basket in 2026",
-      "summary": "Las bebidas representaron el 38.1% de la canasta de Acción de Gracias para 10 personas en 2026, alcanzando $127.54 totales. Un aumento del 2% en precios de bebidas impulsó el costo total, contrastando",
+      "title": "U.S. Craft Beer Sales Volume Fell 5.3% in the Four Weeks Through Nov. 7",
+      "summary": "Las ventas de cerveza artesanal estadounidense cayeron 5.3% en volumen durante las cuatro semanas hasta el 7 de noviembre, con una caída de 4.0% en ventas en dólares según datos de NielsenIQ. Este seg",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2417,8 +2416,8 @@
       "region": "Mundial"
     },
     {
-      "title": "U.S. Craft Beer Sales Volume Fell 5.3% in the Four Weeks Through Nov. 7",
-      "summary": "Las ventas de cerveza artesanal en EE.UU. cayeron 5,3% en volumen durante las cuatro semanas hasta el 7 de noviembre, con una contracción de 4,0% en dólares según datos de NielsenIQ. Este desempeño re",
+      "title": "Drinks accounted for 38.1% of a Thanksgiving dinner basket in 2026",
+      "summary": "Los precios de bebidas alcohólicas subieron 2% en 2026, impulsando el costo de una cesta navideña de 10 personas a $127.54 USD, con bebidas representando el 38.1% del gasto total. A pesar del incremen",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2428,7 +2427,7 @@
     },
     {
       "title": "Colombian Shopkeepers Warn That Higher Alcohol Taxes Could Hurt Neighborhood Stores",
-      "summary": "Comerciantes colombianos advierten que aumentos en impuestos al alcohol podrían duplicar precios de cerveza y erosionar ventas en pequeños negocios de barrio. La medida fiscal impactaría directamente ",
+      "summary": "Comerciantes colombianos advierten que aumentos en impuestos al alcohol podrían duplicar precios de cerveza y erosionar ventas en pequeños negocios de barrio. La medida afectaría directamente el canal",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2438,7 +2437,7 @@
     },
     {
       "title": "ThaiBev’s Annual Profit Rises 1.5% Despite Lower Sales",
-      "summary": "ThaiBev, uno de los principales productores de bebidas alcohólicas de Asia, reportó un crecimiento de 1.5% en ganancias anuales pese a reducción de ventas, impulsado por menores costos de materias pri",
+      "summary": "Thai Beverage Company (ThaiBev) reportó un crecimiento de 1,5% en ganancias anuales pese a caída en ventas totales, impulsado por reducción de costos de materias primas en su división de spirits y cer",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2447,8 +2446,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Alcohol Tax Receipts in Great Britain Fell 29% in October",
-      "summary": "Los ingresos fiscales por alcohol en Gran Bretaña cayeron 29% en octubre, con una caída de 29.2% en impuestos a destilados que representó la mayoría de los £334 millones de reducción interanual. Esta ",
+      "title": "Cameroon Proposes a New Tax on Every Bottle and Can",
+      "summary": "Camerún propone un impuesto de 5 francos CFA por envase (botellas y latas) en su presupuesto 2027, con cargas tributarias más altas dirigidas a bebidas gaseosas de producción local. Esta medida fiscal",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2457,8 +2456,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Cameroon Proposes a New Tax on Every Bottle and Can",
-      "summary": "Camerún propone un impuesto de 5 francos CFA por botella y lata en su presupuesto 2027, con la carga fiscal más elevada enfocada en bebidas gaseosas de producción local. Esta medida tendrá impacto dir",
+      "title": "Alcohol Tax Receipts in Great Britain Fell 29% in October",
+      "summary": "Los ingresos fiscales por alcohol en Gran Bretaña cayeron 29% en octubre, con una caída de 29.2% en impuestos a destilados que explicó la mayoría del descenso de £334 millones interanual. Este indicad",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2468,7 +2467,7 @@
     },
     {
       "title": "Beverage Clouding Agent Market To 2035: Clean-Label Shift and Functional Drinks Support Forward Growth - News and Statistics - IndexBox",
-      "summary": "El mercado global de agentes turbidificantes para bebidas crecerá hacia 2035 impulsado por dos tendencias clave: la demanda de formulaciones clean-label y el auge de bebidas funcionales. Los agentes t",
+      "summary": "El mercado de agentes de turbidez en bebidas experimentará crecimiento hasta 2035, impulsado por la demanda de formulaciones clean-label y bebidas funcionales. Esta tendencia refleja un cambio estraté",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2478,7 +2477,7 @@
     },
     {
       "title": "Beverage Ingredients Market to 2035: Sugar Reduction and Clean-Label Demand Drive Formulation Shift - IndexBox",
-      "summary": "El mercado de ingredientes para bebidas experimenta una transformación hacia 2035 impulsada por la reducción de azúcar y la demanda de etiquetas limpias. Esta tendencia obliga a reformulaciones estrat",
+      "summary": "El mercado de ingredientes para bebidas experimenta una transformación estructural hacia 2035 impulsada por la reducción de azúcar y la demanda de etiquetas limpias. Los fabricantes enfrentan presión ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2488,7 +2487,7 @@
     },
     {
       "title": "Mercado de bebidas alcoólicas da China continua em contração no terceiro trimestre - Vinetur",
-      "summary": "El mercado de bebidas alcohólicas de China registra contracción en el tercer trimestre, continuando una tendencia negativa. Este dato es crítico para productores argentinos exportadores, especialmente",
+      "summary": "El mercado de bebidas alcohólicas en China mostró contracción durante el tercer trimestre, continuando una tendencia negativa. Este es un indicador crítico considerando que China representa un mercado",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2497,7 +2496,7 @@
     },
     {
       "title": "Peru’s Competition Regulator Inspects Beer Outlets Linked to Backus",
-      "summary": "El regulador de competencia de Perú inspecciona puntos de venta vinculados a Backus (cervecería peruana) tras una denuncia presentada por Heineken sobre posibles prácticas anticompetitivas. La acción ",
+      "summary": "El regulador de competencia peruano inspeccionó puntos de venta vinculados a Backus (cervecería peruana de capital holandés) tras una denuncia de Heineken sobre posibles prácticas anticompetitivas. La",
       "companies": [
         "Heineken",
         "Backus"
@@ -2509,7 +2508,7 @@
     },
     {
       "title": "Indecopi inspecciona puntos de venta de cerveza tras denuncia de Heineken contra Backus: ¿qué está bajo evaluación? - El Comercio Perú",
-      "summary": "Indecopi, regulador de competencia peruano, inició inspecciones en puntos de venta de cerveza tras denuncia de Heineken contra Backus (competidor dominante en Perú). La acción busca evaluar posibles p",
+      "summary": "Indecopi inicia inspecciones en puntos de venta de cerveza en Perú a raíz de una denuncia presentada por Heineken contra Backus. La investigación evalúa potenciales prácticas anticompetitivas en la di",
       "companies": [
         "Heineken",
         "Backus"
@@ -2522,7 +2521,7 @@
     },
     {
       "title": "Regulador da concorrência do Peru inspeciona pontos de venda de cerveja ligados à Backus - Vinetur",
-      "summary": "La autoridad de competencia de Perú inspeccionó puntos de venta de cerveza vinculados a Backus, principal cervecera de la región. Este tipo de acciones regulatorias genera riesgo de sanciones antimono",
+      "summary": "El regulador de competencia peruano realizó inspecciones en puntos de venta de cerveza vinculados a Backus, el principal productor cervecero de la región. Las acciones regulatorias contra grandes bebe",
       "companies": [
         "Backus"
       ],
@@ -2530,16 +2529,6 @@
         "consumer_market_trends"
       ],
       "region": "Regional"
-    },
-    {
-      "title": "Spirits and Beer Lift ThaiBev Full-Year Profit to 31.63 Billion Baht Despite Flat Demand - Nation Thailand",
-      "summary": "ThaiBev reportó ganancias anuales de 31.63 mil millones de baht, impulsadas por spirits y cerveza a pesar de demanda plana en el mercado. El desempeño de categorías alcohólicas premium es clave para m",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
     }
   ]
 }
