@@ -1,290 +1,4 @@
 {
-  "2026-11-22": [
-    {
-      "title": "Consumo estancado, compras y más competencia",
-      "summary": "El sector supermercadista argentino enfrenta transformación estructural por consumo débil, cambios en hábitos de compra y presión por rentabilidad. La consolidación se acelera con cierres de sucursale",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "El consumo masivo subió en octubre por primera vez en el año y hay un rubro que creció hasta 22% en los supermercados",
-      "summary": "El consumo masivo experimentó su primer incremento anual en octubre (+9% interanual, +62% mensual vs. septiembre), rompiendo una tendencia de caída acumulada de 23% en el año. El crecimiento se concen",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Il Teggianese obtuvo Gran Oro en Argentina Spirits Awards 2026, en Mendoza",
-      "summary": "Il Teggianese, un limoncello producido en Paraná (Entre Ríos), ganó la medalla Gran Oro en Argentina Spirits Awards 2026, posicionándose como referente de calidad en destilados. La empresa busca expan",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Cerveja Original vai investir na revitalização de 15 bares em 2027",
-      "summary": "Ambev invertirá en la revitalización de 15 bares tradicionales a través de su marca Original durante 2027, iniciando con el Beco do Rato en Río de Janeiro. El programa Reduto Original incluye mejoras ",
-      "companies": [
-        "Ambev"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Resultados do 3T26: margens pressionadas e custos elevados dividem desempenho de Ambev, JBS, M. Dias Branco e MBRF - Feed&Food",
-      "summary": "Ambev reporta resultados del 3T26 con márgenes presionados y costos elevados, impactando negativamente su desempeño operativo. La presión de costos afecta a múltiples players de la industria de bebida",
-      "companies": [
-        "Ambev"
-      ],
-      "segments": [
-        "financial_results"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Diageo India ultrapassa a Pernod Ricard e torna-se a maior empresa de bebidas alcoólicas da Índia em receitas - Vinetur",
-      "summary": "Diageo India se convirtió en la mayor empresa de bebidas alcohólicas de India por ingresos, superando a Pernod Ricard. Este cambio en el liderazgo del mercado indio, el segundo más grande del mundo en",
-      "companies": [
-        "Diageo",
-        "Pernod Ricard"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Norte lidera participação de bebidas alcoólicas nos mercados autônomos",
-      "summary": "En los mercados autónomos (vending/máquinas expendedoras) del Norte de Brasil, las bebidas alcohólicas representan el 45,1% de las unidades entre los 20 productos más vendidos, más que el doble que en",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Bebidas en Colombia: las tendencias de consumo que marcarán el 2027 - Diario del Cauca",
-      "summary": "Análisis de tendencias de consumo de bebidas en Colombia proyectadas para 2027. El mercado colombiano, como región relevante para empresas argentinas con operaciones regionales, muestra patrones de de",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Verlinvest strikes deal to grow Oatly stake",
-      "summary": "Verlinvest, firma de inversión belga, se convierte en el principal accionista de Oatly tras adquirir la participación de su socio en el joint venture, elevando su stake a casi 43%. Esta consolidación ",
-      "companies": [
-        "Oatly"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Pernod Ricard shareholders approve a flexible dividend with a cash-or-stock option",
-      "summary": "Pernod Ricard aprobó un dividendo flexible de €2,35 por acción con opción de pago en efectivo o acciones, lo que podría generar hasta 9,73 millones de nuevas acciones. Esta estructura permite al grupo",
-      "companies": [
-        "Pernod Ricard"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Jim Beam extends shutdown of its Clermont distillery indefinitely",
-      "summary": "Jim Beam extiende indefinidamente el cierre de su destilería Clermont debido a débil demanda de whiskey e inventarios elevados, manteniendo solo la producción en la planta Booker Noe. Esta decisión re",
-      "companies": [
-        "Beam Suntory"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "PepsiCo Stock Cut to Sell as Snacks and Drinks Giant Can’t Shake Problems in North America - Barron's",
-      "summary": "Un analista de Barron's rebajó la recomendación de PepsiCo a Vender debido a problemas persistentes en Norteamérica, su mercado más importante. La compañía enfrenta desafíos en ambos segmentos clave: ",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monster Beverage (MNST) Faces A Valuation Test, Is The Stock Still Cheap? - Simply Wall St",
-      "summary": "Monster Beverage enfrenta una revisión de valuación en el mercado accionario, con análisis sobre si sus acciones mantienen atractivo de precio. La noticia es relevante para seguimiento competitivo ya ",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Direct sales propel China’s listed wine producers back to growth in 2026",
-      "summary": "Productores de vino chinos cotizados en bolsa registran crecimiento impulsado por ventas directas, con incrementos de 79,47% en los primeros nueve meses del año, que representan más del 60% del aument",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Spirits sales in Britain’s pubs fell 23.5% in early November",
-      "summary": "Las ventas de bebidas alcohólicas en pubs británicos cayeron 23.5% a principios de noviembre, impulsadas por una caída en el consumo de spirits, vino y cerveza debido a la cautela del consumidor. La d",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Fruit-flavored lager sales jumped 34% in Britain's pubs",
-      "summary": "Las ventas de lagers con sabor a frutas crecieron 34% en pubs británicos, superando el desempeño del mercado cervecero general. Tesco dedicó espacios exclusivos en góndolas para esta categoría, reflej",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "India Could Cut Wine Tariffs to 30% Under a Planned 2027 E.U. Trade Deal",
-      "summary": "India negocia reducir aranceles a vinos a 30% en un acuerdo comercial con la UE previsto para 2027, lo que mejoraría la competitividad de importaciones europeas. El mercado indio, con alto potencial d",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Britain says the U.K.-E.U. border deal will leave wine and spirits outside its scope",
-      "summary": "El Reino Unido excluyó vinos y destilados del acuerdo sanitario y fitosanitario con la UE que entrará en vigor en marzo de 2028. Esta exclusión mantiene barreras regulatorias para bebidas alcohólicas ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Federal hemp THC ban threatens breweries’ fast-growing drinks business",
-      "summary": "Una regulación federal estadounidense que limita el contenido de THC en bebidas (0,4 mg por envase a partir del 11 de diciembre) amenaza el segmento de bebidas con cáñamo, que representa un negocio en",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Italy Says the Decline in Wine Exports Is Easing",
-      "summary": "Italia reporta una desaceleración en la caída de exportaciones de vino, aunque sigue enfrentando presiones por conflictos geopolíticos, aranceles y cambios en preferencias del consumidor. Funcionarios",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Germany plans a 20% increase in its federal spirits tax for 2027",
-      "summary": "Alemania planea aumentar un 20% el impuesto federal a bebidas espirituosas a partir de 2027, según el proyecto de presupuestos aprobado. La medida excluye el champagne y espumantes tras revisión de co",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Australia’s alcohol consumption fell 2% in early 2026, a steeper drop than the global market",
-      "summary": "El consumo de alcohol en Australia cayó 2% en el primer semestre de 2026, superando la contracción global. Los RTDs (ready-to-drink) fueron la categoría resiliente sin caídas volumétricas, mientras qu",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Cognitive Performance Functional Beverage Additive Systems Market To 2035: Clinical Validation and Clean-Label Demand Shape Growth - News and Statistics - IndexBox",
-      "summary": "El mercado de aditivos para bebidas funcionales de rendimiento cognitivo proyecta crecimiento hasta 2035, impulsado por dos factores clave: validación clínica de ingredientes y demanda de etiquetado l",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Diageo India overtakes Pernod Ricard as India's top alcohol company by revenue",
-      "summary": "Diageo India (a través de United Spirits) superó a Pernod Ricard como la empresa de bebidas alcohólicas más grande de India por ingresos en FY26, alcanzando 27.816 crores de rupias. El desplazamiento ",
-      "companies": [
-        "Diageo",
-        "Pernod Ricard"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Diageo Is India's Biggest Liquor Company By Revenue In 2026; Check The Top-5 List Here - NDTV Profit",
-      "summary": "Diageo posiciona a India como su principal mercado en el ranking de empresas licoreras por ingresos en 2026, liderando un top-5 que refleja la consolidación de players globales en un mercado clave de ",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Diageo Topples Pernod Ricard as India's Biggest Spirits Maker After Imperial Blue Sale - BigGo Finance",
-      "summary": "Diageo desplazó a Pernod Ricard como líder del mercado de destilados en India tras la venta de Imperial Blue. Este movimiento consolida la posición de Diageo en el segundo mercado de whisky más grande",
-      "companies": [
-        "Diageo",
-        "Pernod Ricard"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Imperial Blue sale pushes Pernod Ricard behind Diageo in India's alco-bev market - Moneycontrol.com",
-      "summary": "Pernod Ricard cede posición de liderazgo en el mercado de bebidas alcohólicas de India a favor de Diageo, impulsado por las ventas de Imperial Blue. Este cambio refleja un reposicionamiento competitiv",
-      "companies": [
-        "Diageo",
-        "Pernod Ricard"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    }
-  ],
   "2026-11-23": [
     {
       "title": "CABA tiene una carga tributaria menor que el resto del país: cuánto impacta en los precios",
@@ -2529,6 +2243,333 @@
         "consumer_market_trends"
       ],
       "region": "Regional"
+    }
+  ],
+  "2026-11-30": [
+    {
+      "title": "Golpeada por El Niño, la industria cervecera se apoya en los sabores frutales para impulsar el verano",
+      "summary": "El sector cervecero argentino enfrenta presiones por El Niño (temperaturas 4,5°C menores y 7 días adicionales de lluvia en sept-oct), que redujo ocasiones de consumo fuera del hogar. La industria de b",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "El regulador peruano inspecciona puntos de venta de cerveza vinculados a Backus - Vinetur",
+      "summary": "El regulador peruano realizó inspecciones en puntos de venta vinculados a Backus, principal cervecera del país. Esta acción regulatoria afecta directamente a uno de los competidores más relevantes en ",
+      "companies": [
+        "Backus"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Mercado de Sílica de Grau Alimentício até 2035: demanda acelera com alimentos de conveniência e rótulos limpos - Notícias e Estatísticas - IndexBox",
+      "summary": "El mercado de sílica de grado alimenticio experimentará crecimiento acelerado hasta 2035, impulsado por la demanda de alimentos de conveniencia y tendencias de etiquetado limpio. Este ingrediente es c",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Coca-Cola HBC completes acquisition worth $2.6bn",
+      "summary": "Coca-Cola HBC completó la adquisición de Coca-Cola Beverages Africa (CCBA) por $2.6bn, consolidando su posición como segundo embotellador global de Coca-Cola por volumen. CCBA operaba en 14 países afr",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Dogfish Head Harmonizes Distribution and DTC Sales with Music Collaborations",
+      "summary": "Dogfish Head, cervecería estadounidense, implementa una estrategia de doble canal integrando colaboraciones musicales para fortalecer distribución tradicional y ventas directas al consumidor (DTC). La",
+      "companies": [
+        "Boston Beer Company"
+      ],
+      "segments": [
+        "distribution_execution",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Beverage Growth Shifts Back to Volume as Pricing Gains Ease",
+      "summary": "El crecimiento del mercado de bebidas no alcohólicas está migrando de precios a volumen: tras contracciones en mayo, el volumen creció 5.4% en las cuatro semanas al 11 de noviembre, mientras la expans",
+      "companies": [
+        "Costco"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Red Bull Returns to Kroger Shelves",
+      "summary": "Red Bull resuelve disputa de precios y retorna a los estantes de Kroger, la cadena de supermercados más grande de EE.UU., tras más de dos meses de ausencia. El conflicto comercial afectó la disponibil",
+      "companies": [
+        "Red Bull"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The Coca-Cola Co. names David Elkins as incoming CFO",
+      "summary": "Coca-Cola designó a David Elkins como nuevo CFO a partir de abril de 2027, reemplazando a John Murphy en su retiro. Elkins proviene de Bristol Myers Squibb y trae experiencia de farmacéuticas y empres",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Diageo emerges as best-placed spirits major to capture US ready-to-drink growth, says Jefferies - Proactive financial news",
+      "summary": "Diageo posicionada como la casa espirituosa con mayor ventaja competitiva para capturar el crecimiento del segmento ready-to-drink (RTD) en EE.UU., según análisis de Jefferies. Este segmento de bebida",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Sylva Expands US Footprint via Southern Glazer’s Distribution Deal",
+      "summary": "Sylva, una bebida espirituosa sin alcohol elaborada a partir de árboles, expandió su distribución en EE.UU. mediante una alianza con Southern Glazer's Wine & Spirits, el distribuidor más grande del pa",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Concha y Toro unveils ‘antioxidant’ snack bar produced from grapes - Harpers Wine & Spirit Trade News",
+      "summary": "Viña Concha y Toro, gigante vitivinícola chileno, lanza Nuva Oxi, una barra de snack a base de uva con posicionamiento de alto contenido antioxidante. Esta iniciativa representa una estrategia de dive",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Ball Corporation (NYSE:BALL): What Drove Its Quarterly Revenue and Earnings Growth? - Kalkine Media",
+      "summary": "Ball Corporation, proveedor global líder de envases de aluminio para bebidas, reportó crecimiento en ingresos y ganancias trimestrales. Como principal fabricante de latas de aluminio para la industria",
+      "companies": [
+        "Ball Corporation"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombia’s Tax Plan Could Raise Beer Prices by Nearly 50%, Shopkeepers Warn",
+      "summary": "Colombia evalúa aumentar impuestos a la cerveza que podría incrementar precios hasta 50%, según alertan comerciantes locales. El canal de pequeños comercios representa el 92% de las ventas de cerveza ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Germany’s Spirits Industry Calls for an Independent Review of New Alcohol Taxes",
+      "summary": "La industria de destilados alemana cuestiona la efectividad recaudatoria de un aumento del 20% en impuestos a bebidas alcohólicas, argumentando que el gobierno sobrestima los ingresos esperados. Esta ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Constellation Brands stock falls but remains a strong value with top beer brands and rising dividends. - Pluang",
+      "summary": "Constellation Brands mantiene una posición sólida en el mercado cervecero a pesar de caídas puntuales en su cotización bursátil. La compañía, propietaria de marcas líderes globales como Corona y Pacif",
+      "companies": [
+        "Constellation Brands"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage (MNST) Stock Looks Reasonable After Its 104% Five Year Run - Simply Wall St",
+      "summary": "Monster Beverage registró un crecimiento accionario del 104% en cinco años, con valoración actual considerada razonable según análisis de Simply Wall St. Este desempeño refleja la consolidación de Mon",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage Has Fallen More Than 10% From Its July High, but $1,000 From Five Years Ago Is Still Worth More Than $1,800 - 24/7 Wall St.",
+      "summary": "Monster Beverage registra una corrección del 10% desde su máximo en julio, pero mantiene una valorización sólida a cinco años (retorno del 80%). Esta evolución de precio refuerza la posición dominante",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage stock backed by RBC Capital ahead of investor day By Investing.com - Investing.com India",
+      "summary": "RBC Capital respalda las acciones de Monster Beverage en el contexto de su próximo día de inversores, señalando confianza de analistas clave en la empresa. Este respaldo de un banco de inversión promi",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Jones Soda Appoints Former PepsiCo Executive Dr. Marianne O’Shea to Board of Directors - citybiz",
+      "summary": "Jones Soda incorporó a su directorio a la Dra. Marianne O'Shea, ex ejecutiva de PepsiCo, fortaleciendo su estructura de gobierno corporativo con expertise de la mayor empresa de bebidas del mundo. Est",
+      "companies": [
+        "PepsiCo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "A Bigger Dividend, but Sluggish Beer Volumes: Is AB InBev (BUD) a Defensive Pick for 2027? - Yahoo Finance",
+      "summary": "AB InBev incrementa su dividendo mientras enfrenta desaceleración en volúmenes de cerveza, posicionándose como inversión defensiva para 2027. El mayor productor cervecero mundial muestra presión en de",
+      "companies": [
+        "AB InBev"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage Likely Facing Constructive Setup Into 2027, RBC Says - marketscreener.com",
+      "summary": "RBC Capital Markets anticipa un escenario constructivo para Monster Beverage hacia 2027, sugiriendo oportunidades de crecimiento en el corto y mediano plazo. Monster, el líder global en bebidas energé",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombian Shopkeepers Warn That Higher Alcohol Taxes Could Hurt Neighborhood Stores",
+      "summary": "Comerciantes minoristas colombianos alertan que aumentos en impuestos al alcohol podrían duplicar precios de cerveza y erosionar ventas diarias, particularmente en tiendas de barrio. La medida fiscal ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "ThaiBev’s Annual Profit Rises 1.5% Despite Lower Sales",
+      "summary": "ThaiBev registró un crecimiento de 1.5% en ganancias anuales a pesar de caída en ventas, impulsado por reducción de costos de materias primas en sus divisiones de spirits y cerveza. Este patrón de mej",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Beach City Coffee Brings Certified Compostable Packaging to Mass Retail",
+      "summary": "Beach City Coffee implementó packaging compostable certificado en retail masivo, resolviendo desafíos críticos de vida útil y cumplimiento normativo. Esta iniciativa responde a la presión creciente po",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coca-Cola HBC takes bigger slice of Africa’s beverage market with CCBA deal - Marketing Edge",
+      "summary": "Coca-Cola HBC, embotellador de The Coca-Cola Company, expandió su presencia en el mercado africano a través de un acuerdo con CCBA (Coca-Cola Bottling Africa), consolidando su posición como principal ",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Peru’s Competition Regulator Inspects Beer Outlets Linked to Backus",
+      "summary": "El regulador de competencia de Perú inspeccionó puntos de venta de cerveza vinculados a Backus (cervecería local controlada por SABMiller) tras una denuncia presentada por Heineken. Las inspecciones b",
+      "companies": [
+        "Heineken",
+        "Backus"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "RBC Capital maintains Monster Beverage at Outperform, keeps price target at $50 - TradingView",
+      "summary": "RBC Capital reafirma su posición alcista sobre Monster Beverage con calificación Outperform y precio objetivo de $50. La confirmación de este análisis por un banco de inversión de primer nivel refleja",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Regulador da concorrência do Peru inspeciona pontos de venda de cerveja ligados à Backus - Vinetur",
+      "summary": "La autoridad de competencia peruana inspecciona puntos de venta de cerveza vinculados a Backus, principal cervecera de la región. Las acciones regulatorias contra grandes fabricantes de bebidas en Lat",
+      "companies": [
+        "Backus"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Beer wastage hits nearly £150 million – The Brewers Journal",
+      "summary": "En 2025, Reino Unido registró casi 30 millones de pintas de cerveza desperdiciadas, equivalentes a £150 millones en valor retail. Este dato, obtenido por solicitud FOI a una empresa de gestión de resi",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Brazilian Lawmakers Propose Zero Tax Rate for Beer and Wine Under 2027 Plan",
+      "summary": "Legisladores brasileños proponen tasa impositiva cero para cerveza y vino como parte de un plan fiscal para 2027, mientras simultáneamente buscan aumentar impuestos a bebidas destiladas importadas. Es",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
     }
   ]
 }
