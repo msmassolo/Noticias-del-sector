@@ -2242,7 +2242,7 @@
   "2026-12-02": [
     {
       "title": "PepsiCo is shifting its beverage strategy: less reliance on traditional soft drinks and increased investment in Gatorade, Celsius, and Pepsi Zero Sugar",
-      "summary": "PepsiCo reorienta su estrategia de bebidas reduciendo dependencia de refrescos tradicionales e incrementando inversión en Gatorade, Celsius y Pepsi Zero Sugar. Este movimiento responde a cambios en pr",
+      "summary": "PepsiCo reorienta su estrategia de bebidas reduiendo dependencia de refrescos tradicionales e incrementando inversión en marcas de alto crecimiento: Gatorade, Celsius y Pepsi Zero Sugar. Este movimien",
       "companies": [
         "PepsiCo",
         "Celsius Holdings"
@@ -2254,21 +2254,20 @@
       "region": "Regional"
     },
     {
-      "title": "Evolu automatiza campanhas promocionais para todo o mercado",
-      "summary": "Evolu lanzó una plataforma de automación de campañas promocionales impulsada por IA que centraliza la gestión de promociones digitales para empresas de consumo masivo. La solución busca resolver inefi",
+      "title": "Walmart transforma su modelo de negocio: publicidad, membresías y servicios digitales impulsan sus márgenes más allá de los supermercados",
+      "summary": "Walmart está diversificando sus ingresos hacia publicidad, membresías y servicios digitales, mejorando significativamente sus márgenes operativos más allá de la venta minorista tradicional. La marca p",
       "companies": [
-        "The Coca-Cola Company",
-        "Danone"
+        "Walmart"
       ],
       "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
+        "distribution_execution",
+        "financial_results"
       ],
       "region": "Regional"
     },
     {
-      "title": "Tiendas 3A del Grupo AJE se expande en provincias: ¿dónde está su primer local fuera de Lima?",
-      "summary": "Grupo AJE expande su cadena Tiendas 3A fuera de Lima con apertura en Ica, marcando el inicio de su estrategia de penetración en provincias. Esta expansión distribuida es estratégica para AJE dado que ",
+      "title": "Grupo AJE: Augusto Bauer dejará el cargo de CEO adjunto tras 10 años en la compañía",
+      "summary": "Augusto Bauer se retira como CEO adjunto de Grupo AJE al 31 de diciembre tras una década en la compañía. AJE es un competidor clave en la región sudamericana en bebidas no alcohólicas (Kola Real, Agua",
       "companies": [
         "AJE Group"
       ],
@@ -2279,8 +2278,8 @@
       "region": "Regional"
     },
     {
-      "title": "Grupo AJE: Augusto Bauer dejará el cargo de CEO adjunto tras 10 años en la compañía",
-      "summary": "Augusto Bauer, CEO adjunto de Grupo AJE, dejará el cargo el 31 de diciembre tras 10 años en la compañía. El ejecutivo fue clave en la expansión internacional de la multinacional peruana, uno de los ma",
+      "title": "Tiendas 3A del Grupo AJE se expande en provincias: ¿dónde está su primer local fuera de Lima?",
+      "summary": "Grupo AJE expande su cadena de tiendas de descuento Tiendas 3A hacia provincias con su primer local fuera de Lima en Ica (150 m²). Esta estrategia de expansión territorial es significativa para la ind",
       "companies": [
         "AJE Group"
       ],
@@ -2292,7 +2291,7 @@
     },
     {
       "title": "Brahma pula o Natal e já entra no clima do Carnaval 2027 com latas temáticas",
-      "summary": "Brahma (Ambev) lanza su cuarta colección anual de latas temáticas para el Carnaval 2027, con 12 ediciones conmemorativas que homenajean a las escuelas de samba del Grupo Especial de Río de Janeiro, in",
+      "summary": "Brahma (Ambev) lanza su cuarta colección anual de latas temáticas para Carnaval 2027, con 12 ediciones conmemorativas dedicadas a las escuelas de samba del Grupo Especial de Río de Janeiro, incluyendo",
       "companies": [
         "AB InBev",
         "Ambev"
@@ -2304,31 +2303,20 @@
       "region": "Regional"
     },
     {
-      "title": "Dogfish Head Harmonizes Distribution and DTC Sales with Music Collaborations",
-      "summary": "Dogfish Head implementa una estrategia integrada de distribución y ventas directas al consumidor (DTC) aprovechando colaboraciones musicales como palanca cultural. Esta aproximación busca diversificar",
+      "title": "Jefferies Says Diageo Is Best Placed Among Spirits Giants to Gain From the U.S. Canned Cocktail Boom",
+      "summary": "Jefferies destaca a Diageo como el mejor posicionado entre los gigantes de spirits para capitalizar el boom de cócteles enlatados en EE.UU. Mientras la categoría de bebidas listas para beber crece a 2",
       "companies": [
-        "Boston Beer Company"
+        "Diageo"
       ],
       "segments": [
-        "distribution_execution",
+        "consumer_market_trends",
         "financial_results"
       ],
       "region": "Mundial"
     },
     {
-      "title": "Red Bull Returns to Kroger Shelves After Pricing Dispute",
-      "summary": "Red Bull regresó a los estantes de Kroger, la cadena de supermercados más grande de EE.UU., tras más de dos meses de disputa por precios. Este conflicto refleja tensiones crecientes entre proveedores ",
-      "companies": [
-        "Red Bull"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Coca-Cola HBC completes Coca-Cola Beverages Africa acquisition | FoodBev Media",
-      "summary": "Coca-Cola HBC completó la adquisición del 75% de Coca-Cola Beverages Africa (CCBA) a The Coca-Cola Company por $2,600 millones, cerrada el 27 de noviembre de 2026. La operación consolidar dos grandes ",
+      "summary": "Coca-Cola HBC completó la adquisición del 75% de Coca-Cola Beverages Africa (CCBA) a The Coca-Cola Company por $2.6 mil millones, cerrada el 27 de noviembre de 2026. La operación consolida dos grandes",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2339,20 +2327,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Beverage Growth Shifts Back to Volume as Pricing Gains Ease",
-      "summary": "El crecimiento del segmento de bebidas no alcohólicas se reorienta hacia volumen (+5.4% en las 4 semanas al 11 de noviembre) tras meses de dependencia en aumentos de precios, que están desacelerando (",
-      "companies": [
-        "Costco"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Sazerac Expands Its Distribution Deal With Reyes to Five More Markets",
-      "summary": "Sazerac expande su acuerdo de distribución con Reyes Holdings a cinco nuevos mercados estadounidenses (Arizona, Florida, Maryland, South Carolina y Washington D.C.) a partir de marzo de 2027. La decis",
+      "summary": "Sazerac ampliará su acuerdo de distribución con Reyes Holdings a cinco mercados adicionales (Arizona, Florida, Maryland, Carolina del Sur y Washington D.C.) a partir de marzo 2027. Esta expansión fort",
       "companies": [
         "Arizona Beverages",
         "Sazerac Company"
@@ -2365,7 +2341,7 @@
     },
     {
       "title": "Reyes to Add Sazerac in 5 Markets in 2027",
-      "summary": "Sazerac ampliará su relación con Reyes Beverage Group a cinco mercados nuevos a partir de 2027, profundizando su alianza estratégica de distribución. Este movimiento consolida la presencia de Sazerac ",
+      "summary": "Sazerac ampliará su alianza con Reyes Beverage Group (distribuidor mayorista estadounidense) hacia cinco mercados nuevos en 2027. Esta expansión fortalece la cobertura distribuidora de Sazerac, uno de",
       "companies": [
         "Sazerac Company"
       ],
@@ -2376,7 +2352,7 @@
     },
     {
       "title": "A Baijiu Maker Opens One of China’s Largest Single Malt Whisky Distilleries",
-      "summary": "Langjiu, productor chino de baijiu, inauguró una destilería de whisky single malt en Sichuan con capacidad de 10 millones de litros de alcohol puro anuales, equiparable a Roseisle de Diageo en Escocia",
+      "summary": "Langjiu, productor chino de baijiu, inauguró una destilería de whisky de malta única en Sichuan con capacidad de 10 millones de litros de alcohol puro anuales, comparable a la de Roseisle (Diageo) en ",
       "companies": [
         "Diageo"
       ],
@@ -2386,18 +2362,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Sylva Expands US Footprint via Southern Glazer’s Distribution Deal",
-      "summary": "Sylva, una bebida espirituosa sin alcohol elaborada a partir de árboles, expandió su presencia en EE.UU. mediante un acuerdo de distribución con Southern Glazer's Wine & Spirits, el distribuidor más g",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Tate & Lyle-Ingredion merger: How is the deal progressing?",
-      "summary": "Ingredion (EE.UU.) adquiere Tate & Lyle (Reino Unido) en un acuerdo anunciado en mayo de 2026 que crearía un proveedor global de ingredientes con capacidades integrales. Esta fusión es crítica para la",
+      "summary": "Ingredion (EE.UU.) adquiere Tate & Lyle (Reino Unido) en operación anunciada en mayo de 2026. La fusión crea un proveedor global de ingredientes con capacidades ampliadas, impactando directamente la c",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2407,7 +2373,7 @@
     },
     {
       "title": "Itau BBA downgrades Coca-Cola Femsa to market perform with $116 target - scanx.trade",
-      "summary": "Itau BBA redujo su recomendación sobre Coca-Cola Femsa a market perform con precio objetivo de $116, señalando una postura menos optimista sobre el embotellador. Esta posición de un banco de inversión",
+      "summary": "Itau BBA redujo la calificación de Coca-Cola FEMSA a market perform con un precio objetivo de $116. Esta rebaja de analista es relevante para la industria de bebidas en Latinoamérica, donde FEMSA es e",
       "companies": [
         "The Coca-Cola Company",
         "Coca-Cola FEMSA"
@@ -2418,18 +2384,8 @@
       "region": "Mundial"
     },
     {
-      "title": "U.S. Retail Alcohol Sales Fell 2.4% Ahead of Thanksgiving",
-      "summary": "Las ventas minoristas de alcohol en EE.UU. cayeron 2.4% en valor previo a Thanksgiving, con una contracción de volumen aún más pronunciada del 4.2% interanual. Circana considera que se trata de un fen",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Retail Wine Sales Fell 3.7% From a Year Earlier in the Four Weeks Through Nov. 21",
-      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 3,7% en las cuatro semanas hasta el 21 de noviembre, con una caída de volumen (casos) del 5,1% compensada parcialmente por aumentos de precio. Este patr",
+      "title": "U.S. Retail Wine Sales Fell 3.7% in the Four Weeks Through Nov. 21",
+      "summary": "Las ventas de vino en retail estadounidense cayeron 3,7% en las cuatro semanas hasta el 21 de noviembre, según NielsenIQ, aunque registraron un repunte de 10,7% en la semana previa a Thanksgiving. Est",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2439,7 +2395,7 @@
     },
     {
       "title": "Bottle Logic Files for Chapter 11 Bankruptcy to Avoid Closure and Reorganize Ahead of Asset Sale",
-      "summary": "Bottle Logic Brewing, cervecería artesanal con base en Anaheim, California, presentó una solicitud de reorganización bajo el Capítulo 11 de quiebra para estabilizarse antes de proceder a la venta de s",
+      "summary": "Bottle Logic Brewing, cervecería artesanal de Anaheim, California, presentó una solicitud de Chapter 11 para reorganización y evitar el cierre de operaciones. La medida es un paso previo a la venta de",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2448,41 +2404,19 @@
       "region": "Mundial"
     },
     {
-      "title": "A Bigger Dividend, but Sluggish Beer Volumes: Is AB InBev (BUD) a Defensive Pick for 2027? - Yahoo Finance",
-      "summary": "AB InBev aumenta dividendos pero enfrenta caída en volúmenes de cerveza, generando debate sobre su viabilidad como inversión defensiva para 2027. La mayor cervecería global mantiene retorno de capital",
+      "title": "Molson Coors at Morgan Stanley conference: portfolio shift gains pace By Investing.com - Investing.com Canada",
+      "summary": "Molson Coors aceleró su reposicionamiento de portafolio durante la conferencia de Morgan Stanley, estrategia enfocada en fortalecer marcas premium y reducir presencia en segmentos de bajo margen. Este",
       "companies": [
-        "AB InBev"
+        "Molson Coors"
       ],
       "segments": [
-        "consumer_market_trends"
+        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
-      "title": "Jefferies Says Diageo Is Best Placed Among Spirits Giants to Gain From the U.S. Canned Cocktail Boom - Vinetur",
-      "summary": "Jefferies posiciona a Diageo como el líder mejor preparado entre los gigantes de destilados para capitalizar el crecimiento de cócteles enlatados en EE.UU. Este segmento representa una oportunidad est",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monster Beverage (MNST) to Host Investor Meeting and Morgan Stanley Conference Appearance - GuruFocus",
-      "summary": "Monster Beverage participará en una conferencia de Morgan Stanley y realizará reuniones con inversores, señalando actividad estratégica de relaciones con el mercado de capitales. Este tipo de aparicio",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Beer Sales in Germany Fell 1.6% in October",
-      "summary": "Las ventas de cerveza en Alemania cayeron 1,6% en octubre, aunque las exportaciones crecieron 3,6% interanual según la Asociación de Cerveceros Alemana. Esta divergencia indica presión en el mercado d",
+      "title": "France’s Organic Wine Sales Fall for the First Time",
+      "summary": "Las ventas de vino orgánico en Francia cayeron 2,1% en 2025, marcando la primera contracción del sector tras años de crecimiento. Los productores de la región orgánica más grande de Francia solicitan ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2491,8 +2425,8 @@
       "region": "Mundial"
     },
     {
-      "title": "France’s Organic Wine Sales Fall for the First Time",
-      "summary": "Las ventas de vino orgánico en Francia cayeron 2,1% en 2025, marcando la primera contracción después de años de crecimiento sostenido. La caída afecta principalmente a la región productora más grande ",
+      "title": "Beer Sales in Germany Fell 1.6% in October",
+      "summary": "Las ventas de cerveza en Alemania cayeron 1,6% en octubre, según la Asociación de Cerveceros Alemanes, mientras que los volúmenes de exportación crecieron 3,6% interanual. Este dato refleja una debili",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2502,7 +2436,7 @@
     },
     {
       "title": "U.S. Sales of Nonalcoholic Beer Rose 8.8% in the Four Weeks Through Nov. 14",
-      "summary": "Las ventas de cerveza sin alcohol en EE.UU. crecieron 8,8% en las cuatro semanas hasta el 14 de noviembre, con un aumento de volumen en cajas del 7,3%, mientras que la cerveza artesanal registró una c",
+      "summary": "Las ventas de cerveza sin alcohol en EE.UU. crecieron 8,8% en las cuatro semanas hasta el 14 de noviembre, con incremento de volumen de 7,3%, mientras que la cerveza artesanal retrocedió 5,4%. Este de",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2512,7 +2446,7 @@
     },
     {
       "title": "European Business Groups Urge Swift Approval of E.U. Trade Deal With India",
-      "summary": "Grupos empresariales europeos presionan por la aprobación rápida de un acuerdo comercial UE-India que eliminaría o reduciría aranceles en el 96,6% de las exportaciones de bienes europeos. La industria",
+      "summary": "Grupos empresariales europeos presionan para acelerar la aprobación de un tratado comercial UE-India que reduciría o eliminaría aranceles en el 96,6% de las exportaciones de bienes de la UE. La indust",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2522,7 +2456,7 @@
     },
     {
       "title": "Coca-Cola (NYSE:KO) Moves Closer To A Capital-Light Business Structure - Kalkine Media",
-      "summary": "Coca-Cola avanza hacia un modelo de negocio capital-light, reduciendo su intensidad de inversión en activos fijos. Este cambio estratégico implica mayor externalización de operaciones de manufactura y",
+      "summary": "Coca-Cola avanza hacia un modelo de negocio capital-light, reduciendo inversiones en activos fijos y trasladando responsabilidades operacionales a embotelladores. Esta estrategia mejora márgenes, gene",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2533,7 +2467,7 @@
     },
     {
       "title": "Tea ingredients’ versatility give rise to new product innovation",
-      "summary": "La versatilidad de ingredientes de té está impulsando innovación en nuevos productos de bebidas, con marcas como MartinBauer capitalizando en la tendencia de salud y bienestar. Los consumidores buscan",
+      "summary": "La versatilidad de ingredientes de té está impulsando innovación de productos en la industria de bebidas, con MartinBauer destacando que las tendencias de salud y bienestar refuerzan la posición del t",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2542,8 +2476,18 @@
       "region": "Mundial"
     },
     {
+      "title": "2026 a record-breaking year for no-and-low – The Brewers Journal",
+      "summary": "Se proyecta que el mercado de cervezas sin y bajas en alcohol alcanzará 250 millones de pintas en 2026, con 30 millones de pintas solo en diciembre, según la Asociación Británica de Cerveceros y Pubs.",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "non_alcoholic_beverages"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Grupo HEINEKEN assume naming rights de área estratégica na CCXP 2026 e expande mercado de bebidas sem álcool - Brasil Inovador",
-      "summary": "Heineken asumió naming rights de un área estratégica en la CCXP 2026 (Comic Con Experience), la mayor convención de entretenimiento de América Latina. Esta iniciativa refleja la apuesta del grupo en e",
+      "summary": "Heineken asumió los derechos de denominación de un área estratégica en la CCXP 2026 (Comic Con Experience), la feria de entretenimiento más grande de Latinoamérica. Este movimiento refleja la estrateg",
       "companies": [
         "Heineken"
       ],
@@ -2554,21 +2498,21 @@
       "region": "Regional"
     },
     {
-      "title": "Indecopi inspecciona puntos de venta de cerveza tras denuncia de Heineken contra Backus: ¿qué está bajo evaluación? - El Comercio Perú",
-      "summary": "Indecopi (autoridad de competencia peruana) inspecciona puntos de venta tras denuncia de Heineken contra Backus, el líder cervecero regional. La investigación evalúa posibles prácticas anticompetitiva",
+      "title": "PepsiCo is shifting its beverage strategy: less reliance on traditional soft drinks and increased investment in Gatorade, Celsius, and Pepsi Zero Sugar - Revista Merca2.0",
+      "summary": "PepsiCo reorienta su estrategia de bebidas reduciendo dependencia de refrescos tradicionales e incrementando inversión en categorías de alto crecimiento: Gatorade (deportiva), Celsius (energética) y P",
       "companies": [
-        "Heineken",
-        "Backus"
+        "PepsiCo",
+        "Celsius Holdings"
       ],
       "segments": [
         "consumer_market_trends",
-        "distribution_execution"
+        "ma_and_strategy"
       ],
-      "region": "Regional"
+      "region": "Mundial"
     },
     {
       "title": "Coca-Cola HBC takes bigger slice of Africa’s beverage market with CCBA deal - Marketing Edge",
-      "summary": "Coca-Cola HBC (embotellador del grupo Coca-Cola) expandió su presencia en mercados africanos a través de un acuerdo con CCBA (Coca-Cola Bottling Africa). Esta operación refuerza la posición del embote",
+      "summary": "Coca-Cola HBC, embotellador de Coca-Cola Company, expandió su presencia en mercados africanos mediante un acuerdo estratégico con CCBA (Coca-Cola Bottling Africa). Esta operación refuerza la posición ",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2579,31 +2523,41 @@
       "region": "Mundial"
     },
     {
-      "title": "Bintani acquires Konvoy Kegs",
-      "summary": "Bintani adquirió el negocio de pooling de barriles de Konvoy Kegs en Australia y Nueva Zelanda, expandiendo su oferta de servicios a la industria cervecera. La operación mantiene la base de clientes, ",
-      "companies": [],
+      "title": "Coca-Cola HBC issues 21 million shares to complete CCBA acquisition - Windhoek Observer",
+      "summary": "Coca-Cola HBC completó la adquisición de CCBA mediante la emisión de 21 millones de acciones, consolidando su posición en mercados estratégicos. Esta operación de M&A representa una expansión territor",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
       "segments": [
-        "consumer_market_trends",
         "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
-      "title": "Döhler, Danone, and Innocent Drinks Launch Pioneering Consortium - The National Law Review",
-      "summary": "Dohler, Danone e Innocent Drinks formaron un consorcio pionero para colaborar en iniciativas estratégicas de la industria de bebidas. Esta alianza entre un proveedor de ingredientes/tecnología (Dohler",
-      "companies": [
-        "Danone"
-      ],
+      "title": "U.S. Retail Wine Sales Fell 3.7% From a Year Earlier in the Four Weeks Through Nov. 21",
+      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 3,7% en las cuatro semanas hasta el 21 de noviembre, con un descenso más pronunciado en volumen (-5,1% en ventas por cajas) que en valor. Este patrón re",
+      "companies": [],
       "segments": [
-        "consumer_market_trends"
+        "consumer_market_trends",
+        "distribution_execution"
       ],
       "region": "Mundial"
     },
     {
-      "title": "A.G. Barr p.l.c. (LSE:BAG) Rises as Core Brands Outpace the Soft Drinks Market and Supply Problems Fade - kalkine.co.uk",
-      "summary": "A.G. Barr p.l.c., empresa cotizada en LSE, experimenta crecimiento impulsado por sus marcas core que superan el desempeño del mercado general de bebidas. La resolución de problemas de supply chain per",
+      "title": "U.S. Retail Alcohol Sales Fell 2.4% Ahead of Thanksgiving",
+      "summary": "Las ventas minoristas de alcohol en EE.UU. cayeron 2.4% antes de Thanksgiving, con una contracción de volumen del 4.2% interanual. Circana atribuye la caída a factores temporales, sugiriendo una desac",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Jefferies Says Diageo Is Best Placed Among Spirits Giants to Gain From the U.S. Canned Cocktail Boom - Vinetur",
+      "summary": "Jefferies posiciona a Diageo como el mejor preparado entre los gigantes de destilados para capitalizar el boom de cócteles enlatados en EE.UU. Este análisis es estratégico para la industria de bebidas",
       "companies": [
-        "AG Barr"
+        "Diageo"
       ],
       "segments": [
         "consumer_market_trends"
