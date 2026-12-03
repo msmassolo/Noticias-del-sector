@@ -1,328 +1,4 @@
 {
-  "2026-11-25": [
-    {
-      "title": "Consumo en rojo: las ventas en supermercados cayeron 3% en septiembre y acumulan nueve meses en baja",
-      "summary": "Las ventas en supermercados cayeron 3% en septiembre versus 2024, acumulando nueve meses consecutivos de caída según datos del INDEC. El descenso acumulado enero-septiembre alcanza 2,9% a precios cons",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Creció el consumo en mayoristas y shoppings y sigue bajo en supermercados",
-      "summary": "Las ventas en supermercados cayeron 3% en septiembre versus el mismo mes del año anterior, continuando una tendencia negativa acumulada en el año. Mientras tanto, mayoristas y shoppings mostraron repu",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "PepsiCo cambia su estrategia de bebidas: menos dependencia del refresco tradicional y más inversiones en Gatorade, Celsius y Pepsi Zero Sugar",
-      "summary": "PepsiCo reorienta su estrategia de bebidas reduciendo dependencia de refrescos tradicionales e incrementando inversiones en marcas de mayor margen como Gatorade, Celsius y Pepsi Zero Sugar. Este movim",
-      "companies": [
-        "PepsiCo",
-        "Celsius Holdings"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "supply_chain_commodities"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Heineken habría denunciado a Backus ante Indecopi por presunto abuso de posición dominante - Perú Retail",
-      "summary": "Heineken presentó una denuncia ante Indecopi (autoridad de competencia peruana) contra Backus por presunto abuso de posición dominante en el mercado cervecero peruano. Este caso es estratégico para la",
-      "companies": [
-        "Heineken",
-        "Backus"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Bebidas sin alcohol: la nueva tendencia que transforma el mercado de licores - HSB Noticias",
-      "summary": "El mercado de bebidas sin alcohol está experimentando un crecimiento acelerado que está transformando la industria de licores a nivel global. Esta tendencia refleja cambios en el comportamiento del co",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Constellation Brands Argues Colorado Franchise Law Supports CDC Termination; Brand Rights Valued in Hundreds of Millions",
-      "summary": "Constellation Brands apela en Colorado para rescindir su contrato de distribución con Coors Distributing Company (propiedad de Molson Coors), que comercializa su portafolio en Denver. El litigio invol",
-      "companies": [
-        "Molson Coors",
-        "Constellation Brands"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Gallo, Major Suppliers to Exit NY’s Empire Merchants",
-      "summary": "Empire Merchants, el segundo mayor distribuidor de vinos y espirituosos en Nueva York, está cerrando sus operaciones en el área metropolitana tras la pérdida de proveedores clave como Gallo. Este even",
-      "companies": [
-        "E. & J. Gallo Winery"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Tetra Pak enters new packaging category with paper-based solution for spoonable foods | FoodBev Media",
-      "summary": "Tetra Pak lanzó Tetra Reva, una solución de envase a base de papel para alimentos de consistencia espesa (yogur, postres, alternativas plant-based, quesos blandos), posicionándose como la primera opci",
-      "companies": [
-        "Tetra Pak"
-      ],
-      "segments": [
-        "ma_and_strategy",
-        "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Heineken acquires 304 Stonegate Group pubs – The Brewers Journal",
-      "summary": "Heineken UK adquirió 304 pubs de Stonegate Group, expandiendo su negocio Star Pubs de 2,300 a aproximadamente 2,600 locales. Esta es la inversión más significativa en pubs británicos en años recientes",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Top U.S. cordial and liqueur brands posted 1% growth through September",
-      "summary": "El mercado estadounidense de licores y cordiales registró crecimiento modesto del 1% hasta septiembre en un contexto de desaceleración general del sector spirits. Las marcas Aperol, Cointreau, 99 y So",
-      "companies": [
-        "Campari Group",
-        "Remy Cointreau"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Verlinvest increases Oatly stake as China Resources prepares to exit | FoodBev Media",
-      "summary": "Verlinvest, firma de inversión belga, aumentará su participación en Oatly a ~42.6% tras adquirir la participación indirecta de China Resources en la empresa sueca de bebidas de avena. Esta operación r",
-      "companies": [
-        "Oatly"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Moët Hennessy shifts New York distribution to Southern Glazer’s for 2027",
-      "summary": "Moët Hennessy, división de bebidas alcohólicas premium de LVMH, trasladará su distribución en Nueva York a Southern Glazer's a partir de 2027, dejando a Empire Merchants sin este portafolio estratégic",
-      "companies": [
-        "LVMH Wines & Spirits"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "How Kroger, Sam’s Club signal retail media’s future",
-      "summary": "Kroger y Sam's Club están transformando sus estrategias de retail media, migrando desde el modelo tradicional de pagos por espacio físico (estantes, puntas de góndola) hacia plataformas basadas en dat",
-      "companies": [
-        "Walmart"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "October Hands Out Beer Growth; 19 of Top 25 Vendors Improve Trends vs. September",
-      "summary": "La cerveza mostró crecimiento en octubre en canal off-premise (retailing) en EE.UU., con 19 de los 25 principales proveedores mejorando su desempeño versus septiembre, según Circana. Este dato indica ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monster Beverage Corporation to Host Investor Meeting and Participate in Morgan Stanley Consumer & Retail Conference - Quiver Quantitative",
-      "summary": "Monster Beverage participará en la Conferencia de Consumo y Retail de Morgan Stanley, uno de los principales eventos de inversionistas del sector. Este tipo de participaciones señalan movimientos estr",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "GLP-1: Is snacking the next big drinks occasion?",
-      "summary": "El uso de medicamentos GLP-1 para pérdida de peso alcanza 7% de la población británica, generando un impacto potencial significativo en la industria de bebidas. Según Circana, los consumidores que usa",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Italian Wine Group Publishes First Guidance on E.U. Packaging Rules for Wineries",
-      "summary": "Italian Wine Group publica orientaciones sobre nuevas regulaciones de empaque de la UE para bodegas, estableciendo que las botellas llenadas antes del 12 de agosto requieren prueba individual de cuánd",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola Europacific Partners Faces EU Antitrust Probe Over Pricing and Trade Restrictions - Lawyer Monthly",
-      "summary": "La Comisión Europea inició una investigación antimonopolio contra Coca-Cola Europacific Partners por prácticas de fijación de precios y restricciones comerciales. La sonda examina posibles abuso de po",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "FTSE 100 Large Cap Value Stock Diageo plc (LSE:DGE) in Focus: Premium Spirits Demand Faces a Fresh Reality Check - kalkine.co.uk",
-      "summary": "Diageo enfrenta una desaceleración en la demanda de spirits premium, ajustando expectativas de crecimiento. Este movimiento refleja cambios en comportamiento de consumidores post-inflación y presión s",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monster Beverage Corporation $MNST Stock: Healthcare of Ontario Pension Plan Trust Fund Raises Stake - MarketBeat",
-      "summary": "Healthcare of Ontario Pension Plan Trust Fund incrementó su participación accionaria en Monster Beverage Corporation, señalando confianza institucional en la compañía de bebidas energéticas. Este movi",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Is Monster Beverage (NASDAQ:MNST) Maintaining Its Competitive Edge? - Kalkine Media",
-      "summary": "Análisis sobre la posición competitiva de Monster Beverage en el mercado de bebidas energéticas. La noticia evalúa si Monster mantiene su ventaja competitiva en un segmento de alto crecimiento donde c",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "EU spirits and liqueur exports jumped 12% in 2026’s first nine months",
-      "summary": "Las exportaciones de bebidas espirituosas y licores de la UE crecieron 12% en los primeros nueve meses de 2026, alcanzando €6.946 mil millones. El mercado estadounidense fue el principal motor de este",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Laird Superfood expands Instant Coffee Portfolio",
-      "summary": "Laird Superfood lanza dos nuevas líneas de café instantáneo funcional (con lion's mane y chaga) y café instantáneo con electrolitos, ampliando su portafolio de productos ready-to-drink. La estrategia ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Hatch Mansfield enters alcohol-free category - Harpers Wine & Spirit Trade News",
-      "summary": "Hatch Mansfield, distribuidor premium de vinos, ingresa a la categoría de bebidas sin alcohol mediante la adición de NINO, un té espumante suizo premium fundado en 2023. La marca se posiciona como beb",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola revives iconic Gold Spot with a new can format and quick-commerce launch - MediaNews4U",
-      "summary": "Coca-Cola revive la marca icónica Gold Spot con un nuevo formato de lata y distribución a través de quick-commerce. La iniciativa combina innovación en packaging con estrategia omnicanal, aprovechando",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Deutsche Bank turns cautious on Coca-Cola Europacific Partners after strong rally. - Investing.com Nigeria",
-      "summary": "Deutsche Bank redujo su recomendación de inversión en Coca-Cola Europacific Partners (CCEP) tras una fuerte suba de cotización, señalando valoraciones menos atractivas. CCEP es el embotellador de Coca",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola CFO John Murphy to retire. Here are his 3 pieces of career advice after nearly 40 years at the company - Fortune",
-      "summary": "John Murphy, CFO de Coca-Cola durante casi 40 años, se retira de la compañía. Este cambio en la cúpula financiera de uno de los mayores competidores globales en bebidas requiere monitoreo para identif",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Constellation Brands asks court to let it end Colorado distributor deal worth hundreds of millions",
-      "summary": "Constellation Brands, productor de bebidas alcohólicas de envergadura global, busca mediante una acción judicial terminar un acuerdo de distribución en Colorado avaluado en cientos de millones de dóla",
-      "companies": [
-        "Constellation Brands"
-      ],
-      "segments": [
-        "distribution_execution",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Walmart rolls back prices as Target remakes the food aisle",
-      "summary": "Walmart y Target reportaron sólidos resultados en Q3 con dinamismo en categoría alimentos, pero con estrategias divergentes. Walmart priorizó rollback de precios en productos de despensa y innovación ",
-      "companies": [
-        "Walmart"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    }
-  ],
   "2026-11-26": [
     {
       "title": "Cervecería y Maltería Quilmes apuesta al mercado de cerveza sin alcohol - Perspectiva Sur",
@@ -2558,6 +2234,433 @@
       "summary": "Jefferies posiciona a Diageo como el mejor preparado entre los gigantes de destilados para capitalizar el boom de cócteles enlatados en EE.UU. Este análisis es estratégico para la industria de bebidas",
       "companies": [
         "Diageo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    }
+  ],
+  "2026-12-03": [
+    {
+      "title": "En el mes de la Navidad, una planta de Coca Cola dejÃ³ sin trabajo a 75 familias",
+      "summary": "Coca-Cola cerró operaciones en su planta de Tucumán (operada por Arca Continental) despidiendo a 75 trabajadores sin previo aviso durante diciembre. Este cierre de una de las cuatro embotelladoras de ",
+      "companies": [
+        "The Coca-Cola Company",
+        "Arca Continental"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Walmart transforma su modelo de negocio: publicidad, membresías y servicios digitales impulsan sus márgenes más allá de los supermercados",
+      "summary": "Walmart está diversificando sus fuentes de ingresos más allá del retail tradicional, impulsando márgenes mediante publicidad, membresías y servicios digitales. La marca propia bettergoods alcanzó mil ",
+      "companies": [
+        "Walmart"
+      ],
+      "segments": [
+        "distribution_execution",
+        "financial_results"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Tiendas 3A del Grupo AJE se expande en provincias: ¿dónde está su primer local fuera de Lima?",
+      "summary": "Grupo AJE expande su cadena de tiendas de descuento 3A fuera de Lima con apertura en Ica, marcando su entrada estratégica al mercado de provincias. Esta expansión territorial refuerza la presencia de ",
+      "companies": [
+        "AJE Group"
+      ],
+      "segments": [
+        "ma_and_strategy",
+        "marketing_innovation"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Grupo AJE: Augusto Bauer dejará el cargo de CEO adjunto tras 10 años en la compañía",
+      "summary": "Augusto Bauer se retira como CEO adjunto de Grupo AJE al finalizar 2024 tras 10 años en la compañía. El ejecutivo fue clave en la expansión internacional de la multinacional peruana, uno de los mayore",
+      "companies": [
+        "AJE Group"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "La facturación de las exportaciones chilenas de vino embotellado cae un 5,7% - Vinetur",
+      "summary": "Las exportaciones chilenas de vino embotellado registraron una caída de 5,7% en facturación, afectando a uno de los principales competidores regionales en el segmento premium de bebidas alcohólicas. C",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Constellation Bets on SpikedAde Longevity Even if Hard Sports Drinks Turn ‘Faddish’",
+      "summary": "Constellation Brands adquirió SpikedAde, una bebida deportiva alcohólica (vodka+bebida energética), y la posiciona como apuesta estratégica en el emergente segmento de hard sports drinks. La empresa c",
+      "companies": [
+        "Constellation Brands"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The 50 Best Spirits of 2026",
+      "summary": "Jim Beam pausó producción durante un año y Diageo frenó operaciones en destilerías de Tennessee y Texas, reflejando ajustes en la oferta del segmento de whiskey. Estos movimientos de los mayores produ",
+      "companies": [
+        "Diageo",
+        "Beam Suntory"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "PepsiCo is shifting its beverage strategy: less reliance on traditional soft drinks and increased investment in Gatorade, Celsius, and Pepsi Zero Sugar - Revista Merca2.0",
+      "summary": "PepsiCo está reorientando su estrategia de bebidas, reduciendo dependencia de refrescos tradicionales e incrementando inversión en Gatorade, Celsius y Pepsi Zero Sugar. Este movimiento refleja la adap",
+      "companies": [
+        "PepsiCo",
+        "Celsius Holdings"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Celsius vs. Monster Beverage: Which Energy Drink Stock Is a Better Buy for 2027? - Nasdaq",
+      "summary": "Análisis comparativo de dos líderes del mercado de bebidas energéticas: Celsius y Monster Beverage. Ambas empresas compiten en el segmento de alto crecimiento de energy drinks, donde Celsius ha ganado",
+      "companies": [
+        "Monster Beverage",
+        "Celsius Holdings"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Stifel reiterates Monster Beverage stock Buy rating on growth outlook By Investing.com - Investing.com Canada",
+      "summary": "Stifel mantiene su recomendación de compra para Monster Beverage basándose en perspectivas de crecimiento favorable. Esta validación de un analista relevante sobre uno de los mayores competidores glob",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Campari Group bunks up with Lion in Australia for RTD sales, distribution - Global Drinks Intel",
+      "summary": "Campari Group estableció una alianza estratégica con Lion en Australia para expandir sus ventas de bebidas listas para consumir (RTD) y mejorar su red de distribución. Lion, uno de los mayores distrib",
+      "companies": [
+        "Campari Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Reliance Consumer Products enters prebiotic soda segment with Campa POP launch - ET Retail",
+      "summary": "Reliance Consumer Products lanza Campa POP, una bebida de soda prebiótica, expandiendo su portafolio hacia el segmento de bebidas funcionales de mayor valor. Este movimiento refleja la tendencia globa",
+      "companies": [
+        "Poppi"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage Corporation (MNST) Discusses International Expansion and Affordable Brand Distribution - Slideshow - Seeking Alpha",
+      "summary": "Monster Beverage Corporation presenta estrategia de expansión internacional y distribución de marca accesible, señalando apuestas clave en mercados emergentes y segmentos de precio más competitivos. E",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Pernod Ricard Sues India Over Restrictions on Bulk Scotch Imports",
+      "summary": "Pernod Ricard demanda al gobierno indio por restricciones a importaciones de whisky escocés en granel, argumentando que las garantías financieras exigidas para desaduanamiento elevan significativament",
+      "companies": [
+        "Pernod Ricard"
+      ],
+      "segments": [
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Dave Lewis: Diageo must be a better alcohol category leader",
+      "summary": "El CEO de Diageo, Dave Lewis, anunció una reestructuración en la gestión de categorías de bebidas alcohólicas, reconociendo que ni siquiera líderes del mercado lo hacen bien. La estrategia busca aline",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coca-Cola and Hershey focus on human connection for holidays as AI fatigue grows",
+      "summary": "Coca-Cola y Hershey ajustan su estrategia de marketing navideño pivotando desde contenido generado por IA hacia campañas centradas en conexión humana, nostalgia y tradiciones compartidas, en respuesta",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coca-Cola To Bring Its Beverage Brands To 7,600 Cinema Screens Across 9 Countries Under New Global Deal - Stocktwits",
+      "summary": "Coca-Cola cerró un acuerdo global para distribuir sus marcas de bebidas en 7,600 pantallas de cine en 9 países. Esta estrategia de captación refuerza presencia en puntos de venta de alto tráfico y con",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "No and low beer to hit record high as stout sales surge",
+      "summary": "El mercado de cervezas sin alcohol y bajas en alcohol en Reino Unido alcanzará un récord histórico de casi 250 millones de pintas en 2026, con proyecciones de 30 millones solo en diciembre. Este creci",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke - Investing.com",
+      "summary": "Regal Cinemas cambió sus derechos de servicio exclusivo (pouring rights) de PepsiCo a The Coca-Cola Company, ampliando la presión sobre el negocio de bebidas de PepsiCo. Esta pérdida de distribución e",
+      "companies": [
+        "The Coca-Cola Company",
+        "PepsiCo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Brown-Forman earnings on deck as spirits slump tests holiday quarter - Investing.com",
+      "summary": "Brown-Forman reportará resultados en un trimestre crítico de fiestas enfrentando una caída en la demanda de destilados, sector clave vinculado al segmento de bebidas alcohólicas de consumo masivo. Los",
+      "companies": [
+        "Brown-Forman"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The 2026 ‘Power Brands’ Finding Growth In the On- and Off-Premise",
+      "summary": "Marcas de cerveza que priorizan simultáneamente canales on-premise (bares, restaurantes) y off-premise (retail) están ganando participación de mercado, según análisis de la National Beer Wholesalers A",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Sales of Prepared Cocktails Rise 4.8% Ahead of the Holidays",
+      "summary": "Las ventas de cócteles preparados en EE.UU. crecieron 4.8% previo a las festividades, con cócteles a base de destilados liderando con un incremento de 23.5% en los cuatro meses previos a noviembre. Es",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Retail Wine Sales Fell 3.7% in the Four Weeks Before Thanksgiving",
+      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 3,7% en las cuatro semanas previas a Thanksgiving, aunque registraron un repunte del 10,7% en la última semana del período. Este dato de NielsenIQ es in",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Bone and joint support beverages serve as ‘everyday investment’ to overall health",
+      "summary": "Crece la categoría de bebidas funcionales enfocadas en salud ósea y articular, posicionándose como inversión diaria en bienestar. BENEO identifica oportunidad de expansión en mercados de EEUU y Canadá",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg is using eye-tracking data to rethink how it buys ads - Business Insider",
+      "summary": "Carlsberg implementa tecnología de eye-tracking para optimizar su estrategia de compra de publicidad, mejorando la efectividad de sus inversiones en medios. Esta innovación en marketing científico per",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage stock rating held at Market Perform by Bernstein SocGen after investor day By Investing.com - Investing.com UK",
+      "summary": "Bernstein SocGen mantiene calificación de Market Perform para Monster Beverage tras su investor day, señalando cautela del mercado respecto a perspectivas del principal competidor global en bebidas en",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Diageo debuts Captain Morgan, Rumple Minze small-format pouches in US - Global Drinks Intel",
+      "summary": "Diageo lanzó botellas de formato pequeño (pouches) para Captain Morgan y Rumple Minze en el mercado estadounidense. Esta innovación de packaging responde a tendencias de consumo de porciones individua",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage’s international growth and capital efficiency justify premium valuation, says Jefferies - Proactive financial news",
+      "summary": "Jefferies respalda la valoración premium de Monster Beverage argumentando que su crecimiento internacional y eficiencia de capital lo justifican. Esta posición de un analista clave influye en la perce",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Fevertree Drinks (AIM:FEVR) Stock Looks Below Fair Value Following A 60% Slide - Yahoo Finance",
+      "summary": "Fevertree Drinks, fabricante de bebidas mixers premium cotizado en AIM, ha experimentado una caída accionaria del 60% pero analistas consideran que la acción está subvaluada. Este movimiento refleja p",
+      "companies": [
+        "Fevertree Drinks"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Beer Sales Fell 1.7% Ahead of Thanksgiving",
+      "summary": "Las ventas de cerveza en EE.UU. cayeron 1.7% previo a Thanksgiving, con debilitamiento en demanda general pero crecimiento significativo del segmento sin alcohol (+8.6%). Este patrón refleja un cambio",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Wine Sales Per Resident in France Fell 43.7% From 2000 to 2025",
+      "summary": "Las ventas de vino per cápita en Francia cayeron 43,7% entre 2000 y 2025, impulsando una contracción significativa en el consumo total de alcohol en el país. Este dato refleja cambios estructurales en",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coca-Cola, Regal Global Entertainment Form Beverage Partnership - marketscreener.com",
+      "summary": "Coca-Cola estableció una alianza estratégica con Regal Global Entertainment para la distribución y comercialización de bebidas. La asociación amplía los canales de distribución de Coca-Cola hacia el s",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Norway’s Spirits Sales Fell 5.8% in the Third Quarter",
+      "summary": "Las ventas de bebidas alcohólicas en Noruega cayeron 5.8% en Q3 2026, marcando el segundo trimestre consecutivo de declive y acumulando una caída de 3.9% en los primeros nueve meses del año. Esta cont",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Alcohol Sales Fall 1.4% Despite a Pre-Thanksgiving Boost",
+      "summary": "Las ventas de alcohol en EE.UU. cayeron 1.4% en las últimas cuatro semanas según NielsenIQ, aunque las compras previas a Thanksgiving moderaron la caída. Los cócteles listos para consumir ganaron trac",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Stifel on Monster Beverage (MNST): 'Strong Growth & Long-Runway for Category Development' - StreetInsider",
+      "summary": "Stifel emite análisis positivo sobre Monster Beverage, destacando crecimiento sostenido y potencial prolongado de desarrollo en la categoría de bebidas energéticas. Esta evaluación de un banco de inve",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage stock rating reaffirmed by Piper Sandler after Investor Day By Investing.com - Investing.com",
+      "summary": "Piper Sandler reafirmó su calificación sobre acciones de Monster Beverage tras su Investor Day, reflejando confianza en la estrategia corporativa del competidor clave. Este movimiento de analistas señ",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Jefferies says Monster Beverage’s international growth and capital efficiency support a premium valuation. - Pluang",
+      "summary": "Jefferies respalda una valuación premium para Monster Beverage basada en su crecimiento internacional y eficiencia de capital. Esta perspectiva de un banco de inversión de renombre refleja confianza e",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage (MNST) Could Be 13% Undervalued Following Jefferies International Growth Note - Simply Wall St",
+      "summary": "Jefferies proyecta que Monster Beverage podría estar subvaluada en 13% según análisis de crecimiento internacional. La revaluación de la firma de inversión sugiere oportunidades de expansión global pa",
+      "companies": [
+        "Monster Beverage"
       ],
       "segments": [
         "consumer_market_trends"
