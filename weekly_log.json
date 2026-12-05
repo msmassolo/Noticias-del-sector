@@ -2418,8 +2418,20 @@
   ],
   "2026-12-05": [
     {
+      "title": "Walmart abre 42 nuevas tiendas en tres meses: Bodega Aurrera concentra la expansión de la empresa en México",
+      "summary": "Walmart abrió 42 nuevas tiendas en tres meses en México, con 36 correspondientes a Bodega Aurrera, enfocándose en el formato express. Esta expansión agresiva de canales de distribución de bajo precio ",
+      "companies": [
+        "Walmart"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "Tecate encontró en Kemonito y Kemalito la fórmula para explicar su quitapón sin infringir restricciones publicitarias",
-      "summary": "Tecate lanzó una campaña creativa para promocionar su producto Quitapón utilizando los personajes Kemonito y Kemalito de la CMLL, demostrando la apertura de botella en el cuadrilátero de la Arena Méxi",
+      "summary": "Tecate lanzó una campaña creativa para promocionar Quitapón (su mecanismo de apertura de botella) utilizando a Kemonito y Kemalito, personajes de lucha libre, en una acción en la Arena México. La estr",
       "companies": [
         "Heineken"
       ],
@@ -2431,7 +2443,7 @@
     },
     {
       "title": "Cervezas, aguas y más: la apuesta de CCU Argentina para un consumo que se reinventa - Informate Salta",
-      "summary": "CCU Argentina actualiza su portafolio de bebidas ante cambios en patrones de consumo, expandiendo más allá de cerveza hacia categorías como agua y otras bebidas. Esta estrategia de diversificación ref",
+      "summary": "CCU Argentina actualiza su portafolio de productos para adaptarse a cambios en patrones de consumo, expandiendo más allá de cervezas hacia categorías como aguas y otras bebidas. Esta diversificación e",
       "companies": [
         "CCU",
         "CCU"
@@ -2442,8 +2454,17 @@
       "region": "Regional"
     },
     {
+      "title": "Consumo masivo en Perú creció 5.9% al inicio de 2026 impulsado por alimentos y bebidas - Agencia Andina",
+      "summary": "El consumo masivo en Perú registró un crecimiento de 5.9% a inicio de 2026, con bebidas como categoría clave impulsora junto a alimentos. Este dato es relevante para empresas argentinas de bebidas con",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "Celsius Looks to ‘Stabilize’ In 2027 With Innovation, Smaller Cans",
-      "summary": "Celsius Holdings ajusta su estrategia tras el desempeño fuerte de su marca Alani Nu, reorientándose a estabilizar el crecimiento de su marca core Celsius mediante innovaciones que comenzarán en Q1 202",
+      "summary": "Celsius Holdings planea estabilizar su marca principal Celsius a partir de Q1 2027 mediante innovaciones, incluyendo lanzamiento de latas más pequeñas, tras un desempeño fuerte de su marca secundaria ",
       "companies": [
         "Celsius Holdings"
       ],
@@ -2455,7 +2476,7 @@
     },
     {
       "title": "Molson Coors Juggles Beyond Beer Expansion and Core Beer Support",
-      "summary": "Molson Coors lanzó su plan estratégico Horizon 2030, que busca fortalecer sus marcas de cerveza tradicionales mientras expande su portafolio hacia categorías beyond beer. Esta estrategia refleja la ne",
+      "summary": "Molson Coors presentó su plan estratégico Horizon 2030, que busca fortalecer su portafolio de marcas de cerveza tradicional mientras expande su presencia en categorías beyond beer (bebidas no alcohóli",
       "companies": [
         "Molson Coors"
       ],
@@ -2466,8 +2487,20 @@
       "region": "Mundial"
     },
     {
+      "title": "Les Bienheureux Acquires Three Martinique Rum Brands From Campari",
+      "summary": "Les Bienheureux adquirió tres marcas de ron de Martinica (Trois Rivières, La Mauny y Duquesne) a Campari, fortaleciendo su portafolio en destilados premium. La operación permite a la compañía francesa",
+      "companies": [
+        "Campari Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "What’s next for Guinness? Inside Diageo’s Project Comet",
-      "summary": "Diageo prepara el lanzamiento de Project Comet, una innovación para la marca Guinness que el CEO Dave Lewis califica como \"exciting\". El lanzamiento está planeado para muy pronto e incluirá una estrat",
+      "summary": "Diageo anuncia el lanzamiento de Project Comet, una innovación para la marca Guinness que el CEO Dave Lewis describe como 'emocionante' e inmediata. La iniciativa busca inyectar energía en la icónica ",
       "companies": [
         "Diageo"
       ],
@@ -2477,33 +2510,20 @@
       "region": "Mundial"
     },
     {
-      "title": "Rémy Cointreau’s First-Half Sales Rise 4.4% With a Lift From Cognac Shipments to China",
-      "summary": "Rémy Cointreau reportó crecimiento de ventas de 4.4% en primer semestre, impulsado por envíos de coñac hacia China. Sin embargo, la empresa anticipa que distribuidores chinos reducirán inventarios tra",
+      "title": "Drinks Beyond Beer Now Make Up Nearly 10% of Molson Coors’ Portfolio",
+      "summary": "Molson Coors ha expandido su portafolio no cervecero a casi 10% del negocio total, comparado con menos de 2% hace pocos años, impulsado por crecimiento en bebidas listas para beber (RTD cocktails) y n",
       "companies": [
-        "Remy Cointreau"
-      ],
-      "segments": [
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Costco’s Kirkland Signature Prebiotic Soda Is Here to Take On Poppi and Olipop - stupidDOPE",
-      "summary": "Costco lanzó su marca propia Kirkland Signature de bebida prebiotic soda, compitiendo directamente con marcas premium como Poppi y Olipop en el segmento de bebidas funcionales de rápido crecimiento. E",
-      "companies": [
-        "Olipop",
-        "Poppi",
-        "Costco"
+        "Molson Coors"
       ],
       "segments": [
         "consumer_market_trends",
-        "product_innovation"
+        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
       "title": "Heineken USA & Lagunitas to Combine Teams: Maggie Timoney to Exit, Bernardo Spielmann Appointed CEO",
-      "summary": "Heineken USA absorberá operativamente a Lagunitas a partir del 1 de enero, integrando ambas marcas bajo un liderazgo unificado. Simultáneamente, Maggie Timoney abandona la CEO de Heineken USA tras 8 a",
+      "summary": "Heineken USA absorberá operativamente a Lagunitas a partir del 1 de enero, integrando ambas marcas bajo un liderazgo único. Maggie Timoney dejará la dirección ejecutiva de Heineken USA después de 8 añ",
       "companies": [
         "Heineken"
       ],
@@ -2513,12 +2533,23 @@
       "region": "Mundial"
     },
     {
-      "title": "How Tesco Media and Carlsberg Britvic redefined soft drinks with Poppi – and generated £9.9m in launch sales - Performance Marketing World",
-      "summary": "Carlsberg Britvic lanzó Poppi, una bebida que redefinió el segmento de bebidas suaves, con ventas de £9.9M en el lanzamiento. La estrategia comercial colaboró con Tesco Media, utilizando marketing de ",
+      "title": "Coca-Cola gets revenge, snatches back 7,600 cinema screens from PepsiCo after KFC switch as $2.6 billion African bottling deal expands across 14 countries - Business Insider Africa",
+      "summary": "Coca-Cola recuperó 7.600 pantallas de cine que había perdido ante PepsiCo, reforzando su posición en distribución de puntos de venta premium en África. Simultáneamente, la compañía expande un acuerdo ",
       "companies": [
-        "Britvic",
-        "Poppi",
-        "Carlsberg Group"
+        "The Coca-Cola Company",
+        "PepsiCo"
+      ],
+      "segments": [
+        "distribution_execution",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "AB InBev's Mainstream Beer Sales Rise 2.1%: Is Premiumization Key? - NewsBreak: Local News & Alerts",
+      "summary": "AB InBev reporta un crecimiento del 2.1% en ventas de cerveza mainstream, señalando un cambio en la estrategia hacia premiumización. Este movimiento refleja la presión competitiva global en el segment",
+      "companies": [
+        "AB InBev"
       ],
       "segments": [
         "consumer_market_trends",
@@ -2527,8 +2558,8 @@
       "region": "Mundial"
     },
     {
-      "title": "AB InBev's Mainstream Beer Sales Rise 2.1%: Is Premiumization Key? - NewsBreak: Local News & Alerts",
-      "summary": "AB InBev reporta crecimiento de 2.1% en ventas de cervezas mainstream, señalando que la estrategia de premiumización está impulsando el desempeño del portafolio. Este dato es crítico para competidores",
+      "title": "AB InBev's Mainstream Beer Sales Rise 2.1%: Is Premiumization Key? - Zacks Investment Research",
+      "summary": "AB InBev reporta un crecimiento de 2.1% en ventas de cerveza mainstream, señalando que la estrategia de premiumización está impulsando resultados. Este movimiento es crítico para el liderazgo global d",
       "companies": [
         "AB InBev"
       ],
@@ -2540,7 +2571,7 @@
     },
     {
       "title": "Constellation Brands (NYSE:STZ) Rides a Pacifico Boom as Sales Climb Six Percent - Kalkine Media",
-      "summary": "Constellation Brands reportó un crecimiento de ventas del 6% impulsado por el desempeño de su marca Pacifico, uno de los principales competidores en la categoría de cervezas premium en mercados clave ",
+      "summary": "Constellation Brands reporta crecimiento de ventas del 6%, impulsado por la marca Pacifico. Este desempeño es relevante para la industria ya que Constellation es uno de los mayores productores de bebi",
       "companies": [
         "Constellation Brands"
       ],
@@ -2551,7 +2582,7 @@
     },
     {
       "title": "British Lawmakers Urge Ministers to Consider Support for Marston’s Brewery",
-      "summary": "Carlsberg Britvic planea cerrar una de las últimas grandes cervecerías de ale en barril del Reino Unido y su operación logística principal en verano de 2027, eliminando 303 empleos. Esta decisión afec",
+      "summary": "Carlsberg Britvic planea cerrar una de las últimas grandes cervecerías de ale en barril del Reino Unido y su principal operación logística en verano de 2027, eliminando 303 puestos de trabajo. La deci",
       "companies": [
         "Britvic",
         "Carlsberg Group"
@@ -2564,7 +2595,7 @@
     },
     {
       "title": "Döhler, Danone and Innocent Drinks team up to boost strawberry farming in Egypt | FoodBev Media",
-      "summary": "Döhler, Danone e Innocent Drinks formaron un consorcio multi-año para fortalecer la cadena de suministro de fresas en Egipto, mejorando medios de vida e innovación. La iniciativa incluye a asociacione",
+      "summary": "Döhler, Danone e Innocent Drinks formaron un consorcio multi-anual para fortalecer la cadena de suministro de fresas en Egipto, mejorando medios de vida e impulsando innovación. La alianza incluye a l",
       "companies": [
         "Danone"
       ],
@@ -2575,8 +2606,20 @@
       "region": "Mundial"
     },
     {
+      "title": "Coca-Cola is now the soda at Regal movie theaters, replacing PepsiCo. It's Coke's second big partnership win from PepsiCo in a few months. - Yahoo Finance",
+      "summary": "Coca-Cola arrebató a PepsiCo la exclusividad de bebidas en Regal Cinemas, una de las mayores cadenas de cines estadounidenses. Este es el segundo acuerdo estratégico importante que Coca-Cola gana a Pe",
+      "companies": [
+        "The Coca-Cola Company",
+        "PepsiCo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Booze News Weekly Roundup: Empire Merchants Announces Closure, Non-Alcoholic Wine Feels Holiday Season Boost, and More",
-      "summary": "Resumen de la industria de bebidas alcohólicas con focus en resultados H1 2026, colapso de Empire Merchants (distribuidor clave) y crecimiento del vino sin alcohol en temporada festiva. El cierre de E",
+      "summary": "Resumen de tendencias semanales en la industria de bebidas alcohólicas que incluye resultados del primer semestre 2026, el colapso de Empire Merchants (distribuidor), y un crecimiento notable en vinos",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2586,7 +2629,7 @@
     },
     {
       "title": "Gallery: Hemp Brands Pivot With THC-Free Drinks",
-      "summary": "Marcas de cáñamo están reposicionando sus portfolios hacia bebidas funcionales sin THC ante la prohibición regulatoria que entra en vigor el 11 de diciembre en EE.UU. Este movimiento refleja una estra",
+      "summary": "Marcas de cáñamo se reposicionan hacia bebidas funcionales sin THC ante la prohibición regulatoria que entra en vigor el 11 de diciembre. Esta reconfiguración estratégica refleja la presión normativa ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2595,22 +2638,21 @@
       "region": "Mundial"
     },
     {
-      "title": "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business? - Yahoo Finance",
-      "summary": "Coca-Cola evalúa estrategias de crecimiento mediante packaging más accesible y diversificación de portafolio para expandir más allá de bebidas gaseosas tradicionales. La iniciativa de optimizar costos",
+      "title": "Heineken Will Combine Its U.S. Unit With Lagunitas Under One Chief Executive",
+      "summary": "Heineken restructura sus operaciones en EE.UU. a partir del 1 de enero, unificando su unidad local con Lagunitas bajo un único CEO. La consolidación implica eliminación de puestos en ambas organizacio",
       "companies": [
-        "The Coca-Cola Company"
+        "Heineken"
       ],
       "segments": [
-        "consumer_market_trends",
-        "packaging_sustainability"
+        "company_news"
       ],
       "region": "Mundial"
     },
     {
-      "title": "National Beverage (NASDAQ:FIZZ) Reaches New 52-Week High - Still a Buy? - MarketBeat",
-      "summary": "National Beverage Corp. (FIZZ), fabricante de bebidas como LaCroix y Fanta en EE.UU., alcanzó nuevos máximos de 52 semanas, señalando fortaleza en valuación y posicionamiento de mercado. Este movimien",
+      "title": "Keurig Dr Pepper Is Preparing for a Major Split. Its $18 Billion Coffee Deal Sets Up a Huge 2027. - Barchart.com",
+      "summary": "Keurig Dr Pepper (KDP) prepara una escisión corporativa significativa, con un acuerdo de café valuado en $18 mil millones que definirá su estructura para 2027. Este movimiento responde a la necesidad ",
       "companies": [
-        "National Beverage Corp"
+        "Keurig Dr Pepper"
       ],
       "segments": [
         "consumer_market_trends",
@@ -2620,7 +2662,7 @@
     },
     {
       "title": "U.S. Retail Sales of Nonalcoholic Wine Rose 18.4% in Four Weeks",
-      "summary": "Las ventas minoristas de vino sin alcohol en EE.UU. crecieron 18,4% en cuatro semanas, mostrando dinámica positiva en un segmento de nicho. Aunque representa menos del 1% del mercado vínico total (don",
+      "summary": "Las ventas minoristas de vino sin alcohol en EE.UU. crecieron 18.4% en cuatro semanas, mostrando dinámicas diferentes al mercado general de vinos que retrocedió 3.7%. Aunque la categoría representa me",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2630,7 +2672,7 @@
     },
     {
       "title": "Why Fevertree Drinks (LSE:FEVR) Is Attracting Attention on the FTSE AIM All Share Index - kalkine.co.uk",
-      "summary": "Fevertree Drinks, empresa cotizada en LSE especializada en bebidas mixers premium, está generando atención en el mercado. La compañía es un actor significativo en el segmento de bebidas sofisticadas d",
+      "summary": "Fevertree Drinks, empresa cotizada en LSE, está atrayendo atención en el mercado de valores británico. Como líder global en mixers premium para bebidas alcohólicas, sus movimientos de mercado y desemp",
       "companies": [
         "Fevertree Drinks"
       ],
@@ -2640,8 +2682,20 @@
       "region": "Mundial"
     },
     {
+      "title": "Citi names Carlsberg, Diageo and BAT as top beverage stocks for 2027 - Investing.com",
+      "summary": "Citigroup identificó a Carlsberg, Diageo y BAT como las acciones líderes del sector de bebidas para 2027, reflejando confianza analítica en estos competidores globales. Esta recomendación de un banco ",
+      "companies": [
+        "Carlsberg Group",
+        "Diageo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Constellation Brands Sees High-End Results Despite Beer Demand Pressure - MarketBeat",
-      "summary": "Constellation Brands reportó resultados en el extremo superior de proyecciones a pesar de presión en la demanda de cerveza, indicando resilencia operativa en su portafolio de bebidas. La compañía, may",
+      "summary": "Constellation Brands reportó resultados en el rango superior de sus proyecciones a pesar de la presión en la demanda de cerveza, indicando resilencia operativa en un mercado desafiante. Como productor",
       "companies": [
         "Constellation Brands"
       ],
@@ -2652,7 +2706,7 @@
     },
     {
       "title": "Wine.com Drops Most of Its Wines Priced Below $15 a Bottle",
-      "summary": "Wine.com eliminó la mayoría de sus vinos por debajo de $15 la botella, estrategia confirmada por su CEO que prioriza márgenes de ganancia sobre volumen de ingresos. Este movimiento de segmentación de ",
+      "summary": "Wine.com, principal retailer online de vinos, eliminó la mayoría de sus productos por debajo de $15 USD, priorizando botellas de mayor precio para mejorar márgenes de ganancia aunque reduciendo ingres",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2661,8 +2715,18 @@
       "region": "Mundial"
     },
     {
+      "title": "U.S. Alcohol Industry Coalition Launches Campaign Against Proposed Tariffs on European Wine and Spirits",
+      "summary": "Una coalición de la industria alcohólica estadounidense se opone a aranceles propuestos del 15% sobre vinos y licores europeos, que incrementarían costos para bares, restaurantes y minoristas. Este mo",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "marketing_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "59 U.S. Trade Groups Launch Campaign Against Proposed 15% Tariff on E.U. Wine and Spirits",
-      "summary": "59 grupos comerciales estadounidenses lanzan campaña contra aranceles propuestos del 15% sobre vinos y destilados de la UE, con plazo de acción hasta el 5 de enero. La medida impactaría directamente e",
+      "summary": "Un consorcio de 59 grupos comerciales estadounidenses se opone a aranceles propuestos del 15% sobre vinos y destilados de la UE, advirtiendo que aumentaría costos para bares, restaurantes y minoristas",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2672,7 +2736,7 @@
     },
     {
       "title": "Why ‘value’ bulk wine no longer guarantees a good deal",
-      "summary": "La volatilidad geopolítica, disrupciones logísticas y cambios en preferencias de consumo están forzando a empresas a replantear estrategias de sourcing de vino a granel, desafiando el modelo tradicion",
+      "summary": "La volatilidad geopolítica, disrupciones logísticas y cambios en preferencias de consumo están redefiniendo la ecuación de valor en el sourcing de vinos granel. Los productores y distribuidores deben ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2681,10 +2745,10 @@
       "region": "Mundial"
     },
     {
-      "title": "UBS Adjusts Price Target on National Beverage to $34 From $31, Maintains Sell Rating - marketscreener.com",
-      "summary": "UBS revisó al alza su precio objetivo para National Beverage (de $31 a $34 por acción) pero mantiene calificación de venta. Este movimiento de un banco de inversión clave refleja cambios en la valuaci",
+      "title": "Döhler, Danone and Innocent Drinks launch Egyptian strawberry-farming partnership - Dairy News Today",
+      "summary": "Döhler, Danone e Innocent Drinks establecieron una asociación estratégica de cultivo de fresas en Egipto. La iniciativa busca asegurar abastecimiento de materias primas para bebidas y productos lácteo",
       "companies": [
-        "National Beverage Corp"
+        "Danone"
       ],
       "segments": [
         "consumer_market_trends"
@@ -2693,7 +2757,7 @@
     },
     {
       "title": "Bacardi Cocktail Trends Report: Gen Z reinvention, flavour innovation and experience-led drinks culture - Moodie Davitt Report",
-      "summary": "Bacardi publica un reporte de tendencias de cócteles enfocado en la reinvención de Gen Z, innovación de sabores y cultura de bebidas orientada a experiencias. El análisis de tendencias de consumo de u",
+      "summary": "Bacardi publica un informe de tendencias que revela cómo Gen Z está redefiniendo la cultura de bebidas hacia innovación de sabores y experiencias más allá del producto. Este segmento representa un des",
       "companies": [
         "Bacardi"
       ],
@@ -2704,7 +2768,7 @@
     },
     {
       "title": "A cannabis operator’s case for keeping THC drinks on mainstream shelves",
-      "summary": "Un operador de cannabis argumenta por mantener bebidas con THC derivado del cáñamo en estanterías convencionales frente a la prohibición federal estadounidense que entra en vigor el 11 de diciembre, l",
+      "summary": "Operadores de cannabis argumentan que bebidas con THC derivado del cáñamo deberían mantenerse en canales de distribución mainstream ante su prohibición federal programada para diciembre. Con ventas de",
       "companies": [],
       "segments": [
         "alternative_ingredients",
@@ -2713,56 +2777,12 @@
       "region": "Mundial"
     },
     {
-      "title": "New York State Approves Emergency Handoff of Wine and Spirits Distribution in New York City",
-      "summary": "Southern Glazer's asume la distribución de vinos y espirituosos en Nueva York tras la expiración de los derechos de Empire Merchants North el 31 de diciembre, cubriendo más de 10,000 negocios. Este ca",
+      "title": "Colombia’s Tax Bill Would Add a Beer Levy Based on Alcohol Content",
+      "summary": "Colombia avanza en una reforma tributaria que adicionaría un gravamen de 40 pesos por grado de alcohol en envases de 330ml, sumándose al impuesto de consumo existente del 48%. Esta medida busca desinc",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Heineken Will Combine Its U.S. Unit With Lagunitas Under One Chief Executive",
-      "summary": "Heineken reorganizará sus operaciones en EE.UU. a partir del 1 de enero, integrando su unidad local con Lagunitas bajo un único CEO. La reestructuración implicará eliminación de posiciones en ambas co",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Döhler, Danone, and Innocent Drinks launch consortium to advance Egypt's strawberry supply chain - Food and Drink International",
-      "summary": "Döhler, Danone e Innocent Drinks conformaron un consorcio para potenciar la cadena de suministro de fresas en Egipto. Esta iniciativa es estratégica para asegurar abastecimiento de ingredientes clave ",
-      "companies": [
-        "Danone"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "supply_chain_commodities"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Döhler, Danone and Innocent Drinks launch Egyptian strawberry-farming partnership - Dairy News Today",
-      "summary": "Döhler, Danone e Innocent Drinks establecen una asociación de producción de frutillas en Egipto. La iniciativa busca asegurar una cadena de suministro de frutas sostenible para bebidas e ingredientes,",
-      "companies": [
-        "Danone"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Wholesale Wine Volume Fell 7.9% in the Year Through October",
-      "summary": "El volumen mayorista de vino en EE.UU. cayó 7,9% en el período de diez meses hasta octubre, mientras que los destilados retrocedieron 3,6%. El Sauvignon Blanc mostró resiliencia ganando terreno en can",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
+        "regulation_tax_policy"
       ],
       "region": "Mundial"
     }
