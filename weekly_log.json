@@ -1,331 +1,4 @@
 {
-  "2026-11-28": [
-    {
-      "title": "Coca-Cola suma Smartwater en lata de 473 ml en Argentina junto a Ball",
-      "summary": "Coca-Cola lanza Smartwater en lata de aluminio de 473 ml en Argentina en alianza con Ball, expandiendo su portafolio en el segmento de aguas premium. Este movimiento responde a la tendencia de diversi",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Se profundiza la caída del consumo: bebidas y kioscos, entre los sectores más afectados - 19640 Noticias",
-      "summary": "El consumo en Argentina se contrae profundamente, con bebidas identificadas como uno de los sectores más impactados junto a kioscos. Esta caída indica presión en volumen y ventas en la categoría, refl",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Sam’s encuentra nuevos clientes entre la Generación Z y los millennials: los jóvenes representan más de la mitad de sus nuevas membresías",
-      "summary": "Sam's Club (competidor de formatos mayoristas) reporta crecimiento del 10% interanual en ventas netas ($25,900M USD en Q3 2026), con un desplazamiento estratégico hacia consumidores jóvenes (Gen Z y m",
-      "companies": [
-        "Walmart"
-      ],
-      "segments": [
-        "financial_results"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Indecopi inspecciona puntos de venta de cerveza tras denuncia de Heineken contra Backus: ¿qué está bajo evaluación? - El Comercio Perú",
-      "summary": "Indecopi (organismo regulador peruano) inicia inspecciones en puntos de venta de cerveza tras denuncia de Heineken contra Backus, líderes del mercado cervecero peruano. La acción regulatoria evalúa po",
-      "companies": [
-        "Heineken",
-        "Backus"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Arizona adds lychee rose lemonade to its portfolio | FoodBev Media",
-      "summary": "Arizona Beverages lanza una nueva bebida de limonada con lichi y rosa en colaboración con Golf Wang, la marca lifestyle de Tyler, The Creator. El producto combina sabores florales y tropicales en un f",
-      "companies": [
-        "Arizona Beverages"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Laurent-Perrier Reports a 10.2% Drop in First-Half Operating Profit",
-      "summary": "Laurent-Perrier, productor francés de champagne, reportó una caída del 10.2% en su ganancia operativa del primer semestre, a pesar de un crecimiento del 4% en ventas de champagne. La mezcla menos favo",
-      "companies": [
-        "Nestle Waters"
-      ],
-      "segments": [
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Sazerac’s Purchase of Full Sail Ends Brewing at the Oregon Craft Brewery",
-      "summary": "Sazerac adquirió Full Sail Brewing, la cervecería artesanal de Oregon, con planes de reconvertir la instalación de Hood River para producir bebidas listas para consumir (RTD). Este movimiento refleja ",
-      "companies": [
-        "Sazerac Company"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "CCU Delays Luján Brewery Expansion After Beer Demand Weakens in Argentina",
-      "summary": "CCU aplaza la expansión de su planta cervecera en Luján, Argentina, tras debilitamiento de la demanda de cerveza. La operación funcionará al 64% de capacidad en 2026, dejando 180 millones de litros si",
-      "companies": [
-        "CCU",
-        "CCU"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola Europacific Partners plc (LSE:CCEP) Pauses as Beverage Bottling Scale and Brand Portfolio Stay in Focus - kalkine.co.uk",
-      "summary": "Coca-Cola Europacific Partners (CCEP), el principal embotellador de Coca-Cola en Europa y Asia-Pacífico, enfrenta una pausa en su desempeño mientras mantiene enfoque en escala operativa y portafolio d",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Jim Beam Extends Its Distilling Pause at a Historic Kentucky Site Into 2027",
-      "summary": "Jim Beam extiende la pausa de destilación en su planta histórica de Clermont, Kentucky, hasta 2027 debido a trabajos de infraestructura. A pesar de la interrupción productiva, la demanda creciente de ",
-      "companies": [
-        "Beam Suntory"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Sazerac Builds a 44% Stake in German Distiller Berentzen",
-      "summary": "Sazerac, el conglomerado estadounidense de bebidas alcohólicas, aumentó su oferta de adquisición sobre la destilería alemana Berentzen a €64 millones, alcanzando una participación del 44% con respaldo",
-      "companies": [
-        "Sazerac Company"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "New beverage launches: From premium whisky to alcohol-free RTDs",
-      "summary": "La industria de bebidas acelera lanzamientos de productos enfocados en premiumización y tendencias de moderación, combinando ofertas alcohólicas premium con opciones sin alcohol en formato RTD. Tanto ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Colombia’s alcohol tax alternative could raise 16.77 trillion pesos",
-      "summary": "Colombia estudia implementar un impuesto alternativo vinculado al contenido alcohólico que podría recaudar 16,77 billones de pesos. La medida aumentaría precios de cerveza aproximadamente 18% y genera",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Italian supermarket wine sales fell 1.5% in the first nine months of the year",
-      "summary": "Las ventas de vino en supermercados italianos cayeron 1,5% en los primeros nueve meses del año, con volúmenes en retroceso del 3% pero facturación de 2.1 mil millones de euros. El segmento de espumant",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "More Than 11,000 South Korean Bar Owners Urge Lawmakers to Keep a Draft Beer Tax Break",
-      "summary": "Más de 11.000 dueños de bares en Corea del Sur presionan a legisladores para mantener un descuento fiscal del 20% en cerveza de barril que vence a fin de año. Los distribuidores advierten que la expir",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. proposal would raise tariffs on most European wines and spirits to 15%, exempting Champagne and Irish whiskey",
-      "summary": "Estados Unidos propone aumentar aranceles a vinos y destilados europeos del 15%, excluyendo Champagne y whiskey irlandés. Prosecco, Cava y otras bebidas competidoras enfrentarían aumentos arancelarios",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG - Business Wire",
-      "summary": "Coca-Cola Company y Gutsche Family Investments completaron la venta de participación mayoritaria en Coca-Cola Beverages Africa a Coca-Cola HBC AG. Esta operación consolida la presencia de HBC en el co",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "FTSE 250 Mid Cap Growth Stock: Fevertree Drinks stays in focus as premium mixers battle softer consumer confidence (LSE:FEVR) - kalkine.co.uk",
-      "summary": "Fevertree Drinks, líder global en mixers premium, enfrenta presiones por debilitamiento de la confianza del consumidor en contextos de economía desafiante. La compañía cotizada en LSE (FTSE 250) repre",
-      "companies": [
-        "Fevertree Drinks"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monster Beverage stock: BMO Capital raises target to 47.50 dollars - ad-hoc-news.de",
-      "summary": "BMO Capital elevó el precio objetivo de Monster Beverage a $47.50 USD, reflejando confianza en la valuación de la compañía. Este movimiento de un analista de primer nivel indica fortaleza en los funda",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Craft Beer Sales Volume Fell 5.3% in the Four Weeks Through Nov. 7",
-      "summary": "Las ventas de cerveza artesanal en EE.UU. cayeron 5.3% en volumen durante las cuatro semanas hasta el 7 de noviembre, con una contracción de 4.0% en valor de ventas según datos de NielsenIQ. Este dese",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Drinks accounted for 38.1% of a Thanksgiving dinner basket in 2026",
-      "summary": "Las bebidas representaron el 38.1% de la canasta de Acción de Gracias 2026 en EE.UU., alcanzando un precio de $127.54 para 10 personas. El aumento de 2% en precios de bebidas refleja presión inflacion",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Javvy Coffee launches Girl Scout Cookie-inspired protein coffee and creamer | FoodBev Media",
-      "summary": "Javvy Coffee lanzó dos nuevos productos de café proteico y crema inspirados en las galletas Girl Scout (Thin Mints y Coconut Caramel) mediante una alianza de licencia con Girl Scouts of the USA. La ju",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "The power of prediction: Stabilising food and beverage supply chains during peak season | FoodBev Media",
-      "summary": "El artículo analiza cómo la predicción y analytics mejoran la planificación de cadenas de suministro en el Q4, el período de mayor demanda para bebidas. Con lealtad de marca en declive, los fabricante",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Austria will raise its spirits tax by 30% in January 2027",
-      "summary": "Austria incrementará el impuesto a bebidas alcohólicas en 30% a partir de enero de 2027, lo que sumará aproximadamente €1 por botella estándar de 0.7L a 40% de alcohol antes de IVA. La medida afecta e",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Brazil’s craft brewers seek a 95% cut to the new selective tax",
-      "summary": "Cerveceros artesanales brasileños buscan reducir 95% del nuevo impuesto selectivo propuesto para 2027, con enmiendas que exentarían a muchos productores del régimen Simples Nacional o reducirían signi",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Cameroon Proposes a New Tax on Every Bottle and Can",
-      "summary": "Camerún propone en su presupuesto 2027 un gravamen de 5 francos CFA por envase (botellas y latas), con incrementos impositivos focalizados en bebidas gaseosas de producción local. Esta medida de tribu",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Alcohol Tax Receipts in Great Britain Fell 29% in October",
-      "summary": "Los ingresos fiscales por alcohol en Gran Bretaña cayeron 29% en octubre respecto al año anterior, con una caída de £334 millones liderada por una contracción de 29.2% en impuestos a destilados. Esta ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Did Coca-Cola bottler stop cheaper drinks from crossing EU borders? - EU Perspectives",
-      "summary": "Se investiga si un embotellador de Coca-Cola en la UE obstaculizó el comercio transfronterizo de bebidas más económicas, potencialmente violando regulaciones antimonopolio europeas. Esta práctica de r",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Italy’s supermarket wine sales fell 1.5% in the first nine months of 2026",
-      "summary": "Las ventas de vino en supermercados italianos cayeron 1,5% en los primeros nueve meses de 2026, reflejando presión en el canal de distribución masiva. Sin embargo, los espumantes de método tradicional",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "CCU adia expansão da cervejeira de Luján após quebra da procura de cerveja na Argentina - Vinetur",
-      "summary": "CCU (Compañía Cervecerías Unidas), principal cervecera argentina, pospone su expansión en la planta de Luján debido a la caída en la demanda de cerveza en Argentina. Esta decisión refleja un contexto ",
-      "companies": [
-        "CCU",
-        "CCU"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    }
-  ],
   "2026-11-29": [
     {
       "title": "Resultados e Receita de Embotelladora Andina S.A. Sponsored ADR Pfd Class B – BCS:AKOB_CL0 - TradingView",
@@ -2783,6 +2456,179 @@
       "segments": [
         "consumer_market_trends",
         "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    }
+  ],
+  "2026-12-06": [
+    {
+      "title": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre y el consumo profundiza su caída",
+      "summary": "Las ventas minoristas pyme cayeron 1,2% interanual en noviembre de 2026, acumulando una contracción de 1,9% en el año. Aunque hubo mejoría mensual desestacionalizada (+0,8%), la caída sostenida del co",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Asefilling suma stock en Merlo para equipos de envasado de agua y bebidas",
+      "summary": "Asefilling, proveedor de equipos de envasado, amplía su capacidad operativa en Buenos Aires con depósito en Merlo para reducir plazos de entrega a plantas embotelladoras de agua y bebidas en todo el p",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Las exportaciones argentinas de vino a granel crecen un 30,6% en volumen - Vinetur",
+      "summary": "Las exportaciones argentinas de vino a granel registran un crecimiento de 30,6% en volumen, indicando una recuperación significativa en la demanda internacional. Este desempeño refleja la competitivid",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Les Bienheureux Acquires Three Martinique Rum Brands From Campari",
+      "summary": "Les Bienheureux, grupo francés de bebidas espirituosas, adquirió tres marcas de ron de Martinica (Trois Rivières, La Mauny y Duquesne) a Campari. La estrategia busca expandir la distribución internaci",
+      "companies": [
+        "Campari Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Drinks Beyond Beer Now Make Up Nearly 10% of Molson Coors’ Portfolio",
+      "summary": "Molson Coors ha elevado su portafolio de bebidas no cerveceras a casi 10% (desde menos de 2% hace años), indicando un cambio estratégico significativo hacia categorías de mayor crecimiento. La compañí",
+      "companies": [
+        "Molson Coors"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Sara Appino picks Monster Beverage over Chipotle for 2027, citing faster sales growth and higher margins. - Pluang",
+      "summary": "Un analista de inversiones selecciona Monster Beverage como mejor opción de inversión respecto a Chipotle para 2027, argumentando mayor velocidad de crecimiento de ventas y márgenes superiores. Esta e",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "British Lawmakers Urge Ministers to Consider Support for Marston’s Brewery",
+      "summary": "Carlsberg Britvic planea cerrar una de las últimas grandes cervecerías de ale en barril del Reino Unido y su principal operación logística en verano de 2027, afectando 303 empleos. La decisión ha gene",
+      "companies": [
+        "Britvic",
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "supply_chain_commodities"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Heineken Will Combine Its U.S. Unit With Lagunitas Under One Chief Executive",
+      "summary": "Heineken restructura su operación estadounidense a partir del 1 de enero, integrando su unidad de EE.UU. con Lagunitas bajo un único CEO. La reorganización implicará eliminación de puestos en ambas co",
+      "companies": [
+        "Heineken"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Keurig Dr Pepper Is Preparing for a Major Split. Its $18 Billion Coffee Deal Sets Up a Huge 2027. - Yahoo Finance",
+      "summary": "Keurig Dr Pepper prepara una escisión corporativa importante, con una operación de café valuada en $18 mil millones que se concretará en 2027. Esta restructuración es estratégica para separar negocios",
+      "companies": [
+        "Keurig Dr Pepper"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Retail Sales of Nonalcoholic Wine Rose 18.4% in Four Weeks",
+      "summary": "Las ventas minoristas de vino sin alcohol en EE.UU. crecieron 18.4% en cuatro semanas, mostrando dinámicas divergentes respecto al mercado de vino tradicional que contrajo 3.7% en dólares. Aunque el s",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The Coca‑Cola Company Unveils the Next Generation of Beverage Dispensing: Faster, Smarter, Customized - The Coca-Cola Company",
+      "summary": "Coca-Cola lanzó una nueva generación de sistemas de dispensado de bebidas con capacidades mejoradas de velocidad, inteligencia y personalización. Esta innovación en tecnología de dispensado impacta di",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Wine.com Drops Most of Its Wines Priced Below $15 a Bottle",
+      "summary": "Wine.com realizó un cambio estratégico eliminando la mayoría de sus vinos por debajo de $15 USD, priorizando márgenes de ganancia sobre volumen de ventas. La decisión de su CEO reduce ingresos pero me",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombian Congressional Committees Advance Tax Bill Targeting Alcohol and Sugary Drinks",
+      "summary": "Colombia avanza en un proyecto de ley tributaria que incluye un impuesto del 30% a bebidas alcohólicas y azucaradas, con votación esperada en Senado y Cámara a partir del 14 de diciembre. Esta medida ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Morocco’s Upper House Cuts the Proposed Tax Rate on Beer and Wine to 10% From 30%",
+      "summary": "El Senado de Marruecos redujo drásticamente las tasas impositivas propuestas en el proyecto de ley de finanzas 2027: cerveza y vino pasarán de 30% a 10%, mientras que destilados bajarán de 50% a 20%. ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Three Nordic Alcohol Monopolies Recognize the Environmental Portion of Argentina’s Wine Sustainability Certification",
+      "summary": "Las tres empresas estatales de alcohol de países nórdicos (Suecia, Noruega y Finlandia) reconocen oficialmente la certificación de sustentabilidad ambiental de vinos argentinos. Esta medida facilita q",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "packaging_sustainability"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Argentina’s Bulk Wine Export Volume Rose 30.6% From January Through October",
+      "summary": "Las exportaciones de vino a granel de Argentina crecieron 30.6% en volumen durante enero-octubre, pero los ingresos solo subieron 7.4% a $37.6M debido a caída de precios (79¢/L vs 96¢/L año anterior).",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
       ],
       "region": "Mundial"
     }
