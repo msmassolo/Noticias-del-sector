@@ -2346,7 +2346,7 @@
   "2026-12-08": [
     {
       "title": "Walmart prepara nuevos centros de distribución en Bajío y Tlaxcala para 2027: la automatización busca reducir costos logísticos",
-      "summary": "Walmart está construyendo nuevos centros de distribución automatizados en Bajío y Tlaxcala para 2027, reforzando su infraestructura logística en México con tecnología digital. Esta inversión en automa",
+      "summary": "Walmart está construyendo nuevos centros de distribución en Bajío y Tlaxcala (México) para 2027, con foco en automatización para reducir costos logísticos. Esta expansión de infraestructura de distrib",
       "companies": [
         "Walmart"
       ],
@@ -2356,18 +2356,30 @@
       "region": "Regional"
     },
     {
-      "title": "Mercado de bebidas prontas para consumo sem álcool: previsão até 2035 impulsionada por moderação consciente e premiumização - IndexBox",
-      "summary": "El mercado de bebidas listas para consumo sin alcohol proyecta crecimiento hasta 2035, impulsado por tendencias de moderación consciente y premiumización. Este segmento refleja el cambio en preferenci",
-      "companies": [],
+      "title": "Ambev invertirá 14 millones de dólares en una nueva línea de producción de latas en Montevideo - El Eco Digital",
+      "summary": "Ambev invertirá USD 14 millones en una nueva línea de producción de latas en su planta de Montevideo. Esta inversión refuerza la capacidad de producción del principal jugador de bebidas en la región y",
+      "companies": [
+        "Ambev"
+      ],
       "segments": [
-        "consumer_market_trends",
-        "product_innovation"
+        "packaging_sustainability"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Projeto de restauração ambiental da HEINEKEN Brasil recebe reconhecimento internacional - Business Moment",
+      "summary": "Heineken Brasil implementó un proyecto de restauración ambiental que obtuvo reconocimiento internacional. Esta iniciativa refleja el compromiso de la compañía con la sustentabilidad, un factor estraté",
+      "companies": [
+        "Heineken"
+      ],
+      "segments": [
+        "company_news"
       ],
       "region": "Regional"
     },
     {
       "title": "PopSips’ Retail Expansion Puts the Hard Prebiotic Soda Trend to the Retail Test",
-      "summary": "PopSips, posicionada como la primera soda prebiótica con alcohol, expande su distribución en retailers clave como Target y H-E-B con nuevas variedades. Esta entrada en canales masivos valida la tenden",
+      "summary": "PopSips, posicionada como la primera soda prebiótica con alcohol, expande su distribución en retailers clave de EE.UU. (Target y H-E-B). Esta movida representa una convergencia estratégica de dos tend",
       "companies": [
         "Poppi"
       ],
@@ -2379,7 +2391,7 @@
     },
     {
       "title": "PepsiCo: Tech’s biggest agri-food role is attracting future producers",
-      "summary": "PepsiCo está posicionando la tecnología agrícola como herramienta para atraer talento joven al sector primario, reconociendo que la digitalización (vehículos autónomos, sensores, IA) debe complementar",
+      "summary": "PepsiCo está posicionando la tecnología agrícola como herramienta para atraer talento joven a la cadena de suministro de alimentos. A través de su liderazgo en APAC, la compañía reconoce que la automa",
       "companies": [
         "PepsiCo"
       ],
@@ -2390,7 +2402,7 @@
     },
     {
       "title": "19 Crimes wine to get 'reset' after sales slide",
-      "summary": "Treasury Wine Estates anuncia un plan de reinversión estratégica para su marca 19 Crimes en el Reino Unido tras caídas de doble dígito en volumen y valor durante el último año. La compañía australiana",
+      "summary": "Treasury Wine Estates planifica una reestructuración de su marca 19 Crimes en el Reino Unido para 2027, tras caídas de doble dígito en volumen y valor durante el último año. La estrategia contempla un",
       "companies": [
         "Treasury Wine Estates"
       ],
@@ -2401,8 +2413,19 @@
       "region": "Mundial"
     },
     {
+      "title": "Celsius Holdings Names Tanya Berman As President of Alani Nu",
+      "summary": "Celsius Holdings designó a Tanya Berman como presidenta de Alani Nu a partir del 4 de enero de 2027, en el marco de una reestructuración interna anunciada recientemente. Este movimiento refleja cambio",
+      "companies": [
+        "Celsius Holdings"
+      ],
+      "segments": [
+        "risk_crisis_reputation"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Anheuser-Busch invests $12m in Houston brewery | FoodBev Media",
-      "summary": "Anheuser-Busch invierte $12 millones en su planta de Houston para incrementar capacidad productiva de Michelob Ultra, su marca de crecimiento más dinámico en el segmento premium. La inversión contempl",
+      "summary": "Anheuser-Busch invierte $12 millones en su planta de Houston, Texas, para aumentar capacidad de producción de Michelob Ultra y modernizar equipamiento. La inversión abarca mejoras en líneas de enlatad",
       "companies": [
         "AB InBev"
       ],
@@ -2412,8 +2435,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Mars and Danone invest $2.8m in regenerative agriculture partnership for US dairy farms | FoodBev Media",
-      "summary": "Mars y Danone USA invertirán $2.8M conjuntos en un programa de cinco años de agricultura regenerativa enfocado en dos granjas lecheras de Benton Group Dairies en Indiana que abastecen a marcas Danone.",
+      "title": "Danone completes full acquisition of Australian fresh dairy joint venture | FoodBev Media",
+      "summary": "Danone completó la adquisición del 49% restante de su joint venture de lácteos frescos en Australia con Saputo Dairy Australia, logrando propiedad total del negocio. Esta operación consolida la estrat",
       "companies": [
         "Danone"
       ],
@@ -2423,19 +2446,31 @@
       "region": "Mundial"
     },
     {
-      "title": "Danone completes full acquisition of Australian fresh dairy joint venture | FoodBev Media",
-      "summary": "Danone completó la adquisición del 49% restante de su joint venture de lácteos frescos en Australia con Saputo Dairy Australia, logrando propiedad total del negocio. Esta transacción, anunciada en jun",
+      "title": "Mars and Danone invest $2.8m in regenerative agriculture partnership for US dairy farms | FoodBev Media",
+      "summary": "Mars y Danone USA invertirán USD 2,8 millones en una asociación de cinco años enfocada en agricultura regenerativa en granjas lecheras estadounidenses. El programa piloto abarcará dos operaciones de B",
       "companies": [
         "Danone"
       ],
       "segments": [
         "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Walmart tests 3 strategies to win more of consumers’ grocery spending",
+      "summary": "Walmart implementa tres estrategias para capturar mayor participación del mercado de groceries: atracción de consumidores de ingresos altos, reducción de precios y simplificación de la experiencia de ",
+      "companies": [
+        "Walmart"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
       ],
       "region": "Mundial"
     },
     {
       "title": "Pernod Ricard Challenges India’s 150% Tariff on Bulk Scotch Whisky",
-      "summary": "Pernod Ricard cuestiona la clasificación arancelaria de whisky escocés a granel en India, donde enfrenta un arancel del 150% versus el 75% que reclaman los importadores. El conflicto radica en cómo la",
+      "summary": "Pernod Ricard cuestiona la clasificación arancelaria de whisky escocés a granel en India, donde enfrenta un arancel del 150% versus el 75% que reclaman los importadores. Este conflicto regulatorio es ",
       "companies": [
         "Pernod Ricard"
       ],
@@ -2446,7 +2481,7 @@
     },
     {
       "title": "Why Christmas is becoming the biggest occasion for 0% sparkling wine",
-      "summary": "El vino espumante sin alcohol (0%) ha emergido como la categoría de mayor venta en la temporada navideña en UK, superando incluso las ventas combinadas de Dry January y Sober October, según datos de N",
+      "summary": "El vino espumante sin alcohol (0%) emerge como categoría estratégica con picos de consumo superiores en Navidad respecto a períodos de abstinencia tradicionales como Dry January. Según datos de Nielse",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2456,7 +2491,7 @@
     },
     {
       "title": "Did Overseas Expansion Just Shift Monster Beverage's (MNST) Investment Narrative? - Simply Wall St",
-      "summary": "Monster Beverage está reorientando su estrategia de inversión hacia la expansión internacional, lo que podría modificar significativamente su narrativa de crecimiento futuro. Este movimiento es releva",
+      "summary": "Monster Beverage está reorientando su estrategia de inversión hacia la expansión internacional, señalando un cambio significativo en su narrativa de crecimiento. Este movimiento es crítico para la ind",
       "companies": [
         "Monster Beverage"
       ],
@@ -2468,7 +2503,7 @@
     },
     {
       "title": "November Beer Purchasers’ Index Delivers Improvement in At-Risk Inventory, Contraction Across All Segments",
-      "summary": "El índice de compradores de cerveza (BPI) de la Asociación Nacional de Distribuidores de Cerveza en EE.UU. mejoró a nivel \"cauteloso\" en noviembre, mostrando reducción en inventarios en riesgo. La mét",
+      "summary": "El índice de compradores de cerveza de la Asociación Nacional de Distribuidores de Cerveza (NBWA) mejoró a nivel de perspectiva \"cautelosa\" en noviembre, con reducción en inventarios en riesgo. La mét",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2478,7 +2513,7 @@
     },
     {
       "title": "Jim Beam Extends the Distilling Pause at Its Main Kentucky Plant Through 2027",
-      "summary": "Jim Beam extiende la pausa en la destilación de su principal planta en Kentucky hasta 2027 debido a que la demanda de bourbon está por debajo de sus niveles máximos recientes. La compañía puede satisf",
+      "summary": "Jim Beam extiende la pausa de destilación en su planta principal de Kentucky hasta 2027 debido a que la demanda de bourbon está por debajo de su pico reciente. La decisión refleja un exceso de capacid",
       "companies": [
         "Beam Suntory"
       ],
@@ -2488,20 +2523,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Report: Australia’s changing spirits and RTD landscape revealed by Endeavour Group - Drinks Trade",
-      "summary": "Endeavour Group publicó un informe que analiza la evolución del mercado de spirits y bebidas listas para beber (RTD) en Australia, identificando cambios significativos en preferencias de consumo y din",
-      "companies": [
-        "Endeavour Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Heineken Will Fold Lagunitas Into Its U.S. Operations",
-      "summary": "Heineken integrará Lagunitas en sus operaciones estadounidenses a partir del 1 de enero de 2027, implicando reducción de personal aunque sin detalles específicos sobre magnitud. La decisión afecta la ",
+      "summary": "Heineken integrará Lagunitas, su marca de craft beer adquirida en 2015, en sus operaciones estadounidenses a partir del 1 de enero de 2027. La reestructuración implica despidos sin cantidad especifica",
       "companies": [
         "Heineken"
       ],
@@ -2511,8 +2534,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Beer Sales Rose 18% Across 21 Indian States From April Through September",
-      "summary": "Las ventas de cerveza crecieron 18% en 21 estados indios entre abril y septiembre, con Karnataka representando una quinta parte del incremento tras reformar su sistema impositivo en mayo. Este cambio ",
+      "title": "Cavit’s Annual Revenue Falls 6.3% on Weak U.S. Sales",
+      "summary": "Cavit, la principal cooperativa vinícola italiana, registró caída de ingresos anuales del 6,3% impulsada por debilidad en ventas en Estados Unidos. A pesar de la contracción, las ganancias aumentaron ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2521,18 +2544,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Southern Glazer’s Sees Early Signs of Stabilization in Its U.S. Business",
-      "summary": "Southern Glazer's, el mayor distribuidor de vinos y licores en EE.UU., reporta primeros signos de estabilización en su negocio con ingresos de vinos desde bares y restaurantes creciendo ~2% en lo que ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Cavit’s Annual Revenue Falls 6.3% on Weak U.S. Sales",
-      "summary": "Cavit, la cooperativa vitivinícola italiana, registró una caída de 6,3% en ingresos anuales impulsada por débiles ventas en EE.UU., su principal mercado. A pesar de la contracción de ingresos, la empr",
+      "title": "Beer Sales Rose 18% Across 21 Indian States From April Through September",
+      "summary": "Las ventas de cerveza crecieron 18% en 21 estados de India entre abril y septiembre, impulsadas principalmente por cambios en la política tributaria. Karnataka lideró la expansión al representar una q",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2542,7 +2555,7 @@
     },
     {
       "title": "Colombian Lawmakers Advance a Bill to Raise the Tax on Wine and Spirits to 19%",
-      "summary": "Colombia avanza en un proyecto de ley que elevaría el IVA sobre vinos y destilados del 5% actual al 19%, mientras implementaría un gravamen específico sobre cerveza según contenido alcohólico. Los fon",
+      "summary": "Colombia avanza en proyecto de ley para aumentar impuestos a vinos y destilados, elevando el IVA de 5% a 19%, con un nuevo gravamen a la cerveza según contenido alcohólico. Los ingresos fiscales finan",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2551,8 +2564,8 @@
       "region": "Mundial"
     },
     {
-      "title": "U.S. Retail Beer Volume Fell 5.3% During Thanksgiving Week",
-      "summary": "Las ventas de cerveza en retail estadounidense cayeron 5,3% en volumen durante la semana de Acción de Gracias, con ventas en dólares registrando una caída de 3,5% interanual según datos de Circana. Es",
+      "title": "Southern Glazer’s Sees Early Signs of Stabilization in Its U.S. Business",
+      "summary": "Southern Glazer's, el mayor distribuidor de vinos y licores de EE.UU., reporta signos tempranos de estabilización en su negocio con ingresos de vino desde bares y restaurantes en alza del 2% en lo que",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2562,7 +2575,7 @@
     },
     {
       "title": "U.S. Retail Wine Sales Fell 3.8% From a Year Earlier in the Four Weeks Through Thanksgiving",
-      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 3,8% interanual en las cuatro semanas hasta Thanksgiving, según NielsenIQ, con debilitamiento de la demanda como factor principal pese a un repunte de 3",
+      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 3.8% en el período de cuatro semanas hasta Thanksgiving, impulsadas por debilitamiento en la demanda a pesar de un repunte estacional del 39.5% en la se",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2572,7 +2585,7 @@
     },
     {
       "title": "Germany’s Parliament Is Set to Vote on a Proposed Ban on Alcohol Ads Aimed at Young People",
-      "summary": "El Parlamento alemán votará una propuesta de los Verdes para prohibir publicidad de alcohol dirigida a menores e implementar revisiones sobre la venta de bebidas alcohólicas en comercios, incluyendo r",
+      "summary": "El parlamento alemán votará sobre una propuesta de prohibición de publicidad de bebidas alcohólicas dirigida a menores, impulsada por los Verdes. La moción también cuestiona el acceso directo a bebida",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2581,19 +2594,18 @@
       "region": "Mundial"
     },
     {
-      "title": "Monster Beverage Targets Global Growth and a Leaner Product Slate for 2027 - MarketBeat",
-      "summary": "Monster Beverage está reorientando su estrategia global hacia 2027 con un portafolio de productos más simplificado y enfocado en crecimiento internacional. La decisión de racionalizar su línea de prod",
-      "companies": [
-        "Monster Beverage"
-      ],
+      "title": "U.S. Retail Beer Volume Fell 5.3% During Thanksgiving Week",
+      "summary": "Las ventas de cerveza en retail estadounidense cayeron 5.3% en volumen durante la semana de Acción de Gracias, con una contracción de 3.5% en dólares según datos de Circana. Esta caída se enmarca en u",
+      "companies": [],
       "segments": [
-        "consumer_market_trends"
+        "consumer_market_trends",
+        "distribution_execution"
       ],
       "region": "Mundial"
     },
     {
       "title": "Is Monster Beverage (MNST) Already Priced For Its Cash Flow Story? - Yahoo Finance",
-      "summary": "Análisis de valuación de Monster Beverage enfocado en su capacidad de generación de flujo de caja y si el precio actual de cotización ya refleja este potencial. Relevante para seguimiento de competido",
+      "summary": "Análisis sobre la valoración actual de Monster Beverage en relación con su generación de flujo de caja. La evaluación de múltiplos y propuesta de valor de Monster es crítica para entender posicionamie",
       "companies": [
         "Monster Beverage"
       ],
@@ -2604,7 +2616,7 @@
     },
     {
       "title": "Les Bienheureux named as buyer of Campari Group Martinique rum business - Global Drinks Intel",
-      "summary": "Les Bienheureux adquirió el negocio de ron Martinique de Campari Group, marcando una desinversión estratégica del conglomerado italiano. Esta transacción refleja la reconfiguración de portafolios de b",
+      "summary": "Les Bienheureux adquirió el negocio de ron de Martinica del Grupo Campari, marcando una desinversión estratégica del conglomerado italiano. Esta operación refleja el enfoque de Campari en consolidar s",
       "companies": [
         "Campari Group"
       ],
@@ -2614,8 +2626,18 @@
       "region": "Mundial"
     },
     {
-      "title": "Sales of Premium Canadian Whisky Rose 19% at Ontario’s Liquor Board",
-      "summary": "Las ventas de whisky canadiense premium crecieron 19% en Ontario, pero este incremento es insuficiente para compensar la caída en la demanda estadounidense por restricciones de importación. Los destil",
+      "title": "Still Wine Sales Fell 6.2% by Volume at French Supermarkets and Hypermarkets During Fall Wine Fair Season",
+      "summary": "Las ventas de vinos tranquilos cayeron 6,2% en volumen en supermercados e hipermercados franceses durante la temporada de ferias de otoño, reflejando debilidad en la demanda del canal tradicional de d",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Argentina’s Bulk Wine Export Volume Rose 30.6% in the First 10 Months of 2026",
+      "summary": "Las exportaciones de vino a granel de Argentina crecieron 30.6% en volumen durante los primeros 10 meses de 2026, pero los ingresos solo aumentaron 7.4% debido a una caída del 17.8% en el precio prome",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2625,7 +2647,7 @@
     },
     {
       "title": "Danone USA, Mars launch regenerative dairy partnership",
-      "summary": "Danone USA y Mars anunciaron una asociación estratégica de cinco años para impulsar prácticas de agricultura regenerativa en tambos lecheros, con inversión conjunta de $2.8M en un programa piloto con ",
+      "summary": "Danone USA y Mars establecen una alianza estratégica de cinco años para promover prácticas de agricultura regenerativa en granjas lecheras, invirtiendo $2.8 millones en un programa piloto con dos prod",
       "companies": [
         "Danone"
       ],
@@ -2636,22 +2658,12 @@
     },
     {
       "title": "United Spirits CFO Pradeep Jain to take up global role at Diageo in Feb - Business Standard",
-      "summary": "Pradeep Jain, CFO de United Spirits (subsidiary de Diageo en India), asume un rol global en Diageo en febrero. Este movimiento refleja reorganización ejecutiva en el grupo alcohólico más grande del mu",
+      "summary": "Pradeep Jain, CFO de United Spirits (subsidiaria india de Diageo), asumirá un rol global en Diageo en febrero. Este movimiento refleja reorganización estratégica dentro del grupo de bebidas alcohólica",
       "companies": [
         "Diageo"
       ],
       "segments": [
         "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Thanksgiving Celebrations Drive a Sharp Sales Lift, Though Wine Remains Challenged Versus Year Ago – NielsenIQ",
-      "summary": "Las ventas de vino en EE.UU. cayeron 3.8% en dólares y 5.1% en volumen en las cuatro semanas previas al 28 de noviembre, mostrando debilidad incluso durante el período de Thanksgiving que tradicionalm",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
       ],
       "region": "Mundial"
     }
