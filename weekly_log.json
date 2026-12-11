@@ -2360,7 +2360,7 @@
   "2026-12-11": [
     {
       "title": "Pacto Quilmes: Cerveza Quilmes fija el precio de su botella de litro retornable por 3 meses - Perspectiva Sur",
-      "summary": "Cerveza Quilmes implementó un acuerdo de precio fijo por 3 meses para su botella de litro retornable, estabilizando un SKU clave en el canal tradicional. Esta medida responde a la volatilidad de preci",
+      "summary": "Cerveza Quilmes implementó un acuerdo de precio fijo por tres meses para su botella de litro retornable, estabilizando un producto clave en su portafolio. Esta medida de control de precios responde a ",
       "companies": [
         "AB InBev",
         "Cerveceria y Malteria Quilmes"
@@ -2373,7 +2373,7 @@
     },
     {
       "title": "Más litros, menos dólares: la paradoja detrás de la recuperación de las exportaciones argentinas de vino",
-      "summary": "Las exportaciones argentinas de vino crecieron 19,1% en volumen en noviembre (18,8M litros), pero con facturación de solo USD 57,2M, evidenciando un mix de precios desfavorable. El crecimiento está im",
+      "summary": "Las exportaciones de vino argentino crecieron 19,1% en volumen durante noviembre (18,8M litros), pero la facturación apenas alcanzó USD 57,2M, evidenciando erosión de precios. El crecimiento es impuls",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2383,7 +2383,7 @@
     },
     {
       "title": "Zelva incorpora a la Argentina bebidas sin alcohol de la danesa Ish",
-      "summary": "Zelva lanza en Argentina cuatro bebidas sin alcohol de la marca danesa Ish, incluyendo un ron especiado sin alcohol, una alternativa al gin y dos espumantes. La entrada responde a la creciente demanda",
+      "summary": "Zelva lanza en Argentina cuatro marcas de bebidas sin alcohol de Ish, marca danesa, incluyendo ron especiado sin alcohol, alternativa de gin y dos espumantes. El movimiento responde a la tendencia cre",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2393,7 +2393,7 @@
     },
     {
       "title": "Saldo positivo para exportaciones de vino y mosto en noviembre",
-      "summary": "Las exportaciones vitivinícolas argentinas registraron crecimientos significativos en noviembre 2026: vino +19,1% y mosto concentrado +15,9% interanual. Este desempeño consolida la recuperación del se",
+      "summary": "Las exportaciones vitivinícolas argentinas crecieron 19,1% en noviembre 2026 en vinos y 15,9% en mosto concentrado versus noviembre 2025, según el INV. Este desempeño consolida una recuperación sosten",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2402,8 +2402,28 @@
       "region": "Local"
     },
     {
+      "title": "El vino argentino se exporta más pero las ventas internas siguen en caída - El Territorio",
+      "summary": "Las exportaciones de vino argentino crecen mientras el mercado doméstico experimenta caída en ventas, evidenciando una desconexión entre demanda internacional y consumo local. Esta tendencia refleja p",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Local"
+    },
+    {
       "title": "Mercado de suplementos nutricionales supera los $285 millones en Perú y abre oportunidades para las bebidas funcionales - AGROPERÚ Informa",
-      "summary": "El mercado de suplementos nutricionales en Perú alcanzó $285 millones, evidenciando una oportunidad estratégica para bebidas funcionales en la región. Esta expansión refleja crecimiento en la demanda ",
+      "summary": "El mercado de suplementos nutricionales en Perú alcanzó USD 285 millones, evidenciando una demanda creciente por productos funcionales que beneficia directamente a la industria de bebidas. Esta tenden",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Mercado de bebidas RTD à base de soro de leite (whey) estáveis em prateleira até 2035: praticidade e demanda por proteína impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
+      "summary": "El mercado de bebidas RTD (listas para beber) a base de suero de leche (whey) proyecta crecimiento sostenido hasta 2035, impulsado por la demanda de productos proteicos de conveniencia. Este segmento ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2413,7 +2433,7 @@
     },
     {
       "title": "Mercado de Bebidas Proteicas Prontas para Consumo até 2035: Premiumização e Bem-Estar Diário Impulsionam o Crescimento - Notícias e Estatísticas - IndexBox",
-      "summary": "El mercado de bebidas proteicas listas para consumo experimenta crecimiento impulsado por premiumización y tendencias de bienestar. La proyección hacia 2035 indica expansión sostenida en este segmento",
+      "summary": "El mercado de bebidas proteicas lisas para consumo experimenta crecimiento acelerado hasta 2035, impulsado por premiumización y tendencias de bienestar diario. Este segmento representa una oportunidad",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2421,21 +2441,8 @@
       "region": "Regional"
     },
     {
-      "title": "Functional sodas outpace traditional brands for GLP-1 users",
-      "summary": "Las sodas funcionales están desplazando a las marcas tradicionales entre usuarios de GLP-1, con un 55% de consumo de bebidas prebióticas versus 45% de sodas convencionales según datos de 2.000 usuario",
-      "companies": [
-        "Olipop",
-        "Poppi"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Former Beam Suntory, PepsiCo Execs Back Non-Alc Opius Distillery",
-      "summary": "Opius Distillery, fabricante belga de bebidas alcohólicas no alcohólicas (ANA), cerró una ronda de financiación de $3.3 millones liderada por ejecutivos de Beam Suntory y PepsiCo. La empresa escala pr",
+      "summary": "Opius Distillery, fabricante belga de bebidas alcohólicas no alcohólicas (ANA), cerró una ronda de inversión de $3.3 millones liderada por ejecutivos de Beam Suntory y PepsiCo. La compañía planea esca",
       "companies": [
         "PepsiCo",
         "Beam Suntory"
@@ -2447,8 +2454,20 @@
       "region": "Mundial"
     },
     {
+      "title": "Carlsberg lands Guinness European distribution deal",
+      "summary": "Carlsberg Group acordó con Diageo distribuir Guinness en exclusiva en nueve mercados europeos (Francia, Dinamarca, Finlandia, Suecia, Grecia, Noruega, Suiza, Polonia y Bálticos). Esta alianza estratég",
+      "companies": [
+        "Carlsberg Group",
+        "Diageo"
+      ],
+      "segments": [
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Budweiser adds ‘U.S. Farmed’ seal to packaging",
-      "summary": "Budweiser implementa un sello de certificación 'U.S. Farmed' en su packaging a partir de diciembre, destacando que sus ingredientes provienen de granjas estadounidenses. Esta iniciativa refuerza la es",
+      "summary": "Budweiser implementa a partir del 13 de diciembre un sello de certificación 'U.S. Farmed' en su packaging a nivel nacional estadounidense, destacando el sourcing de ingredientes desde granjas locales.",
       "companies": [
         "AB InBev"
       ],
@@ -2459,29 +2478,20 @@
       "region": "Mundial"
     },
     {
-      "title": "Mars and Nestlé join forces to reinvent flexible packaging",
-      "summary": "Mars y Nestlé se asocian para reinventar el packaging flexible, uno de los mayores desafíos en la reducción de plásticos de la industria. Aunque sachets, envoltorios y bolsas ofrecen ventajas funciona",
+      "title": "PepsiCo Replaces U.S. Unit Chiefs, Scraps Food-and-Beverage Supply Chain Merger - BigGo Finance",
+      "summary": "PepsiCo realizó cambios significativos en la dirección de sus unidades estadounidenses y canceló una fusión de cadenas de suministro que integraba operaciones de alimentos y bebidas. Esta decisión ref",
       "companies": [
         "PepsiCo"
       ],
       "segments": [
-        "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Beer Institute: Q4 Beer Volume Continues to Fall; Updated TTB Numbers Reveal Strong Q3",
-      "summary": "El Beer Institute revela que el volumen de cerveza en Q3 fue más sólido de lo inicialmente reportado, según datos actualizados del TTB. Sin embargo, Q4 muestra una continuación de la caída de volúmene",
-      "companies": [],
-      "segments": [
         "consumer_market_trends",
-        "financial_results"
+        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
       "title": "PepsiCo uses sound to assess soil health for regenerative agriculture",
-      "summary": "PepsiCo implementa tecnología acústica con Soil Acoustics para evaluar la salud del suelo en sus cultivos de papa destinados a Lay's y Walkers. La innovación utiliza vibraciones de microorganismos del",
+      "summary": "PepsiCo implementa tecnología de acústica de suelo (Soil Acoustics) para evaluar la salud del terreno en sus cultivos de papa destinados a Lay's y Walkers. La innovación mide vibraciones de organismos",
       "companies": [
         "PepsiCo"
       ],
@@ -2492,7 +2502,7 @@
     },
     {
       "title": "Investors Hope a Grown-Up Celsius Can Finally Settle Down",
-      "summary": "Celsius Holdings, el fabricante de bebidas energéticas funcionales, busca consolidar su posición tras años de volatilidad y percepciones negativas sobre su estructura corporativa. La compañía, que sal",
+      "summary": "Celsius Holdings, empresa de bebidas energéticas, busca consolidar su posición tras años de volatilidad operacional y reputacional. Originada en 2007 mediante reverse merger en Canadá y basada en Boca",
       "companies": [
         "Celsius Holdings"
       ],
@@ -2503,7 +2513,7 @@
     },
     {
       "title": "Carlsberg Prepares an I.P.O. That Could Value Its India Business at $2.7 Billion",
-      "summary": "Carlsberg prepara una oferta pública inicial (IPO) de su negocio en India, buscando vender el 15% de participación accionaria con una valoración potencial de $2.7 mil millones. Esta operación represen",
+      "summary": "Carlsberg prepara una oferta pública inicial (IPO) de su negocio en India, que podría valorarse en $2.7 mil millones. La compañía planea vender un 15% de participación mediante la colocación de accion",
       "companies": [
         "Carlsberg Group"
       ],
@@ -2513,20 +2523,8 @@
       "region": "Mundial"
     },
     {
-      "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work. - WSJ",
-      "summary": "PepsiCo intentó optimizar costos de distribución consolidando entregas de bebidas y snacks en los mismos camiones, pero la iniciativa fracasó operacionalmente. El desafío radica en las diferencias fun",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Tequila Doubles Its Share of Bottled Spirits Sales at Australia’s Endeavour Group Over a Decade - Vinetur",
-      "summary": "El tequila duplicó su participación en ventas de bebidas espirituosas embotelladas en Endeavour Group (principal distribuidor australiano) durante la última década, reflejando un crecimiento significa",
+      "summary": "El tequila duplicó su participación en ventas de bebidas espirituosas envasadas en Endeavour Group (Australia) durante la última década, reflejando un cambio significativo en las preferencias de consu",
       "companies": [
         "Endeavour Group"
       ],
@@ -2538,7 +2536,7 @@
     },
     {
       "title": "National Beverage Corp. (FIZZ) Q2 Sales Rose 8%, Net Income Fell 28% - TradingView",
-      "summary": "National Beverage Corp. reportó crecimiento de ventas del 8% en Q2, pero la ganancia neta cayó 28%, señalando presión en márgenes operativos. Este patrón de desacoplamiento entre ingresos y rentabilid",
+      "summary": "National Beverage Corp. reportó crecimiento de ventas del 8% en Q2, pero la ganancia neta cayó 28%, señalando presión en márgenes operativos. Este desempeño de un jugador relevante en bebidas (propiet",
       "companies": [
         "National Beverage Corp"
       ],
@@ -2549,20 +2547,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Diageo and Carlsberg Group announce long-term distribution partnership for Guinness across Europe - Carlsberg Group",
-      "summary": "Diageo y Carlsberg Group formalizaron una alianza de distribución a largo plazo para Guinness en Europa. Este acuerdo expande significativamente la presencia de la cerveza de marca premium de Diageo m",
-      "companies": [
-        "Carlsberg Group",
-        "Diageo"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts",
-      "summary": "La prohibición federal de cánnamo en EE.UU. (efectiva 11 de diciembre) disrumpirá el mercado de bebidas con THC, pero ejecutivos de la industria predicen que no frenará el crecimiento a largo plazo. L",
+      "summary": "La prohibición federal de cáñamo en EE.UU. (efectiva 11 de diciembre) disrumirá el mercado de bebidas con THC, pero ejecutivos de la industria prevén que no detendrá el crecimiento de la categoría a l",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2571,20 +2557,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Diageo appoints former Campari CEO Bob Kunze-Concewitz as non-executive director - Food Business Middle East & Africa",
-      "summary": "Diageo incorpora a Bob Kunze-Concewitz, ex CEO de Campari, como director no ejecutivo. Este movimiento refleja la búsqueda de expertise en mercados emergentes y consolidación de liderazgo en regiones ",
-      "companies": [
-        "Diageo",
-        "Campari Group"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Press Clips: NA Beer Moves, NY’s Big Ditch Acquires 2 Buffalo Brands and The Pitfalls of the Alix Earle Effect",
-      "summary": "Big Ditch Brewing de Buffalo, Nueva York, adquirió marcas de la desaparecida Chandler Street Breweries dos meses después de su cierre. Esta adquisición representa una consolidación en el mercado cerve",
+      "summary": "Big Ditch Brewing de Buffalo, Nueva York, adquirió marcas de la desaparecida Chandler Street Breweries dos meses después de su cierre. Esta consolidación refleja movimientos de M&A en el segmento cerv",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2593,19 +2567,18 @@
       "region": "Mundial"
     },
     {
-      "title": "What does Diageo’s Project Comet mean for the future of Guinness? - The Drinks Business",
-      "summary": "Diageo implementa Project Comet, una iniciativa estratégica que redefine el futuro de Guinness, su marca emblemática de cerveza oscura. El proyecto abarca cambios en producción, distribución y posicio",
-      "companies": [
-        "Diageo"
-      ],
+      "title": "U.S. Wine Sales Volume Fell 7.9% in the 12 Months Through October",
+      "summary": "Las ventas de vino en EE.UU. cayeron 7.9% en los últimos 12 meses hasta octubre, mientras que las bebidas espirituosas registraron una contracción menor del 3.6%. El Sauvignon Blanc mostró crecimiento",
+      "companies": [],
       "segments": [
-        "consumer_market_trends"
+        "consumer_market_trends",
+        "distribution_execution"
       ],
       "region": "Mundial"
     },
     {
       "title": "Kaleeswaran Arunachalam Appointed Chief Financial Officer of United Spirits Limited (Diageo India). - CXO Digitalpulse",
-      "summary": "Kaleeswaran Arunachalam fue designado Chief Financial Officer de United Spirits Limited, la operación de Diageo en India. Este cambio en la dirección financiera de uno de los mayores productores de be",
+      "summary": "Kaleeswaran Arunachalam fue designado Chief Financial Officer de United Spirits Limited, la operación india de Diageo. Este cambio en la cúpula financiera de uno de los mayores grupos de bebidas alcoh",
       "companies": [
         "Diageo"
       ],
@@ -2615,8 +2588,18 @@
       "region": "Mundial"
     },
     {
+      "title": "Did We Trim Too Much Fat and Cut Into the Muscle?",
+      "summary": "La industria vitivinícola enfrenta presión estructural por caída de ventas, aumento de costos y contracción de márgenes, obligando a bodegas a reducir producción, recortar inversiones y ajustar gastos",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Drinks Sales Fell 8.2% at Managed Venues in Great Britain in the Week Ended Nov. 28",
-      "summary": "Las ventas de bebidas en locales gestionados de Gran Bretaña cayeron 8,2% interanual en la semana del 28 de noviembre, profundizando la contracción desde el 2,6% de la semana anterior. Este deterioro ",
+      "summary": "Las ventas de bebidas cayeron 8,2% interanual en establecimientos gestionados (pubs, bares, restaurantes) de Gran Bretaña en la semana del 28 de noviembre, profundizando la contracción desde el 2,6% d",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2626,7 +2609,7 @@
     },
     {
       "title": "About One in Four U.S. Craft Breweries Now Makes Products Beyond Beer",
-      "summary": "Un cuarto de las cervecerías artesanales estadounidenses diversificaron su portafolio más allá de cerveza, reduciendo la participación de beer en ingresos en 2 puntos porcentuales entre 2024 y 2026. L",
+      "summary": "Un cuarto de las cervecerías artesanales estadounidenses ya genera ingresos fuera de la cerveza, con la participación de esta en los ingresos cayendo 2 puntos porcentuales entre 2024-2026. Los product",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2636,7 +2619,7 @@
     },
     {
       "title": "Average Gross Profit From Beer Fell 5% at U.S. Craft Breweries From 2024 to 2026",
-      "summary": "Las cervecerías artesanales estadounidenses experimentaron una caída del 5% en su ganancia bruta promedio entre 2024 y 2026, según relevamiento de la Brewers Association. El fenómeno refleja una estra",
+      "summary": "Las cervecerías artesanales estadounidenses experimentaron una caída del 5% en el margen bruto promedio entre 2024 y 2026, según un relevamiento de la Brewers Association. El fenómeno refleja una dive",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2645,32 +2628,54 @@
       "region": "Mundial"
     },
     {
-      "title": "Carlsberg lands Guinness European distribution deal",
-      "summary": "Carlsberg Group aseguró un acuerdo de distribución con Diageo para comercializar Guinness en 9 mercados europeos durante 5 años, con opción de prórroga por otros 5. Este acuerdo expande significativam",
+      "title": "PepsiCo Fights for a Home-Market Comeback with a Fresh Plan; PEP Stock Falls - TipRanks",
+      "summary": "PepsiCo implementa un nuevo plan estratégico para recuperar posición en su mercado doméstico estadounidense, aunque la acción ha caído en bolsa. La iniciativa refleja presiones competitivas en la casa",
       "companies": [
-        "Carlsberg Group",
-        "Diageo"
+        "PepsiCo"
       ],
       "segments": [
-        "ma_and_strategy"
+        "company_news"
       ],
       "region": "Mundial"
     },
     {
-      "title": "PepsiCo Replaces U.S. Unit Chiefs, Scraps Food-and-Beverage Supply Chain Merger - BigGo Finance",
-      "summary": "PepsiCo reemplazó a los líderes de su unidad estadounidense y canceló un proyecto de fusión de cadenas de suministro entre sus divisiones de alimentos y bebidas. Este movimiento estratégico refleja un",
+      "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company - Business Wire",
+      "summary": "Howard G. Buffett se reintegra al directorio de The Coca-Cola Company, lo que refuerza el vínculo estratégico con Berkshire Hathaway, el principal accionista de la compañía. Este movimiento señala con",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "PepsiCo names new US food and beverage leaders, scraps delivery integration, internal letter shows - Reuters",
+      "summary": "PepsiCo designó nuevos líderes para su división de alimentos y bebidas en EE.UU. y descartó la integración de su servicio de delivery, según documento interno. Este cambio de liderazgo y la reversión ",
       "companies": [
         "PepsiCo"
       ],
       "segments": [
         "consumer_market_trends",
-        "ma_and_strategy"
+        "distribution_execution"
       ],
       "region": "Mundial"
     },
     {
       "title": "National Beverage Corp. Reports Second Quarter Volume and Continued Sales Growth - Yahoo Finance",
-      "summary": "National Beverage Corp. reportó crecimiento en volumen y ventas en el segundo trimestre, confirmando momentum en su desempeño financiero. Los resultados positivos reflejan la fortaleza de su portafoli",
+      "summary": "National Beverage Corp. reportó crecimiento en volumen y ventas en el segundo trimestre, consolidando su desempeño positivo. Este resultado es estratégico para la industria de bebidas de consumo masiv",
+      "companies": [
+        "National Beverage Corp"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "National Beverage Corp. Reports Second Quarter Volume and Continued Sales Growth - The Joplin Globe",
+      "summary": "National Beverage Corp. reportó crecimiento en volumen y ventas en el segundo trimestre, consolidando su desempeño positivo. Como propietaria de marcas relevantes en el mercado de bebidas (Fanta, Spar",
       "companies": [
         "National Beverage Corp"
       ],
@@ -2682,19 +2687,7 @@
     },
     {
       "title": "National Beverage Corp. reports results for the quarter ended October 31 - Earnings Summary - TradingView",
-      "summary": "National Beverage Corp. reportó resultados del trimestre finalizado el 31 de octubre. Como productor de marcas reconocidas en bebidas (Fanta, Smartwater, Propel, Celsius), sus resultados financieros r",
-      "companies": [
-        "National Beverage Corp"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "National Beverage Fiscal Q2 Earnings Fall, Revenue Rises; Shares Drop After Hours - marketscreener.com",
-      "summary": "National Beverage reportó caída en ganancias durante el Q2 fiscal a pesar de incremento en ingresos, generando una caída en el precio de la acción en operaciones after-hours. Esta desconexión entre cr",
+      "summary": "National Beverage Corp. reportó resultados del trimestre finalizado el 31 de octubre. Como productor relevante de bebidas (propietario de marcas como Fanta, Spritey Celsius), estos resultados permiten",
       "companies": [
         "National Beverage Corp"
       ],
@@ -2706,7 +2699,7 @@
     },
     {
       "title": "National Beverage Corp. Q2FY27 Results: Net sales up 8% YoY to $311 million - scanx.trade",
-      "summary": "National Beverage Corp. reportó crecimiento de ventas netas del 8% interanual en Q2FY27, alcanzando $311 millones. Este resultado refleja la tracción de marcas líderes como LaCroix en el segmento de b",
+      "summary": "National Beverage Corp reportó ventas netas de $311 millones en Q2FY27, con crecimiento del 8% interanual, demostrando momentum positivo en la industria de bebidas. Este desempeño de un jugador clave ",
       "companies": [
         "National Beverage Corp"
       ],
@@ -2717,18 +2710,31 @@
       "region": "Mundial"
     },
     {
-      "title": "Germany’s Alcopop Tax Expansion Will Leave Bottle Deposit Rules Unchanged",
-      "summary": "Alemania ampliará su impuesto a bebidas alcohólicas preparadas (alcopops) para incluir más bebidas mixtas con menos del 15% ABV, pero mantiene exentas de depósito obligatorio a los envases de un solo ",
-      "companies": [],
+      "title": "Diageo and Carlsberg Group announce long-term distribution partnership for Guinness across Europe - Carlsberg Group",
+      "summary": "Diageo y Carlsberg Group formalizaron una asociación estratégica de largo plazo para distribuir Guinness en Europa. Este acuerdo amplía la presencia de Diageo en mercados europeos clave a través de la",
+      "companies": [
+        "Carlsberg Group",
+        "Diageo"
+      ],
       "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Diageo Cameronbridge strike ends following agreement with Unite",
+      "summary": "Diageo resolvió una huelga en su destilería Cameronbridge (Escocia) que se extendía desde septiembre por recortes de personal propuestos. El acuerdo con el sindicato Unite incluye creación de nuevos p",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "supply_chain_commodities"
       ],
       "region": "Mundial"
     },
     {
       "title": "U.S. Retail Wine Sales Fell 4% by Volume in the Third Quarter",
-      "summary": "Las ventas de vino en retail estadounidense cayeron 4% en volumen durante el Q3, con desaceleración en la tendencia bajista pero persistencia de demanda débil. La situación es tan crítica que producto",
+      "summary": "Las ventas de vino en retail estadounidense cayeron 4% en volumen durante Q3, con una desaceleración del deterioro pero demanda débil que dejó uvas de California sin cosechar. La contracción del merca",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2737,30 +2743,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company - Business Wire",
-      "summary": "Howard G. Buffett regresa al directorio de The Coca-Cola Company tras su anterior participación. Este movimiento refuerza la gobernanza corporativa de uno de los mayores competidores globales en bebid",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company - Financial Times",
-      "summary": "Howard G. Buffett, hijo del inversor Warren Buffett, se reintegra al directorio de The Coca-Cola Company. Este movimiento refuerza el vínculo entre Berkshire Hathaway (principal accionista de Coca-Col",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Constellation Brands to Report Third Quarter Fiscal 2027 Financial Results on January 6, 2027, After Market Close and Host Conference Call on January 7, 2027, at 8:00 AM ET - The Manila Times",
-      "summary": "Constellation Brands reportará resultados financieros del tercer trimestre fiscal 2027 el 6 de enero de 2027, con conferencia de inversionistas al día siguiente. Como principal productor global de cer",
+      "title": "Constellation Brands to Report Third Quarter Fiscal 2027 Financial Results on January 6, 2027, After Market Close and Host Conference Call on January 7, 2027, at 8:00 AM ET - Koreabizwire",
+      "summary": "Constellation Brands, el mayor productor de cerveza en Norteamérica y propietario de marcas líderes como Corona y Pacifico, reportará resultados financieros del tercer trimestre fiscal 2027 el 6 de en",
       "companies": [
         "Constellation Brands"
       ],
@@ -2771,7 +2755,7 @@
     },
     {
       "title": "Revive Collagen launches functional drinks range in Sainsbury’s | FoodBev Media",
-      "summary": "Revive Collagen lanza una línea de bebidas funcionales collagen-infused en formato sparkling en Sainsbury's (Reino Unido), disponibles en latas de 250ml con dos sabores. Esta entrada en la categoría d",
+      "summary": "Revive Collagen lanzó una línea de bebidas funcionales con colágeno en Sainsbury's (Reino Unido), disponibles en latas de 250ml en dos sabores. El producto contiene 2,500mg de colágeno Tipo I y repres",
       "companies": [],
       "segments": [
         "consumer_market_trends",
