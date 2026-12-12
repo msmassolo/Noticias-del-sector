@@ -2368,7 +2368,7 @@
   "2026-12-12": [
     {
       "title": "Molinos cierra la sexta compra del año: suma la marca de espumantes Mumm y una bodega en Mendoza",
-      "summary": "Molinos Río de la Plata completó su sexta adquisición de 2024 al comprar a Pernod Ricard Argentina la licencia de producción y venta de la marca Mumm de espumantes para Argentina y mercados selectos d",
+      "summary": "Molinos Río de la Plata completó su sexta adquisición en 2024 al comprar la licencia de la marca de espumantes Mumm a Pernod Ricard Argentina, incluyendo derechos para Argentina y select mercados de A",
       "companies": [
         "Pernod Ricard"
       ],
@@ -2379,18 +2379,8 @@
       "region": "Local"
     },
     {
-      "title": "Zelva incorpora a la Argentina bebidas sin alcohol de la danesa Ish",
-      "summary": "Zelva lanzó en Argentina cuatro bebidas sin alcohol de la marca danesa Ish, incluyendo un ron especiado sin alcohol, una alternativa de gin y dos espumantes. La entrada responde a la tendencia global ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Local"
-    },
-    {
       "title": "Del mole con galletas a las nuevas bebidas: PepsiCo amplía las ocasiones de consumo",
-      "summary": "PepsiCo capitaliza una tendencia de comportamiento del consumidor mexicano que repurposea sus productos snacks (Sabritas, Doritos, Mafer) en nuevas ocasiones de consumo e incorporándolos en preparacio",
+      "summary": "PepsiCo está expandiendo sus ocasiones de consumo en México al capitalizar la creatividad de los consumidores que reinventan productos tradicionales (Sabritas, Doritos, Mafer) en nuevas preparaciones ",
       "companies": [
         "PepsiCo"
       ],
@@ -2401,8 +2391,19 @@
       "region": "Regional"
     },
     {
+      "title": "Walmart is transforming its business model: advertising, memberships, and digital services are boosting its margins beyond the realm of supermarkets",
+      "summary": "Walmart está diversificando su modelo de negocio hacia publicidad, membresías y servicios digitales, lo que expande márgenes más allá del retail tradicional. La marca privada bettergoods ya alcanzó mi",
+      "companies": [
+        "Walmart"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "Heineken reorganiza gôndolas com avanço das cervejas sem álcool e com menos calorias - Business Moment",
-      "summary": "Heineken reposiciona su estrategia de display en puntos de venta prioritizando cervezas sin alcohol y bajas en calorías, reflejando una tendencia global de cambio en preferencias del consumidor. Esta ",
+      "summary": "Heineken reposiciona su estrategia de estantería en Brasil con énfasis en cervezas sin alcohol y bajas en calorías, reflejando la aceleración de estas categorías. Este movimiento responde a cambios en",
       "companies": [
         "Heineken"
       ],
@@ -2413,7 +2414,7 @@
     },
     {
       "title": "Smirnoff lança bebida com notas de água de coco e menos álcool de olho em consumo mais leve - Money Report",
-      "summary": "Smirnoff lanzó una nueva bebida con notas de agua de coco y menor contenido alcohólico, dirigida al segmento de consumo más ligero. La iniciativa responde a la tendencia global de demanda por bebidas ",
+      "summary": "Smirnoff lanzó una nueva bebida con notas de agua de coco y menor contenido alcohólico, apuntando al segmento de consumo más leve. Esta iniciativa refleja la estrategia de Diageo de adaptar su portafo",
       "companies": [
         "Diageo"
       ],
@@ -2424,7 +2425,7 @@
     },
     {
       "title": "Los planes de Concha y Toro para crecer en medio de la crisis del vino en 2027 - Diario Financiero",
-      "summary": "Concha y Toro, principal productor vitivinícola de Chile, presenta estrategia de crecimiento frente a la contracción del mercado global de vinos proyectada para 2027. La iniciativa es relevante para c",
+      "summary": "Concha y Toro, principal productor de vino en Sudamérica, presenta estrategia de crecimiento para 2027 enfrentando crisis sectorial global. La compañía busca expandir su presencia en mercados clave y ",
       "companies": [
         "Concha y Toro"
       ],
@@ -2435,7 +2436,7 @@
     },
     {
       "title": "Carlsberg and Diageo expand Guinness distribution deal across Europe",
-      "summary": "Carlsberg y Diageo expandieron su relación comercial mediante un acuerdo de cinco años donde Carlsberg será distribuidor exclusivo de Guinness en nueve mercados europeos (Francia, Dinamarca, Finlandia",
+      "summary": "Carlsberg y Diageo expandieron su relación comercial con un acuerdo de cinco años que designa a Carlsberg como distribuidor exclusivo de Guinness en nueve mercados europeos (Francia, Dinamarca, Finlan",
       "companies": [
         "Carlsberg Group",
         "Diageo"
@@ -2448,7 +2449,7 @@
     },
     {
       "title": "Will the spritz boom drive aperitivo culture in 2027?",
-      "summary": "Campari proyecta que 2027 marcará la consolidación de la cultura aperitivo en EE.UU., impulsada por el crecimiento acelerado del spritz. La tendencia refleja un cambio estructural hacia bebidas más li",
+      "summary": "Campari America proyecta que 2027 marcará el año en que la cultura aperitivo se consolide en EE.UU., impulsada por el crecimiento acelerado del spritz. La tendencia refleja un cambio estructural hacia",
       "companies": [
         "Campari Group"
       ],
@@ -2460,7 +2461,7 @@
     },
     {
       "title": "Southern Glazer’s Adds Gallo and Moët Hennessy to Its Distribution Portfolio",
-      "summary": "Southern Glazer's, el mayor distribuidor de bebidas alcohólicas en EE.UU., incorporó a su portafolio las marcas Gallo y Moët Hennessy, reforzando su posición de mercado. Este movimiento representa una",
+      "summary": "Southern Glazer's, el distribuidor de bebidas alcohólicas más grande de EE.UU., incorporó a su portafolio los portafolios de E. & J. Gallo y Moët Hennessy, consolidando aún más el mercado de distribuc",
       "companies": [
         "E. & J. Gallo Winery",
         "LVMH Wines & Spirits"
@@ -2468,40 +2469,6 @@
       "segments": [
         "consumer_market_trends",
         "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Budweiser adds ‘U.S. Farmed’ seal to packaging",
-      "summary": "Budweiser implementa un sello de certificación 'U.S. Farmed' en su packaging a partir del 13 de diciembre, destacando que sus ingredientes provienen de granjas estadounidenses. Esta iniciativa refuerz",
-      "companies": [
-        "AB InBev"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "FTSE 100 Giant Diageo (LSE:DGE) First-Quarter Sales Growth Led by Guinness and Whisky - Kalkine Media",
-      "summary": "Diageo, el gigante mundial de bebidas alcohólicas, reportó crecimiento en ventas del primer trimestre impulsado por sus marcas emblemáticas Guinness y whiskies premium. Como competidor global clave en",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "PepsiCo uses sound to assess soil health for regenerative agriculture",
-      "summary": "PepsiCo implementa tecnología acústica con Soil Acoustics para monitorear la salud del suelo en sus cultivos de papa destinados a Lay's y Walkers mediante análisis de vibraciones de microorganismos. E",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "company_news"
       ],
       "region": "Mundial"
     },
@@ -2518,7 +2485,7 @@
     },
     {
       "title": "Sazerac Secures About 82% of German Drinks Maker Berentzen",
-      "summary": "Sazerac, productor estadounidense de bebidas alcohólicas, aseguró aproximadamente el 82% de Berentzen, fabricante alemán de bebidas, con intención de deslizar la empresa de cotización pública. Esta ad",
+      "summary": "Sazerac, productor estadounidense de bebidas alcohólicas, aseguró aproximadamente el 82% de Berentzen, fabricante alemán de bebidas, con intención de deslistar la empresa tras otorgar a los accionista",
       "companies": [
         "Sazerac Company"
       ],
@@ -2529,19 +2496,7 @@
     },
     {
       "title": "National Beverage Corp. (FIZZ) Q2 Sales Rose 8%, Net Income Fell 28% - TradingView",
-      "summary": "National Beverage Corp. reportó crecimiento de ventas del 8% en Q2, pero la ganancia neta cayó 28%, señalando presión en márgenes operativos. Este patrón típico de la industria refleja desafíos en cos",
-      "companies": [
-        "National Beverage Corp"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "National Beverage Q2: Green Shoots Of Recovery Visible But Inconclusive - Reiterate Hold - Seeking Alpha",
-      "summary": "National Beverage reportó resultados de Q2 mostrando signos iniciales de recuperación, aunque sin confirmación definitiva de tendencia sostenida. El análisis mantiene recomendación de Hold, sugiriendo",
+      "summary": "National Beverage Corp. reportó crecimiento de ventas del 8% en Q2, pero la ganancia neta cayó 28%, señalando presión en márgenes operativos. Este patrón es crítico para la industria: ingresos crecien",
       "companies": [
         "National Beverage Corp"
       ],
@@ -2553,7 +2508,7 @@
     },
     {
       "title": "Embotelladora Andina SA (AKO.A)'s True Worth: Is the Coca-Cola Bottler Really Priced Right? - GuruFocus",
-      "summary": "Análisis de valuación de Embotelladora Andina SA, principal embotellador de Coca-Cola en la región andina (Argentina, Chile, Bolivia, Paraguay). El artículo evalúa si la cotización actual de la acción",
+      "summary": "Análisis de valuación de Embotelladora Andina SA, principal embotelladora de Coca-Cola en Argentina, Chile y Perú. La nota evalúa si el precio actual de cotización refleja adecuadamente el valor funda",
       "companies": [
         "The Coca-Cola Company",
         "Embotelladora Andina",
@@ -2565,18 +2520,8 @@
       "region": "Mundial"
     },
     {
-      "title": "US hemp ban won’t stop THC drinks growth, industry executive predicts",
-      "summary": "La prohibición federal de cáñamo en EE.UU. (efectiva 11 de diciembre) impactará el mercado de bebidas con THC, forzando a marcas a abandonar canales minoristas convencionales. Sin embargo, ejecutivos ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "French Cognac Growers Accuse Sazerac of Delaying Court-Ordered Purchases",
-      "summary": "Productores franceses de coñac acusan a Sazerac de incumplir órdenes judiciales de compra de cosechas protegidas. El caso involucra a uno de los mayores grupos de bebidas destiladas del mundo y afecta",
+      "summary": "Productores franceses de Cognac acusan a Sazerac de incumplir una orden judicial que obliga a la empresa a comprar cosechas protegidas de 45 viticultores. El conflicto afecta a Sazerac, uno de los may",
       "companies": [
         "Sazerac Company"
       ],
@@ -2587,7 +2532,7 @@
     },
     {
       "title": "New beverage launches: Brands explore fresh formats and flavours",
-      "summary": "Fabricantes de bebidas están acelerando lanzamientos con nuevos formatos y sabores para capturar preferencias emergentes por conveniencia, personalización y experiencias de consumo innovadoras. La est",
+      "summary": "Fabricantes de bebidas están ampliando su portafolio con nuevos formatos y sabores innovadores, impulsados por demanda de conveniencia, personalización y experiencias diferenciadas. La estrategia incl",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2597,7 +2542,7 @@
     },
     {
       "title": "Japan’s Beer Sales Rose an Estimated 43% in November From a Year Earlier",
-      "summary": "Las ventas de cerveza en Japón crecieron 43% en noviembre interanual, impulsadas por una reducción fiscal implementada en octubre que incentivó a los productores a reclasificar bebidas alcohólicas hac",
+      "summary": "Las ventas de cerveza en Japón crecieron aproximadamente 43% en noviembre respecto al año anterior, impulsadas por una reducción de impuestos implementada en octubre que reclasificó bebidas tipo cerve",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2607,7 +2552,7 @@
     },
     {
       "title": "U.S. Retail Wine Sales Fell 4% by Volume in the Third Quarter",
-      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 4% en volumen durante el Q3, con una contracción más severa del 7% a nivel mayorista. Los segmentos de vino bajo $15 registraron las mayores caídas, señ",
+      "summary": "Las ventas de vino en retail de EE.UU. cayeron 4% en volumen durante el Q3, con un descenso más pronunciado de 7% a nivel mayorista. El segmento más afectado fue el vino de entrada (<$15), indicando c",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2617,7 +2562,7 @@
     },
     {
       "title": "Pizza Hut, Taco Bell in Philippines tap Coca-Cola as new beverage partner - Manila Bulletin",
-      "summary": "Pizza Hut y Taco Bell en Filipinas cambiaron su proveedor de bebidas hacia Coca-Cola, consolidando una alianza estratégica de distribución. Este movimiento refleja la importancia de las cadenas de qui",
+      "summary": "Pizza Hut y Taco Bell en Filipinas firmaron un acuerdo para que Coca-Cola sea su proveedor exclusivo de bebidas, reemplazando a su socio anterior. Este cambio refleja la estrategia de Coca-Cola de exp",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2627,11 +2572,40 @@
       "region": "Mundial"
     },
     {
-      "title": "National Beverage Corp. Reports Second Quarter Volume and Continued Sales Growth - Business Wire",
-      "summary": "National Beverage Corp. reportó crecimiento de volumen y ventas en el segundo trimestre, consolidando su desempeño positivo en el mercado de bebidas. La empresa, productora de marcas destacadas como L",
+      "title": "How Is Constellation Brands Stock Performance Compared to Other Beverage Stocks? - Yahoo Finance",
+      "summary": "Análisis comparativo de la performance accionaria de Constellation Brands frente a otros jugadores de la industria de bebidas. Constellation es el mayor productor de cerveza en México y distribuidor d",
       "companies": [
-        "National Beverage Corp"
+        "Constellation Brands"
       ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Average Gross Profit From Beer Fell 5% at U.S. Craft Breweries From 2024 to 2026",
+      "summary": "Las cervecerías artesanales estadounidenses experimentaron una caída del 5% en el margen bruto promedio entre 2024-2026, según relevamiento de la Brewers Association. El fenómeno refleja una estrategi",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "A new rival to champagne?",
+      "summary": "Un nuevo vino espumante está quebrando récords de ventas, posicionándose como alternativa a champagne, prosecco y cava. Esta emergencia de una nueva categoría competitiva impacta directamente en la es",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Online Spirits Sales Are Forecast to Grow 2% a Year by Value Through 2030",
+      "summary": "IWSR proyecta crecimiento del 2% anual en ventas online de destilados hasta 2030 en 16 mercados clave, con cognac liderando la expansión impulsado por recuperación esperada en China. Este dato es crít",
+      "companies": [],
       "segments": [
         "consumer_market_trends",
         "financial_results"
@@ -2640,7 +2614,7 @@
     },
     {
       "title": "National Beverage Corp. reports results for the quarter ended October 31 - Earnings Summary - TradingView",
-      "summary": "National Beverage Corp. reportó resultados del trimestre finalizado el 31 de octubre. Como empresa cotizada con marcas relevantes en el mercado (incluida Fla-vor, Sparkling Ice y Ozarka), sus resultad",
+      "summary": "National Beverage Corp. reportó resultados del trimestre finalizado el 31 de octubre. Este es un dato financiero clave de uno de los principales actores de la industria de bebidas en EE.UU. (propietar",
       "companies": [
         "National Beverage Corp"
       ],
@@ -2652,7 +2626,31 @@
     },
     {
       "title": "National Beverage Corp. Q2FY27 Results: Net sales up 8% YoY to $311 million - scanx.trade",
-      "summary": "National Beverage Corp reportó ventas netas de $311 millones en Q2FY27, representando un crecimiento del 8% interanual. Este desempeño de un jugador relevante en bebidas (propietario de marcas como La",
+      "summary": "National Beverage Corp. reportó crecimiento de ventas netas del 8% interanual en Q2FY27, alcanzando $311 millones. Este desempeño de un jugador relevante en bebidas no alcohólicas (propietario de marc",
+      "companies": [
+        "National Beverage Corp"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "National Beverage Corp. Reports Second Quarter Volume and Continued Sales Growth - Nasdaq",
+      "summary": "National Beverage Corp. reportó crecimiento en volumen y ventas en el segundo trimestre, consolidando su desempeño positivo. La compañía, propietaria de marcas como LaCroix y Fanta en mercados clave, ",
+      "companies": [
+        "National Beverage Corp"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "National Beverage FIZZ Reports $310.9 Million Second-Quarter Sales - Quiver Quantitative",
+      "summary": "National Beverage reportó ventas de $310.9M en Q2, resultado financiero clave de uno de los principales competidores globales en bebidas no alcohólicas. Este desempeño impacta directamente el análisis",
       "companies": [
         "National Beverage Corp"
       ],
@@ -2664,7 +2662,7 @@
     },
     {
       "title": "Molinos sigue expandiéndose y compra Mumm para reforzar su negocio vitivinícola",
-      "summary": "Molinos Río de la Plata adquiere el negocio de espumantes Mumm en Argentina y América Latina a Pernod Ricard, consolidando su estrategia de expansión en el segmento vitivinícola. La compra incorpora u",
+      "summary": "Molinos Río de la Plata adquiere el negocio de espumantes Mumm de Pernod Ricard Argentina, ampliando su portafolio en vinos y espumantes en Argentina y América Latina. Esta operación refuerza la estra",
       "companies": [
         "Pernod Ricard"
       ],
@@ -2675,7 +2673,7 @@
     },
     {
       "title": "Federal Limits on Hemp-Derived THC Drinks Take Effect",
-      "summary": "Estados Unidos implementó límites federales en bebidas derivadas del cáñamo con THC, generando ajustes inmediatos en la industria. Productores redujeron personal anticipándose a la regulación, mientra",
+      "summary": "Estados Unidos implementó límites federales sobre bebidas derivadas de cáñamo con THC, generando ajustes inmediatos en la industria. Productores redujeron personal anticipándose a la regulación, mient",
       "companies": [],
       "segments": [
         "alternative_ingredients",
@@ -2684,19 +2682,8 @@
       "region": "Mundial"
     },
     {
-      "title": "How Is Constellation Brands Stock Performance Compared to Other Beverage Stocks? - Yahoo Finance",
-      "summary": "Análisis comparativo del desempeño accionario de Constellation Brands frente a otros jugadores del sector de bebidas. Constellation Brands, mayor productor de cerveza en México y segundo en EE.UU., es",
-      "companies": [
-        "Constellation Brands"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Federal Hemp THC Limit Takes Effect as Congressional Fixes Stall",
-      "summary": "Entra en vigencia el límite federal de THC en cáñamo tras el fracaso legislativo para establecer un marco regulatorio alternativo. Las bebidas con cáñamo/hemp enfrentan restricciones federales sin una",
+      "summary": "La regulación federal estadounidense sobre límites de THC en cáñamo entró en vigencia sin que el Congreso aprobara marcos alternativos, afectando directamente a las bebidas de cáñamo. Esta restricción",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2705,8 +2692,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Average Gross Profit From Beer Fell 5% at U.S. Craft Breweries From 2024 to 2026",
-      "summary": "Las cervecerías artesanales estadounidenses experimentaron una caída del 5% en ganancia bruta por cerveza entre 2024 y 2026, según la Brewers Association. El fenómeno responde a la diversificación est",
+      "title": "Spain’s Wine Export Revenue Fell by €127.2 Million in the First Nine Months of 2026",
+      "summary": "Las exportaciones de vino español cayeron €127,2 millones en los primeros nueve meses de 2026, con una reducción de volumen del 12,8% (186 millones de litros menos). Esta caída afecta directamente la ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2715,18 +2702,28 @@
       "region": "Mundial"
     },
     {
-      "title": "Sales of Italian Traditional-Method Sparkling Wine Rose 14% by Volume at Italy’s Large Retailers",
-      "summary": "Las ventas de espumante rosado elaborado con método tradicional italiano crecieron 14% en volumen en los primeros nueve meses de 2026, contrastando con una caída del 3% en las ventas totales de vino e",
+      "title": "The Strength of Draft: BI Data Reveals Different Story for Imports in On-Premise vs. Off-Premise",
+      "summary": "El Beer Institute reporta fluctuaciones en el desempeño de cervezas importadas en 2026, con dinámicas diferenciadas entre canales on-premise (bares/restaurantes) y off-premise (venta minorista). Los c",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "financial_results"
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Press Clips: Craft Brewers Chase Profitability; Company Culture as a Stress Reliever; AZ Reyes Drivers and Warehouse Workers Vote to Strike",
+      "summary": "Cervecerías artesanales estadounidenses enfrentan presiones para alcanzar rentabilidad en un mercado competitivo. Reyes Holdings, distribuidor crítico para bebidas en EE.UU., enfrenta amenaza de huelg",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "supply_chain_commodities"
       ],
       "region": "Mundial"
     },
     {
       "title": "Carlsberg seals deal to distribute Guinness – The Brewers Journal",
-      "summary": "Diageo otorgó a Carlsberg Group la distribución exclusiva de Guinness en nueve mercados europeos (Francia, Dinamarca, Finlandia, Suecia, Grecia, Noruega, Suiza, Polonia y Bálticos) mediante un acuerdo",
+      "summary": "Diageo estableció una alianza estratégica de largo plazo con Carlsberg Group como distribuidor exclusivo de Guinness en nueve mercados europeos (Francia, Dinamarca, Finlandia, Suecia, Grecia, Noruega,",
       "companies": [
         "Carlsberg Group",
         "Diageo"
@@ -2739,7 +2736,7 @@
     },
     {
       "title": "Carlsberg Secures Exclusive Rights to Distribute Guinness in Nine European Markets",
-      "summary": "Carlsberg aseguró derechos exclusivos de distribución de Guinness en nueve mercados europeos mediante acuerdos de cinco años con Diageo, con efectividad a partir del 1 de enero de 2027. Este movimient",
+      "summary": "Carlsberg aseguró los derechos exclusivos de distribución de Guinness en nueve mercados europeos mediante acuerdos de cinco años con Diageo, vigentes a partir del 1 de enero de 2027. Este movimiento e",
       "companies": [
         "Carlsberg Group",
         "Diageo"
@@ -2750,8 +2747,21 @@
       "region": "Mundial"
     },
     {
+      "title": "Carlsberg and Diageo expand Guinness distribution deal across Europe - BeverageDaily.com",
+      "summary": "Carlsberg y Diageo expandieron su acuerdo de distribución de Guinness en Europa, fortaleciendo la presencia de la marca de cerveza oscura en la región. Este movimiento estratégico amplía la cobertura ",
+      "companies": [
+        "Carlsberg Group",
+        "Diageo"
+      ],
+      "segments": [
+        "distribution_execution",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Diageo plc (LSE:DGE) Edges Lower as Premium Spirits Brands and Global Demand Trends Stay in Investor Focus - kalkine.co.uk",
-      "summary": "Diageo, el mayor productor mundial de bebidas alcohólicas, registró una caída en cotización mientras inversores monitorean sus marcas premium y tendencias de demanda global. La noticia refleja preocup",
+      "summary": "Diageo, principal productor global de bebidas alcohólicas premium, registró una caída en cotización bursátil mientras los inversores monitorean su portafolio de marcas premium y tendencias de demanda ",
       "companies": [
         "Diageo"
       ],
