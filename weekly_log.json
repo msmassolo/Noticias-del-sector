@@ -2367,19 +2367,8 @@
   ],
   "2026-12-13": [
     {
-      "title": "Molinos sigue expandiéndose y compra Mumm para reforzar su negocio vitivinícola",
-      "summary": "Molinos Río de la Plata adquiere el negocio de espumantes Mumm en Argentina y América Latina a Pernod Ricard, reforzando su estrategia de expansión en el segmento vitivinícola. La operación incorpora ",
-      "companies": [
-        "Pernod Ricard"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Local"
-    },
-    {
       "title": "Las ventas externas de vino subieron más del 19% interanual en noviembre - Reporte Asia",
-      "summary": "Las exportaciones de vino crecieron 19% interanual en noviembre, con Asia como mercado clave. Este desempeño refleja recuperación en demanda internacional y posicionamiento de marcas argentinas en mer",
+      "summary": "Las exportaciones de vino crecieron 19% interanual en noviembre, según datos de Reporte Asia. Este desempeño refleja recuperación en mercados externos clave, especialmente en Asia, región estratégica ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2389,7 +2378,7 @@
     },
     {
       "title": "Los precios de los alimentos volvieron a acelerar y registraron la mayor suba semanal en un mes",
-      "summary": "Los precios de alimentos y bebidas aceleraron 0,5% en la segunda semana de diciembre, la mayor suba semanal en un mes, después de caer 0,2% en días previos. Siete de diez categorías analizadas registr",
+      "summary": "Los precios de alimentos y bebidas aceleraron 0,5% en la segunda semana de diciembre, la mayor suba semanal en un mes, según LCG. Siete de diez categorías registraron incrementos, con aceites liderand",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2397,49 +2386,8 @@
       "region": "Local"
     },
     {
-      "title": "Monte Real confirmó una deuda de $7.000 millones y explicó por qué pidió el concurso preventivo",
-      "summary": "Monte Real SA, empresa vinculada a la industria de bebidas/alimentos, presentó concurso preventivo de acreedores con una deuda de $7.000 millones. El titular Miguel Abdala atribuyó la crisis financier",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Da segurança alimentar à reciclagem: Coca-Cola destina R$ 1 milhão a catadores",
-      "summary": "Coca-Cola invierte R$ 1 millón en programas para catadores de materiales reciclables en Brasil, reconociendo su rol crítico en mantener la tasa de reciclaje de latas de aluminio por encima del 95% dur",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Los planes de Concha y Toro para crecer en medio de la crisis del vino en 2027 - Diario Financiero",
-      "summary": "Concha y Toro, principal productor vínico chileno, presenta estrategia de crecimiento para 2027 en contexto de crisis sectorial. La noticia es relevante para el sector de bebidas de consumo masivo por",
-      "companies": [
-        "Concha y Toro"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Mercado de amido de milho modificado até 2035: demanda de bebidas lácteas sustenta CAGR de 4–5% - Notícias e Estatísticas - IndexBox",
-      "summary": "El mercado global de almidón de maíz modificado proyecta un crecimiento anual compuesto (CAGR) de 4-5% hasta 2035, impulsado significativamente por la demanda de bebidas lácteas. Este ingrediente es c",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Mercado de módulos de UF de fibra oca até 2035: demanda de alimentos e bebidas sustenta CAGR de 6% - Notícias e Estatísticas - IndexBox",
-      "summary": "El mercado de módulos de ultrafiltración (UF) con fibra hueca crecerá a una CAGR del 6% hasta 2035, impulsado por la demanda del sector de alimentos y bebidas. Esta tecnología es crítica para purifica",
+      "title": "Mercado de estabilizantes para bebidas proteicas até 2035: demanda por proteínas vegetais impulsiona o crescimento - Notícias e Estatísticas - IndexBox",
+      "summary": "El mercado de estabilizantes para bebidas proteicas experimenta crecimiento impulsado por la demanda creciente de proteínas vegetales, con proyecciones hasta 2035. Este segmento es estratégico para fa",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2448,7 +2396,7 @@
     },
     {
       "title": "Premium Lagers and Alcohol-Free Beers Led Sales Growth in British Pubs",
-      "summary": "En el Reino Unido, las cervezas premium y sin alcohol lideran el crecimiento de ventas en pubs, con Guinness Draught 0.0 registrando un incremento de 36.2% en volumen durante el año hasta octubre. Sim",
+      "summary": "En Reino Unido, las cervezas premium sin alcohol y lagers premium lideran el crecimiento de ventas en bares, con Guinness Draught 0.0 registrando un aumento del 36.2% en volumen anual. Simultáneamente",
       "companies": [
         "Molson Coors",
         "Diageo"
@@ -2460,100 +2408,31 @@
       "region": "Mundial"
     },
     {
-      "title": "National Beverage FIZZ Reports $310.9 Million Second-Quarter Sales - Quiver Quantitative",
-      "summary": "National Beverage reportó ventas de $310.9 millones en el segundo trimestre, demostrando desempeño financiero de un competidor relevante en la industria. Esta cifra es significativa para benchmarking ",
+      "title": "Fogarty Hall Agrees to Buy the Devil’s Lair Wine Brand",
+      "summary": "Fogarty Hall adquirió la marca Devil's Lair de Treasury Wine Estates, incluyendo la bodega ubicada en Margaret River, Australia Occidental, y la etiqueta Fifth Leg. Esta operación refleja consolidació",
       "companies": [
-        "National Beverage Corp"
+        "Treasury Wine Estates"
       ],
       "segments": [
         "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Sales of Nonalcoholic Wine Rose 25% in Germany, a Report Finds",
-      "summary": "Las ventas de vino sin alcohol crecieron 25% en Alemania, alcanzando una participación de 1 de cada 50 botellas vendidas según un análisis reciente. Este segmento representa una tendencia significativ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
+        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
-      "title": "U.S. Retail Wine Sales Fell 4% by Volume in the Third Quarter",
-      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 4% en volumen durante Q3, con una contracción aún más pronunciada (-7%) a nivel mayorista. Las mayores pérdidas se concentran en el segmento de vinos ba",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
+      "title": "Carlsberg India Plans to Open Its IPO on Dec. 17 Without Raising New Capital",
+      "summary": "Carlsberg India abrirá su IPO el 17 de diciembre sin captar capital nuevo, siendo una oferta de venta de acciones existentes por parte de South Asian Breweries (accionista mayoritario). Se ofertarán h",
+      "companies": [
+        "Carlsberg Group"
       ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Federal Hemp THC Limit Takes Effect as Congressional Fixes Stall",
-      "summary": "Entra en vigencia el límite federal de THC en cáñamo sin que Congress aprobara regulaciones alternativas, afectando directamente el segmento de bebidas de cáñamo en EE.UU. La ausencia de un marco regu",
-      "companies": [],
       "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "A new rival to champagne?",
-      "summary": "Un nuevo vino espumante está quebrando récords de ventas y desafiando la hegemonía de champagne, prosecco y cava en el segmento premium. Este fenómeno representa una oportunidad y amenaza en la catego",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Spain’s Wine Export Revenue Fell by €127.2 Million in the First Nine Months of 2026",
-      "summary": "Las exportaciones de vino español cayeron €127,2 millones en los primeros nueve meses de 2026, con una contracción de volumen del 12,8% (186 millones de litros menos). Esta caída afecta directamente l",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Italian Wine Exports Rose 6% by Value in the Third Quarter of 2026",
-      "summary": "Las exportaciones de vino italiano crecieron 6% en valor durante Q3 2026, impulsadas por reabastecimiento de distribuidores estadounidenses a pesar de caída volumétrica de 4.8% en ventas durante los p",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "The Strength of Draft: BI Data Reveals Different Story for Imports in On-Premise vs. Off-Premise",
-      "summary": "El Beer Institute reporta fluctuaciones en el desempeño de cervezas importadas en 2026, con dinámicas diferenciadas entre canal on-premise (bares/restaurantes) y off-premise (retail). Los disputas com",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Press Clips: Craft Brewers Chase Profitability; Company Culture as a Stress Reliever; AZ Reyes Drivers and Warehouse Workers Vote to Strike",
-      "summary": "Cerveceros artesanales estadounidenses intensifican esfuerzos de rentabilidad mientras enfrentan presiones operativas. Trabajadores de distribuidores clave como AZ Reyes (uno de los mayores distribuid",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "supply_chain_commodities"
+        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
       "title": "PepsiCo board to weigh successors to CEO Laguarta as frustration over financial results grows: WSJ - The Business Times",
-      "summary": "El directorio de PepsiCo evalúa sucesores para el CEO Ramón Laguarta ante creciente insatisfacción con los resultados financieros. Esta potencial transición ejecutiva impacta directamente la estrategi",
+      "summary": "El directorio de PepsiCo evalúa sucesores para el CEO Ramón Laguarta ante creciente insatisfacción con los resultados financieros. Esta transición en la máxima dirección de uno de los mayores players ",
       "companies": [
         "PepsiCo"
       ],
@@ -2563,28 +2442,8 @@
       "region": "Mundial"
     },
     {
-      "title": "November CPI: Overall Inflation Outpaces All Bev-Alc Metrics Year-Over-Year",
-      "summary": "El IPC general de EE.UU. alcanzó 3.7% interanual en noviembre, mientras que el segmento de bebidas alcohólicas mostró un incremento de apenas 1% YoY, posicionándose significativamente por debajo de la",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "National Beverage (FIZZ)'s True Worth: Is the Stock Really Priced Right? - GuruFocus",
-      "summary": "National Beverage Corp (FIZZ), fabricante de marcas como LaCroix, es analizada en términos de valoración accionaria. La pieza cuestiona si el precio actual de cotización refleja adecuadamente el valor",
-      "companies": [
-        "National Beverage Corp"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Keurig Dr Pepper Plans to Split Its Coffee and Beverage Businesses. Harris Associates Sees Value in the Breakup - Yahoo Finance",
-      "summary": "Keurig Dr Pepper anuncia la separación de sus negocios de café y bebidas en dos empresas independientes, una estrategia que el fondo Harris Associates valida como creadora de valor. Esta ruptura permi",
+      "summary": "Keurig Dr Pepper anuncia la separación de sus negocios de café y bebidas en dos compañías independientes, una estrategia de desinversión que busca maximizar valor accionario. Harris Associates respald",
       "companies": [
         "Keurig Dr Pepper"
       ],
@@ -2594,29 +2453,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Piper Sandler raises Boston Beer stock price target to $222 on Lytt potential - Investing.com Australia",
-      "summary": "Piper Sandler elevó el precio objetivo de Boston Beer a $222 USD, impulsado por el potencial de Lytt, su plataforma de bebidas alcohólicas de bajo contenido etílico. La revaluación refleja confianza e",
-      "companies": [
-        "Boston Beer Company"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Senator reintroduces bill to end ban on USPS alcohol shipping",
-      "summary": "Un senador estadounidense reintroduce un proyecto de ley para eliminar la prohibición de la década de 1920 que impide que el Servicio Postal de EE.UU. envíe alcohol directamente a consumidores. La med",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Ghana’s Parliament Passes a Two-Part Tax on Imported Wine",
-      "summary": "Ghana implementó una estructura tributaria dual sobre vinos importados: 42% del precio ex-fábrica más 50 pesewas por 100ml. Esta medida afecta directamente la competitividad de bebidas alcohólicas imp",
+      "summary": "Ghana implementó un nuevo régimen fiscal de dos componentes para vino importado: 42% del precio ex-fábrica más 0,50 cedis por 100ml. Esta medida afecta directamente la estrategia de importación y comp",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2625,8 +2463,8 @@
       "region": "Mundial"
     },
     {
-      "title": "The Republic of Ireland’s Spirits Exports Fell by €32 Million in 2025",
-      "summary": "Las exportaciones de bebidas espirituosas de Irlanda cayeron €32 millones en 2025, representando una contracción del 2,2%. La industria irlandesa atribuye el descenso a aranceles estadounidenses y sol",
+      "title": "Romanian Brewers Ask Lawmakers to Freeze Beer Taxes for 2027 and 2028",
+      "summary": "Cerveceros rumanos solicitan al parlamento congelar los impuestos a la cerveza durante 2027-2028, argumentando que la producción doméstica cayó 9% en H1 2026 tras aumentos tributarios repetidos. Esta ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2636,7 +2474,17 @@
     },
     {
       "title": "Colombian Shopkeepers Oppose a Proposed Beer Tax of 40 Pesos per Degree of Alcohol",
-      "summary": "Colombia avanza en un impuesto de 40 pesos por grado de alcohol en cerveza, que pasó su primer debate legislativo. Los comerciantes minoristas advierten que el aumento de precios podría afectar las ti",
+      "summary": "Colombia avanza en un proyecto de impuesto a la cerveza de 40 pesos por grado de alcohol que ya pasó su primer debate legislativo. Los minoristas locales advierten que el incremento de precios podría ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Turkey Raises the Minimum Tax on Malt Beer by 23%",
+      "summary": "Turquía incrementó el impuesto mínimo a la cerveza de malta en 23%, medida que impacta principalmente en los segmentos de precios bajos donde la tasa se mantiene en 63% del valor de venta. Este cambio",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2646,7 +2494,7 @@
     },
     {
       "title": "U.S. Proposes Raising Tariffs on Most E.U. Wines and Spirits to 15%",
-      "summary": "Estados Unidos propone aumentar aranceles sobre vinos y destilados de la UE de 10% a 15%, con excepción de Champagne. La medida afecta principalmente a vinos franceses e impacta directamente la compet",
+      "summary": "Estados Unidos propone aumentar aranceles sobre vinos y destilados europeos del 10% al 15%, con excepción de Champagne. La medida afecta principalmente a productores franceses e impacta la estrategia ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2655,65 +2503,22 @@
       "region": "Mundial"
     },
     {
-      "title": "Afternoon Brief, December 11",
-      "summary": "El senador Jeff Merkley reintrodujo en EE.UU. la USPS Shipping Equity Act para permitir que el servicio postal federal distribuya bebidas alcohólicas directamente a consumidores. Esta iniciativa regul",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "New Beverages: Spindrift Finds ‘Lift,’ C4 Goes “Loco,’ Starbucks Is Creamer-Crazy",
-      "summary": "Principales jugadores de bebidas lanzan nuevos productos: Spindrift expande su línea de bebidas funcionales, C4 introduce nuevos sabores inspirados en cereales con formato de latas más pequeñas, Starb",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "National Beverage (FIZZ) Q2 Revenue Beats Estimates at $311M, EPS of $0.36 Misses $0.45 Forecast - GuruFocus",
-      "summary": "National Beverage reportó ingresos de Q2 de $311M superando estimaciones, pero EPS de $0.36 quedó significativamente por debajo de la proyección de $0.45. Este resultado mixto refleja presión en márge",
-      "companies": [
-        "National Beverage Corp"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "National Beverage Corp. Reports Second Quarter Volume and Continued Sales Growth - Nasdaq",
-      "summary": "National Beverage Corp. reportó crecimiento de volumen y ventas en el segundo trimestre, consolidando su desempeño positivo. La compañía, propietaria de marcas como LaCroix y Fanta, mantiene una traye",
-      "companies": [
-        "National Beverage Corp"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Japan’s Beer Sales Rose an Estimated 43% in November From a Year Earlier",
-      "summary": "Las ventas de cerveza en Japón crecieron 43% en noviembre interanual, impulsadas por una reducción de impuestos en octubre que incentivó el desplazamiento de productos hacia la categoría legal de cerv",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil - The Guardian",
-      "summary": "Un fallo federal en EE.UU. prohíbe productos derivados del cáñamo, afectando significativamente la industria emergente de bebidas y comestibles con THC. Esta restricción impacta directamente a marcas ",
+      "title": "U.S. Bans Hemp-Derived Drinks and Foods, Threatening Billion-Dollar Industry - Seoul Economic Daily",
+      "summary": "Estados Unidos prohibió bebidas y alimentos derivados del cáñamo, amenazando una industria valuada en miles de millones de dólares. Esta regulación afecta directamente a productores de bebidas innovad",
       "companies": [],
       "segments": [
         "alternative_ingredients",
         "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Italian Wine Exports Rose 6% by Value in the Third Quarter of 2026",
+      "summary": "Las exportaciones de vino italiano crecieron 6% en valor durante el Q3 2026, impulsadas por restock de distribuidores estadounidenses a pesar de caídas de volumen del 4.8% en los primeros 10 meses del",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
       ],
       "region": "Mundial"
     }
