@@ -2192,7 +2192,7 @@
   "2026-12-18": [
     {
       "title": "Arcor consiguió una fuerte respuesta del mercado para reordenar sus cuentas",
-      "summary": "Arcor logró acceso a financiamiento de mercado para refinanciar sus pasivos tras completar la adquisición de Mastellone e integrar operaciones con Danone. Esta operación de M&A consolida a Arcor como ",
+      "summary": "Arcor logró acceso favorable al mercado de capitales para refinanciar su deuda tras completar la adquisición de Mastellone e integrarla con Danone. Esta operación consolida a Arcor como actor dominant",
       "companies": [
         "Danone"
       ],
@@ -2202,8 +2202,17 @@
       "region": "Local"
     },
     {
+      "title": "Cencosud reinauguró Makro GIGA San Martín, segunda tienda del nuevo formato mayorista",
+      "summary": "Cencosud reinauguró Makro GIGA San Martín, segunda tienda del nuevo formato mayorista con 1.500 m² y 1.000 productos adicionales. La estrategia amplía la cobertura de distribución mayorista en el conu",
+      "companies": [],
+      "segments": [
+        "distribution_execution"
+      ],
+      "region": "Local"
+    },
+    {
       "title": "Cornejo pide reconvertir la vitivinicultura ante la caÃ­da del consumo de vino",
-      "summary": "El gobernador de Mendoza reconoce la caída del consumo de vino en Argentina y la presión de la competencia internacional, planteando la necesidad de reconvertir la industria vitivinícola. Bodegas de A",
+      "summary": "El gobernador de Mendoza reconoce la crisis estructural en la industria vitivinícola argentina por caída del consumo doméstico y presión competitiva internacional. Plantea necesidad de reconversión se",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2211,8 +2220,21 @@
       "region": "Local"
     },
     {
+      "title": "Ambev impulsiona inovação na cerveja através do portfólio wellness",
+      "summary": "Ambev expande su portafolio con innovaciones en la línea wellness, lideradas por Stella Artois Pure Gold (sin glúten y reducida en calorías), que registró un crecimiento de volumen superior al 195% en",
+      "companies": [
+        "AB InBev",
+        "Ambev"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "Bimbo, Coca-Cola y Nestlé reformulan sus productos y abren un nuevo negocio para los proveedores de ingredientes",
-      "summary": "Grupo Bimbo, Coca-Cola, PepsiCo y Nestlé reformulan sus portafolios reduciendo azúcar y eliminantes artificiales, generando demanda acelerada de proveedores de ingredientes especializados en sustituto",
+      "summary": "Grandes jugadores de bebidas y alimentos (Coca-Cola, PepsiCo, Bimbo, Nestlé) están reformulando productos para reducir azúcar y eliminar aditivos artificiales, generando demanda de nuevos ingredientes",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2222,18 +2244,31 @@
       "region": "Regional"
     },
     {
-      "title": "Solo 11 de los 25 mayores proveedores de cerveza en Estados Unidos mejoran su tendencia de ventas - Vinetur",
-      "summary": "En el mercado cervecero estadounidense, solo 11 de los 25 mayores proveedores registran crecimiento en ventas, indicando una consolidación competitiva y presión sobre players medianos. Esta tendencia ",
-      "companies": [],
+      "title": "Así Coca-Cola Zero Zero presenta una nueva imagen y plataforma para conectar con más consumidores",
+      "summary": "Coca-Cola Zero Zero rediseña su identidad de marca y plataforma de comunicación para ampliar su base de consumidores. La iniciativa tiene impacto estratégico significativo en España, donde la variedad",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
       "segments": [
-        "consumer_market_trends",
-        "financial_results"
+        "company_news"
       ],
       "region": "Regional"
     },
     {
+      "title": "Tilray to Acquire Carlsberg’s Canadian Beer Biz for $69M",
+      "summary": "Tilray Brands adquiere las operaciones canadienses de Carlsberg Group por $100 millones CAD (~$69M USD), consolidando su posición en el segmento de bebidas alcohólicas en Canadá. La transacción integr",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Diageo to end 20-year Drinkaware partnership",
-      "summary": "Diageo finaliza su asociación de 20 años con Drinkaware, una organización benéfica de consumo responsable, cuando expire el acuerdo actual en marzo de 2027. El gigante de bebidas (Johnnie Walker, Guin",
+      "summary": "Diageo finaliza su asociación de 20 años con Drinkaware, la organización benéfica de consumo responsable, cuando venza el acuerdo en marzo de 2027. El grupo de bebidas alcohólicas (Johnnie Walker, Gui",
       "companies": [
         "Diageo"
       ],
@@ -2243,8 +2278,175 @@
       "region": "Mundial"
     },
     {
+      "title": "How Olipop’s New CEO Plans to Scale Without Losing Its Identity",
+      "summary": "Olipop nombró un nuevo CEO con un proceso de selección exhaustivo que incluye inmersión profunda en la cultura fundadora. Este cambio de liderazgo ocurre en un momento crítico para la marca de bebidas",
+      "companies": [
+        "Olipop"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "BTIG initiates coverage of Monster Beverage at Buy, sets price target at $53 - TradingView",
+      "summary": "BTIG inicia cobertura de Monster Beverage con calificación de Compra y precio objetivo de $53. Esta acción de un banco de inversión relevante refleja confianza institucional en el principal competidor",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Pantone’s Aqua Fresh signals more than a color trend in food",
+      "summary": "Pantone designó Aqua Splash como Color del Año 2027, reflejando una tendencia cultural hacia el wellness que impacta directamente en la industria de bebidas. Las marcas enfrentan presión regulatoria (",
+      "companies": [
+        "Danone"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "8 Drinks Trends to Look Out for in 2027",
+      "summary": "VinePair identifica 8 tendencias clave para bebidas en 2027 tras analizar 2026. Destaca el dominio de RTDs en canal off-premise, fortalecimiento de bebidas alcohólicas (cervezas y sidras con mayor con",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg India IPO booked 1.48 times by Day 2, NIIs lead demand; Should you bet on the beer major’s issue - The Economic Times",
+      "summary": "Carlsberg India lanzó una OPV (IPO) que alcanzó 1.48 veces de suscripción al segundo día, con fuerte demanda de inversores institucionales no residentes (NIIs). Este movimiento es estratégico para Car",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monin CEO Philippe Bergerault on growth and the future of flavour",
+      "summary": "Philippe Bergerault, CEO de Monin para la región EMEA, comparte su visión estratégica sobre el crecimiento y futuro de la empresa de jarabes y saborizantes. Con 25 años en la compañía, incluyendo la e",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Beyond Founder Ethan Brown Steps Down as CEO Amid Turnaround Efforts",
+      "summary": "Ethan Brown, fundador de Beyond Meat, dejó su cargo de CEO mientras la empresa implementa un plan de recuperación tras años de caída en ventas. Este movimiento de liderazgo es crítico para el sector d",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Retail Beer Sales Rose 0.7% From a Year Earlier in the Week Ending Dec. 5",
+      "summary": "Las ventas de cerveza en retail estadounidense crecieron 0.7% en la semana del 5 de diciembre según NielsenIQ, mostrando una desaceleración en las caídas observadas en períodos anteriores. Sin embargo",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Wine Sales Fell 4.7% in the Four Weeks Through Dec. 5",
+      "summary": "Las ventas de vino en EE.UU. cayeron 4,7% en las cuatro semanas hasta el 5 de diciembre, según NielsenIQ, con debilidad en la demanda como principal factor. Los problemas de distribución representan u",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Retail Sales of Prepared Cocktails Rose 3.5% in the Four Weeks Through Dec. 5",
+      "summary": "Las ventas minoristas de cócteles preparados en EE.UU. crecieron 3.5% en las cuatro semanas hasta el 5 de diciembre, impulsadas por cócteles listos para beber (RTD) a base de destilados que registraro",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Tilray expands Carlsberg partnership with Canadian business acquisition | FoodBev Media",
+      "summary": "Tilray Brands adquiere la operación canadiense de Carlsberg por CAD 121 millones (USD 83,7 millones), expandiendo su alianza estratégica con el cervecero danés hacia Canadá y Estados Unidos. La operac",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "BrewDog owner Tilray Brands buys Carlsberg Canada",
+      "summary": "Tilray Brands (propietaria de BrewDog) adquiere el negocio de Carlsberg en Canadá, posicionándose como el cuarto cervecero más grande del país con ingresos anualizados superiores a $500M USD. La opera",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage stock gets Buy rating, $53 price target from BTIG - Investing.com Nigeria",
+      "summary": "BTIG asignó rating 'Buy' a Monster Beverage con precio objetivo de $53, reflejando confianza en la valoración de la empresa. Esta señal de analistas sobre un competidor global clave es relevante para ",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Tilray Brands to Acquire Carlsberg Canada, Expand North American Beverage Partnership and Licensing Rights - Quiver Quantitative",
+      "summary": "Tilray Brands adquiere Carlsberg Canada, ampliando su portafolio de bebidas en Norteamérica y profundizando la alianza de beberage con Carlsberg. La transacción incluye derechos de licencia y distribu",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola",
+      "summary": "Principales marcas globales (The Macallan, Rémy Martin, Coca-Cola) lanzan nuevos productos reflejando cambios en preferencias de consumo. Se destacan tres ejes estratégicos: bebidas funcionales con vi",
+      "companies": [
+        "The Coca-Cola Company",
+        "Remy Cointreau"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Simply expands permanent juice portfolio",
-      "summary": "Coca-Cola expande su portafolio de Simply con tres nuevas bebidas de jugo permanentes orientadas a salud inmunológica. Los productos, sin azúcar agregada y formulados con vitaminas C, B12 y zinc, se a",
+      "summary": "Coca-Cola expande su portafolio de jugos premium a través de Simply con el lanzamiento permanente de Simply Immune Support, una línea de tres bebidas sin azúcares añadidos enriquecidas con vitaminas C",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2256,7 +2458,7 @@
     },
     {
       "title": "Coca-Cola Europacific Partners set to take over Coca-Cola bottling rights in Finland and Denmark | FoodBev Media",
-      "summary": "Coca-Cola Europacific Partners (CCEP) acordó una carta de intención no vinculante para asumir los derechos de embotellado de Coca-Cola en Finlandia y Dinamarca, incluyendo Groenlandia e Islas Feroe. E",
+      "summary": "Coca-Cola Europacific Partners (CCEP) acordó una carta de intención no vinculante para asumir los derechos de embotellamiento de Coca-Cola en Finlandia y Dinamarca, incluyendo Groenlandia e Islas Fero",
       "companies": [
         "The Coca-Cola Company",
         "Coca-Cola Europacific Partners"
@@ -2267,142 +2469,19 @@
       "region": "Mundial"
     },
     {
-      "title": "Carlsberg India Sells 11 Billion Rupees in Shares to Anchor Investors Before Its I.P.O.",
-      "summary": "Carlsberg India completó la venta de 11 mil millones de rupias a inversores ancla previo a su IPO lanzada el 17 de diciembre. Los fondos recaudados se destinan a la subsidiaria singapurense de la matr",
+      "title": "When Topo Chico Went Off Shelf, Other Brands Made Their Move",
+      "summary": "Topo Chico, marca premium de agua con gas de Coca-Cola, enfrentó un desabastecimiento significativo en 2024, lo que creó una oportunidad de mercado que competidores aprovecharon para ganar cuota de me",
       "companies": [
-        "Carlsberg Group"
+        "The Coca-Cola Company"
       ],
       "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Pantone’s Aqua Fresh signals more than a color trend in food",
-      "summary": "Pantone designó Aqua Splash como Color del Año 2027, reflejando una tendencia cultural hacia el wellness que impacta directamente la industria de bebidas. Las marcas enfrentan presión regulatoria (FDA",
-      "companies": [
-        "Danone"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "8 Drinks Trends to Look Out for in 2027",
-      "summary": "VinePair identifica ocho tendencias clave para 2027 en la industria de bebidas: dominio de RTDs (ready-to-drink) en canal off-premise, incremento de ABV en cerveza y sidra, experimentación con nuevos ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Wine Sales Fell 4.7% in the Four Weeks Through Dec. 5",
-      "summary": "Las ventas de vino en EE.UU. cayeron 4.7% en las cuatro semanas hasta el 5 de diciembre, según NielsenIQ, impulsadas principalmente por debilidad en la demanda y problemas de distribución. Esta contra",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Retail Beer Sales Rose 0.7% From a Year Earlier in the Week Ending Dec. 5",
-      "summary": "Las ventas minoristas de cerveza en EE.UU. crecieron 0.7% en la semana del 5 de diciembre comparado al año anterior, según NielsenIQ, aunque en los últimos cuatro meses las caídas se han moderado. A p",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Retail Sales of Prepared Cocktails Rose 3.5% in the Four Weeks Through Dec. 5",
-      "summary": "Las ventas minoristas estadounidenses de cócteles preparados crecieron 3,5% en las cuatro semanas hasta el 5 de diciembre, según NielsenIQ. Los cócteles a base de destilados en formato lata y botella ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Champagne retail sales grew in 2026 despite drinks market contraction - Harpers Wine & Spirit Trade News",
-      "summary": "Las ventas minoristas de champagne crecieron 4% en volumen (13,2 millones de botellas) y 2% en valor (£351 millones) en el período de 12 meses a septiembre 2026, contrarrestando la contracción general",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Founders Brewing embraces ‘Damp January’",
-      "summary": "Founders Brewing Co. (Michigan) expande su portafolio de bebidas sin alcohol con tres marcas NA (menos de 0.5% ABV) disponibles a nivel nacional y todo el año, alineándose con la tendencia 'Damp Janua",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Distribution: Stiller’s Does Sprouts, CWENCH Extends U.S. Footprint",
-      "summary": "Stiller's Soda concretó un acuerdo de distribución con Sprouts que incluye dos sabores exclusivos, ampliando su presencia en la cadena minorista. Paralelamente, CWENCH expande su footprint en el Midwe",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "The EU and India Sign a Pact Requiring Talks on Spirits Trade Barriers Within 90 Days of a Request",
-      "summary": "UE e India firmaron un pacto que obliga a negociaciones sobre barreras comerciales en bebidas espirituosas dentro de 90 días de solicitud. El acuerdo establece un mecanismo de resolución de disputas e",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Elliott steps up pressure on PepsiCo as share price falls - Food Business Middle East & Africa",
-      "summary": "Elliott Management, fondo activista estadounidense, intensifica presión sobre PepsiCo mientras su cotización cae. La acción refleja actividad de accionistas significativos en uno de los mayores compet",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Teen Fuel launches range of wellness drinks developed specifically for teenagers | FoodBev Media",
-      "summary": "Teen Fuel, marca británica de bebidas wellness, lanzó una línea de tres bebidas funcionales sin estimulantes dirigidas específicamente a adolescentes de 13-18 años, enfocadas en hidratación, energía y",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coffee Mate expands Caramel Macchiato range with four new formats | FoodBev Media",
-      "summary": "Nestlé's Coffee Mate lanza una línea completa de Caramel Macchiato en cuatro formatos (creamer tradicional, versión sin azúcar, cold foam y formato adicional), apuntando a la tendencia de consumo at-h",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
+        "supply_chain_commodities"
       ],
       "region": "Mundial"
     },
     {
       "title": "Coca-Cola Europacific Partners to take over Denmark, Finland bottling rights - Food Business Middle East & Africa",
-      "summary": "Coca-Cola Europacific Partners (CCEP) asume los derechos de embotellado en Dinamarca y Finlandia, consolidando su control operacional en la región nórdica. Esta integración vertical amplía la capacida",
+      "summary": "Coca-Cola Europacific Partners (CCEP) asume los derechos de embotellado en Dinamarca y Finlandia, ampliando su portafolio de operaciones en Europa. Esta consolidación de derechos de distribución refue",
       "companies": [
         "The Coca-Cola Company",
         "Coca-Cola Europacific Partners"
@@ -2413,30 +2492,10 @@
       "region": "Mundial"
     },
     {
-      "title": "Carlsberg India Allots Nearly $120 Million in Shares to Anchor Investors Ahead of I.P.O.",
-      "summary": "Carlsberg India asignó USD 120 millones en acciones a inversores ancla previo a su IPO, permitiendo que la matriz danesa venda un 15% de participación sin recaudar capital nuevo para la subsidiaria in",
+      "title": "Coca-Cola Europacific Partners set to take over bottling rights in Finland and Denmark - FoodBev Media",
+      "summary": "Coca-Cola Europacific Partners (CCEP) asume los derechos de embotellamiento en Finlandia y Dinamarca, consolidando su control operativo en la región nórdica. Esta integración vertical amplía la capaci",
       "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Spirits Sales Fell 3.9% in the Four Weeks Through Dec. 5",
-      "summary": "Las ventas de spirits en EE.UU. cayeron 3,9% en las cuatro semanas hasta el 5 de diciembre, mostrando una contracción en la categoría general. Sin embargo, tequila y spirits no alcohólicos presentaron",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "CCEP signs non-binding letter to take on Denmark and Finland bottling - Quantisnow",
-      "summary": "Coca-Cola Europacific Partners (CCEP) firmó una carta de intención no vinculante para asumir operaciones de embotellado en Dinamarca y Finlandia. Esta expansión geográfica refuerza la presencia de CCE",
-      "companies": [
+        "The Coca-Cola Company",
         "Coca-Cola Europacific Partners"
       ],
       "segments": [
