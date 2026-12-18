@@ -1,384 +1,4 @@
 {
-  "2026-12-10": [
-    {
-      "title": "Una buena para el vino argentino: tras tocar un piso en 20 años, las exportaciones cierran 2026 en alza |",
-      "summary": "Las exportaciones de vino argentino muestran recuperación en 2026 después de tocar piso en 2025, el peor año de las últimas dos décadas. El sector experimenta crecimiento en volúmenes y dólares genera",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Exportaciones de vino argentino: más volumen, menor facturación en noviembre - Rosario Finanzas",
-      "summary": "Las exportaciones de vino argentino en noviembre mostraron una paradoja: aumentó el volumen comercializado pero disminuyó la facturación total. Este patrón sugiere presión sobre precios de exportación",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Compras de farmácia, mercado e pet avançam no iFood em 2026; veja a retrospectiva",
-      "summary": "iFood reporta que categorías no-restaurante (farmacia, mercado, atacado, bebidas, pet, shopping) generaron 35% de ingresos en 2026, con un tercio de usuarios de comida también comprando en estas categ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Ambev invertirá 14 millones de dólares en una nueva línea de producción de latas en Montevideo - El Eco Digital",
-      "summary": "Ambev invertirá USD 14 millones en una nueva línea de producción de latas en Montevideo, Uruguay. Esta inversión fortalece la capacidad productiva regional de la compañía y representa una apuesta por ",
-      "companies": [
-        "Ambev"
-      ],
-      "segments": [
-        "packaging_sustainability"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Entidades do setor de bebidas apoiam aprovação no Senado de projeto que endurece punições por falsificação",
-      "summary": "El Senado brasileño aprobó el proyecto de ley 5.807/2025 que aumenta significativamente las sanciones por falsificación de bebidas y alimentos, con apoyo del sector de bebidas tras la crisis de contam",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "risk_crisis_reputation"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Mercado de bebidas RTD à base de soro de leite (whey) estáveis em prateleira até 2035: praticidade e demanda por proteína impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
-      "summary": "El mercado de bebidas RTD (Ready-to-Drink) a base de suero de leche (whey) proyecta crecimiento hasta 2035, impulsado por la demanda creciente de proteína y la conveniencia del formato. Este segmento ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Functional sodas outpace traditional brands for GLP-1 users",
-      "summary": "Las bebidas funcionales están desplazando a las sodas tradicionales entre usuarios de medicamentos GLP-1 (como Ozempic). Un estudio de 2,000 usuarios muestra que el 55% de las sodas consumidas son mar",
-      "companies": [
-        "Olipop",
-        "Poppi"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Former Beam Suntory, PepsiCo Execs Back Non-Alc Opius Distillery",
-      "summary": "Opius Distillery, fabricante belga de bebidas alcohólicas sin alcohol (ANA), cerró una ronda de financiamiento de $3.3M liderada por ejecutivos estratégicos de Beam Suntory y PepsiCo. La empresa escal",
-      "companies": [
-        "PepsiCo",
-        "Beam Suntory"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Tequila Doubles Its Share of Bottled Spirits Sales at Australia’s Endeavour Group Over a Decade",
-      "summary": "El tequila duplicó su participación en ventas de licores destilados en Endeavour Group (propietaria de Dan Murphy's y BWS) durante una década en Australia. Este dato revela un cambio significativo en ",
-      "companies": [
-        "Endeavour Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Celsius Holdings Names Tanya Berman As President of Alani Nu",
-      "summary": "Celsius Holdings designó a Tanya Berman como presidenta de Alani Nu a partir del 4 de enero de 2027, en el marco de una reestructuración interna anunciada previamente. Este movimiento refleja cambios ",
-      "companies": [
-        "Celsius Holdings"
-      ],
-      "segments": [
-        "risk_crisis_reputation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Diageo appoints former Campari CEO to board",
-      "summary": "Diageo incorporó a Bob Kunze-Concewitz, ex CEO de Campari Group, como director no ejecutivo en su junta directiva. Esta es la tercera designación a la junta en el último año, reflejando cambios en la ",
-      "companies": [
-        "Diageo",
-        "Campari Group"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Mars and Nestlé join forces to reinvent flexible packaging",
-      "summary": "Mars y Nestlé se unen para desarrollar soluciones de empaque flexible más sustentable, abordando un desafío crítico de la industria: el reciclaje de sachets, wrappers y pouches. Esta iniciativa respon",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "PepsiCo Replaces U.S. Unit Chiefs, Scraps Food-and-Beverage Supply Chain Merger - BigGo Finance",
-      "summary": "PepsiCo realizó cambios en la dirección de sus unidades estadounidenses y canceló una fusión planificada de cadenas de suministro entre sus divisiones de alimentos y bebidas. Esta decisión estratégica",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Beer Institute: Q4 Beer Volume Continues to Fall; Updated TTB Numbers Reveal Strong Q3",
-      "summary": "El Beer Institute reportó datos actualizados del TTB mostrando que el volumen de cerveza en Q3 fue más fuerte que lo inicialmente esperado, aunque Q4 continúa con tendencia de caída. Estos datos de en",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Did Overseas Expansion Just Shift Monster Beverage's (MNST) Investment Narrative? - Simply Wall St",
-      "summary": "Monster Beverage está reorientando su estrategia de inversión hacia la expansión internacional, modificando su narrativa de crecimiento. Este movimiento es crítico para la industria de bebidas energét",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Givaudan launches AI platform to accelerate food and beverage reformulation | FoodBev Media",
-      "summary": "Givaudan lanzó Atom 3.0, una plataforma de IA patentada para acelerar la reformulación de productos en alimentos y bebidas, optimizando formulaciones y reduciendo tiempos de desarrollo. La tecnología ",
-      "companies": [
-        "Givaudan"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Danone USA, Mars launch regenerative dairy partnership",
-      "summary": "Danone USA y Mars establecen una alianza estratégica de cinco años enfocada en agricultura regenerativa en tambos lecheros. Ambas compañías invierten $2.8 millones en un programa piloto con dos tambos",
-      "companies": [
-        "Danone"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Press Clips: NA Beer Moves, NY’s Big Ditch Acquires 2 Buffalo Brands and The Pitfalls of the Alix Earle Effect",
-      "summary": "Big Ditch Brewing (Buffalo, NY) adquirió marcas de la desaparecida Chandler Street Breweries dos meses después de su cierre. Esta consolidación refleja la dinámica competitiva en el mercado cervecero ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Christmas beverage launches: Dessert flavours and festive twists",
-      "summary": "Las marcas de bebidas lanzan ediciones limitadas con perfiles de sabor inspirados en postres para la temporada festiva, abarcando categorías de licores, cócteles, té y bebidas sin alcohol. La estrateg",
-      "companies": [],
-      "segments": [
-        "alternative_ingredients",
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Global Sales of Alcohol-Free Beer Rose 8% by Volume in the First Half of 2026",
-      "summary": "Las ventas globales de cerveza sin alcohol crecieron 8% en volumen durante el primer semestre de 2026, según datos de IWSR. Este crecimiento contrasta con el mercado general de cerveza que apenas crec",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Taxable U.S. Beer Shipments Fell 5.3% in October, the Beer Institute Estimates",
-      "summary": "Los envíos gravables de cerveza en EE.UU. cayeron 5,3% en octubre, llegando a 10 millones de barriles según estimaciones del Beer Institute. Esta contracción refleja debilidad en la demanda del mercad",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola among 7 companies combinedly fined Tk6.5cr for bottled water price manipulation - The Business Standard",
-      "summary": "Coca-Cola y 6 empresas más fueron multadas conjuntamente con 6,5 crores de takas (aproximadamente USD 7,8 millones) por manipulación de precios en agua embotellada en Bangladesh. La decisión regulator",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Les Bienheureux named as buyer of Campari Group Martinique rum business - Global Drinks Intel",
-      "summary": "Les Bienheureux adquirió el negocio de ron de Martinica del Grupo Campari. Esta transacción representa un reposicionamiento estratégico de Campari en el portafolio de spirits premium, potencialmente p",
-      "companies": [
-        "Campari Group"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "What does Diageo’s Project Comet mean for the future of Guinness? - The Drinks Business",
-      "summary": "Diageo implementa Project Comet, una iniciativa estratégica que redefine el futuro de Guinness, su marca insignia de cerveza stout. El proyecto aborda la transformación operativa, innovación en portaf",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Retailers Tracked by NielsenIQ Sold 5.1% Less Wine in the Four Weeks Through Nov. 28",
-      "summary": "Las ventas de vino en retailers estadounidenses cayeron 5.1% en las cuatro semanas hasta el 28 de noviembre según NielsenIQ, con ingresos retrayéndose 3.8% interanual. Aunque hubo un repunte del 39.5%",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Australia’s Wine Inventories Fell by 183 Million Liters in 2025–26",
-      "summary": "Los inventarios de vino en Australia cayeron 183 millones de litros en 2025-26 debido a una reducción del 18% en la producción, resultado de sequías y desafíos climáticos. A pesar de esta contracción,",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Drinks Sales Fell 8.2% at Managed Venues in Great Britain in the Week Ended Nov. 28",
-      "summary": "Las ventas de bebidas en establecimientos gestionados (pubs, bares, restaurantes) de Gran Bretaña cayeron 8.2% interanual en la semana del 28 de noviembre, profundizando la contracción desde el 2.6% d",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company - Business Wire",
-      "summary": "Howard G. Buffett se reincorpora al directorio de The Coca-Cola Company, reforzando el vínculo con Berkshire Hathaway, principal accionista de la compañía. Este movimiento estratégico de gobernanza co",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "PepsiCo Fights for a Home-Market Comeback with a Fresh Plan; PEP Stock Falls - TipRanks",
-      "summary": "PepsiCo implementa un nuevo plan estratégico para recuperar posiciones en su mercado doméstico estadounidense, aunque las acciones caen. Esta iniciativa refleja presiones competitivas y posibles cambi",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Nestlé’s deep tech investment marks new era for Big Food",
-      "summary": "Nestlé inauguró en noviembre su Deep Tech Center, un centro dedicado a desarrollar y escalar innovaciones tecnológicas como IA y nutrición personalizada. Este movimiento posiciona a la mayor empresa d",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Gratsi Taps Johnson Brothers for Seven-State Expansion, Including Florida and Texas",
-      "summary": "Gratsi, marca propietaria de dos de los SKUs más vendidos en formato bag-in-box de 3L según Nielsen, se expande a siete estados nuevos incluyendo Florida y Texas mediante asociación con Johnson Brothe",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "TCB Group Will Acquire the Wolters Beer Brand",
-      "summary": "TCB Group adquiere la marca de cerveza Wolters, con cierre de la cervecería de Braunschweig el 31 de diciembre y reubicación de la producción en otras instalaciones del grupo. La operación representa ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Dan Murphy’s and BWS suspend online functions following cyber attack - Drinks Trade",
-      "summary": "Las cadenas australianas Dan Murphy's y BWS (Bottle Warehouse) suspendieron sus operaciones en línea tras un ciberataque, afectando significativamente su canal de e-commerce. Este incidente destaca lo",
-      "companies": [
-        "Endeavour Group"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "PepsiCo names new US food and beverage leaders, scraps delivery integration, internal letter shows - TradingView",
-      "summary": "PepsiCo designó nuevos líderes para sus divisiones de alimentos y bebidas en EE.UU. y descartó la integración de su servicio de delivery. Este cambio estratégico refleja una reconfiguración organizaci",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Givaudan launches ATOM 3.0 to accelerate AI-powered food and beverage innovation and reformulation - FoodTechBiz",
-      "summary": "Givaudan, proveedor global de sabores e ingredientes, lanzó ATOM 3.0, una plataforma de IA para acelerar la innovación y reformulación de alimentos y bebidas. Esta tecnología permite a fabricantes com",
-      "companies": [
-        "Givaudan"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    }
-  ],
   "2026-12-11": [
     {
       "title": "Pacto Quilmes: Cerveza Quilmes fija el precio de su botella de litro retornable por 3 meses - Perspectiva Sur",
@@ -2565,6 +2185,262 @@
       "segments": [
         "consumer_market_trends",
         "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    }
+  ],
+  "2026-12-18": [
+    {
+      "title": "Arcor consiguió una fuerte respuesta del mercado para reordenar sus cuentas",
+      "summary": "Arcor logró acceso a financiamiento de mercado para refinanciar sus pasivos tras completar la adquisición de Mastellone e integrar operaciones con Danone. Esta operación de M&A consolida a Arcor como ",
+      "companies": [
+        "Danone"
+      ],
+      "segments": [
+        "ma_and_strategy"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Cornejo pide reconvertir la vitivinicultura ante la caÃ­da del consumo de vino",
+      "summary": "El gobernador de Mendoza reconoce la caída del consumo de vino en Argentina y la presión de la competencia internacional, planteando la necesidad de reconvertir la industria vitivinícola. Bodegas de A",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Bimbo, Coca-Cola y Nestlé reformulan sus productos y abren un nuevo negocio para los proveedores de ingredientes",
+      "summary": "Grupo Bimbo, Coca-Cola, PepsiCo y Nestlé reformulan sus portafolios reduciendo azúcar y eliminantes artificiales, generando demanda acelerada de proveedores de ingredientes especializados en sustituto",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "ma_and_strategy"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Solo 11 de los 25 mayores proveedores de cerveza en Estados Unidos mejoran su tendencia de ventas - Vinetur",
+      "summary": "En el mercado cervecero estadounidense, solo 11 de los 25 mayores proveedores registran crecimiento en ventas, indicando una consolidación competitiva y presión sobre players medianos. Esta tendencia ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Diageo to end 20-year Drinkaware partnership",
+      "summary": "Diageo finaliza su asociación de 20 años con Drinkaware, una organización benéfica de consumo responsable, cuando expire el acuerdo actual en marzo de 2027. El gigante de bebidas (Johnnie Walker, Guin",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Simply expands permanent juice portfolio",
+      "summary": "Coca-Cola expande su portafolio de Simply con tres nuevas bebidas de jugo permanentes orientadas a salud inmunológica. Los productos, sin azúcar agregada y formulados con vitaminas C, B12 y zinc, se a",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coca-Cola Europacific Partners set to take over Coca-Cola bottling rights in Finland and Denmark | FoodBev Media",
+      "summary": "Coca-Cola Europacific Partners (CCEP) acordó una carta de intención no vinculante para asumir los derechos de embotellado de Coca-Cola en Finlandia y Dinamarca, incluyendo Groenlandia e Islas Feroe. E",
+      "companies": [
+        "The Coca-Cola Company",
+        "Coca-Cola Europacific Partners"
+      ],
+      "segments": [
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg India Sells 11 Billion Rupees in Shares to Anchor Investors Before Its I.P.O.",
+      "summary": "Carlsberg India completó la venta de 11 mil millones de rupias a inversores ancla previo a su IPO lanzada el 17 de diciembre. Los fondos recaudados se destinan a la subsidiaria singapurense de la matr",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Pantone’s Aqua Fresh signals more than a color trend in food",
+      "summary": "Pantone designó Aqua Splash como Color del Año 2027, reflejando una tendencia cultural hacia el wellness que impacta directamente la industria de bebidas. Las marcas enfrentan presión regulatoria (FDA",
+      "companies": [
+        "Danone"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "8 Drinks Trends to Look Out for in 2027",
+      "summary": "VinePair identifica ocho tendencias clave para 2027 en la industria de bebidas: dominio de RTDs (ready-to-drink) en canal off-premise, incremento de ABV en cerveza y sidra, experimentación con nuevos ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Wine Sales Fell 4.7% in the Four Weeks Through Dec. 5",
+      "summary": "Las ventas de vino en EE.UU. cayeron 4.7% en las cuatro semanas hasta el 5 de diciembre, según NielsenIQ, impulsadas principalmente por debilidad en la demanda y problemas de distribución. Esta contra",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Retail Beer Sales Rose 0.7% From a Year Earlier in the Week Ending Dec. 5",
+      "summary": "Las ventas minoristas de cerveza en EE.UU. crecieron 0.7% en la semana del 5 de diciembre comparado al año anterior, según NielsenIQ, aunque en los últimos cuatro meses las caídas se han moderado. A p",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Retail Sales of Prepared Cocktails Rose 3.5% in the Four Weeks Through Dec. 5",
+      "summary": "Las ventas minoristas estadounidenses de cócteles preparados crecieron 3,5% en las cuatro semanas hasta el 5 de diciembre, según NielsenIQ. Los cócteles a base de destilados en formato lata y botella ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Champagne retail sales grew in 2026 despite drinks market contraction - Harpers Wine & Spirit Trade News",
+      "summary": "Las ventas minoristas de champagne crecieron 4% en volumen (13,2 millones de botellas) y 2% en valor (£351 millones) en el período de 12 meses a septiembre 2026, contrarrestando la contracción general",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Founders Brewing embraces ‘Damp January’",
+      "summary": "Founders Brewing Co. (Michigan) expande su portafolio de bebidas sin alcohol con tres marcas NA (menos de 0.5% ABV) disponibles a nivel nacional y todo el año, alineándose con la tendencia 'Damp Janua",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "non_alcoholic_beverages"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Distribution: Stiller’s Does Sprouts, CWENCH Extends U.S. Footprint",
+      "summary": "Stiller's Soda concretó un acuerdo de distribución con Sprouts que incluye dos sabores exclusivos, ampliando su presencia en la cadena minorista. Paralelamente, CWENCH expande su footprint en el Midwe",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The EU and India Sign a Pact Requiring Talks on Spirits Trade Barriers Within 90 Days of a Request",
+      "summary": "UE e India firmaron un pacto que obliga a negociaciones sobre barreras comerciales en bebidas espirituosas dentro de 90 días de solicitud. El acuerdo establece un mecanismo de resolución de disputas e",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Elliott steps up pressure on PepsiCo as share price falls - Food Business Middle East & Africa",
+      "summary": "Elliott Management, fondo activista estadounidense, intensifica presión sobre PepsiCo mientras su cotización cae. La acción refleja actividad de accionistas significativos en uno de los mayores compet",
+      "companies": [
+        "PepsiCo"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Teen Fuel launches range of wellness drinks developed specifically for teenagers | FoodBev Media",
+      "summary": "Teen Fuel, marca británica de bebidas wellness, lanzó una línea de tres bebidas funcionales sin estimulantes dirigidas específicamente a adolescentes de 13-18 años, enfocadas en hidratación, energía y",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coffee Mate expands Caramel Macchiato range with four new formats | FoodBev Media",
+      "summary": "Nestlé's Coffee Mate lanza una línea completa de Caramel Macchiato en cuatro formatos (creamer tradicional, versión sin azúcar, cold foam y formato adicional), apuntando a la tendencia de consumo at-h",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coca-Cola Europacific Partners to take over Denmark, Finland bottling rights - Food Business Middle East & Africa",
+      "summary": "Coca-Cola Europacific Partners (CCEP) asume los derechos de embotellado en Dinamarca y Finlandia, consolidando su control operacional en la región nórdica. Esta integración vertical amplía la capacida",
+      "companies": [
+        "The Coca-Cola Company",
+        "Coca-Cola Europacific Partners"
+      ],
+      "segments": [
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg India Allots Nearly $120 Million in Shares to Anchor Investors Ahead of I.P.O.",
+      "summary": "Carlsberg India asignó USD 120 millones en acciones a inversores ancla previo a su IPO, permitiendo que la matriz danesa venda un 15% de participación sin recaudar capital nuevo para la subsidiaria in",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Spirits Sales Fell 3.9% in the Four Weeks Through Dec. 5",
+      "summary": "Las ventas de spirits en EE.UU. cayeron 3,9% en las cuatro semanas hasta el 5 de diciembre, mostrando una contracción en la categoría general. Sin embargo, tequila y spirits no alcohólicos presentaron",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "CCEP signs non-binding letter to take on Denmark and Finland bottling - Quantisnow",
+      "summary": "Coca-Cola Europacific Partners (CCEP) firmó una carta de intención no vinculante para asumir operaciones de embotellado en Dinamarca y Finlandia. Esta expansión geográfica refuerza la presencia de CCE",
+      "companies": [
+        "Coca-Cola Europacific Partners"
+      ],
+      "segments": [
+        "distribution_execution"
       ],
       "region": "Mundial"
     }
