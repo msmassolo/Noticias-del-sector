@@ -2080,7 +2080,7 @@
   "2026-12-20": [
     {
       "title": "Gin sin alcohol, la inédita apuesta de destilerías argentinas para salir de la crisis",
-      "summary": "Destilerías argentinas lanzan gin sin alcohol como respuesta estratégica a la caída de ventas en bebidas alcohólicas tradicionales. La innovación apunta a capturar segmentos de consumidores en tendenc",
+      "summary": "Destilerías argentinas lanzan gin sin alcohol como estrategia de innovación ante caída de ventas de bebidas alcohólicas tradicionales. La iniciativa responde a tendencias globales de consumo de bebida",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2089,18 +2089,8 @@
       "region": "Local"
     },
     {
-      "title": "La industria de alimentos y bebidas trabajó al 67% de su capacidad instalada en octubre - https://diariolapluma.com.ar/",
-      "summary": "La industria de alimentos y bebidas operó a solo 67% de capacidad en octubre, indicando subutilización significativa de plantas y equipamientos. Este nivel de operación refiere a Argentina y refleja r",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Local"
-    },
-    {
       "title": "Backus invertirá US$ 425 millones en Perú: ¿a qué destinará los recursos?",
-      "summary": "Backus anunció una inversión de US$ 425 millones en Perú para los próximos cinco años, destinada a ampliar capacidades productivas, modernizar operaciones y fortalecer la cadena de valor. El plan incl",
+      "summary": "Backus invertirá US$ 425 millones en Perú durante cinco años, destinando recursos a ampliación de capacidades productivas, modernización operacional y fortalecimiento de la cadena de valor. La inversi",
       "companies": [
         "Backus"
       ],
@@ -2112,7 +2102,7 @@
     },
     {
       "title": "Smirnoff, marca de US$ 3 bilhões, amplia portfólio no Brasil de olho no crescimento do consumo - Times Brasil | CNBC",
-      "summary": "Smirnoff, marca valorizada en USD 3 mil millones, expande su portafolio en Brasil apostando al crecimiento del consumo regional. Esta estrategia de Diageo refleja la importancia del mercado brasileño ",
+      "summary": "Smirnoff, marca valorizada en US$ 3 mil millones, amplía su portafolio en Brasil orientada al crecimiento del consumo local. Esta expansión de un jugador global de bebidas alcohólicas en un mercado cl",
       "companies": [
         "Diageo"
       ],
@@ -2124,7 +2114,7 @@
     },
     {
       "title": "Bavaria incorpora una cerveza sin gluten a su portafolio colombiano para responder a nuevas preferencias de consumo",
-      "summary": "Bavaria lanza Michelob Ultra, su primera cerveza sin gluten, en el portafolio colombiano respondiendo a la creciente demanda de consumidores con restricciones dietéticas y preferencias de salud. Este ",
+      "summary": "Bavaria lanza Michelob Ultra, su primera cerveza sin gluten, al mercado colombiano en respuesta a cambios en las preferencias de consumo. La incorporación de esta variante amplía el portafolio del gru",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2133,7 +2123,7 @@
     },
     {
       "title": "Mercado de Concentrado de Flavonoide Quercetina deve crescer até 2035 com demanda por alimentos e bebidas de rótulo limpo - IndexBox",
-      "summary": "El mercado global de concentrado de flavonoide quercetina experimentará crecimiento hasta 2035, impulsado por la demanda creciente de bebidas y alimentos con etiquetado limpio. La quercetina, un ingre",
+      "summary": "El mercado de concentrado de flavonoide quercetina experimentará crecimiento hasta 2035, impulsado por la demanda creciente de bebidas y alimentos de etiqueta limpia. Esta tendencia refleja el shift d",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2142,7 +2132,7 @@
     },
     {
       "title": "Carlsberg Agrees to Sell Its Canadian Business to Tilray",
-      "summary": "Carlsberg vende su operación canadiense a Tilray, transferencia que incluye las marcas globales del grupo cervecero bajo licencia. La transacción requiere aprobación regulatoria y representa un movimi",
+      "summary": "Carlsberg vende su operación canadiense a Tilray, transferencia que incluye la gestión de marcas globales de Carlsberg en ese mercado bajo licencia, sujeto a aprobación regulatoria. Esta desinversión ",
       "companies": [
         "Carlsberg Group"
       ],
@@ -2153,8 +2143,19 @@
       "region": "Mundial"
     },
     {
+      "title": "PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat - Livemint",
+      "summary": "Elliott Management, inversionista con $4B en PepsiCo, busca candidatos para la junta directiva ante el estancamiento de ventas en marcas clave como Lay's y Cheetos. La presión accionaria refleja preoc",
+      "companies": [
+        "PepsiCo"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Pernod Ricard and Diageo Oppose India’s Plan to Require Labels to Disclose How Much Scotch Is in Whisky Blends",
-      "summary": "Pernod Ricard y Diageo se oponen a una propuesta regulatoria de India que obligaría a revelar el porcentaje de Scotch en whisky blends, argumentando que expone secretos comerciales. La agencia regulad",
+      "summary": "Pernod Ricard y Diageo se oponen a una propuesta regulatoria india que obligaría a revelar el porcentaje de Scotch en whisky blends, argumentando que expone secretos comerciales. La iniciativa del reg",
       "companies": [
         "Diageo",
         "Pernod Ricard"
@@ -2165,8 +2166,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Spirits Sales Fell More Than 21% in Britain’s Directly Managed Pubs and Bars for Two Straight Weeks",
-      "summary": "Las ventas de bebidas alcohólicas (spirits) cayeron más del 21% en pubs y bares de gestión directa en Reino Unido durante dos semanas consecutivas hasta el 12 de diciembre. El gasto cauteloso de consu",
+      "title": "Marks & Spencer’s Sales of Nonalcoholic Drinks Rose by a Third in November",
+      "summary": "Marks & Spencer reportó un crecimiento de 33% en ventas de bebidas sin alcohol en noviembre, con 83% de clientes encuestados esperando opciones libres de alcohol en reuniones festivas. Esta tendencia ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2176,7 +2177,37 @@
     },
     {
       "title": "Italy’s Wine Export Revenue Fell 0.4% in the First Nine Months of 2026",
-      "summary": "Las exportaciones de vino italiano cayeron 0.4% en ingresos durante los primeros nueve meses de 2026, pese a un incremento de 1.6% en volúmenes de envíos. La caída de precios promedio representa presi",
+      "summary": "Las exportaciones de vino italiano cayeron 0.4% en ingresos durante los primeros nueve meses de 2026, pese a un aumento de 1.6% en volumen de envíos. La caída de precios promedio representa una presió",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Spirits Sales Fell More Than 21% in Britain’s Directly Managed Pubs and Bars for Two Straight Weeks",
+      "summary": "Las ventas de bebidas alcohólicas (spirits) cayeron más del 21% en pubs y bares de Reino Unido durante dos semanas consecutivas, con una caída general del 3,1% en bebidas durante la semana del 12 de d",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Germany’s Sparkling Wine Sales Fell by a Mid-Single-Digit Percentage Through October 2026",
+      "summary": "Las ventas de vinos espumantes en Alemania cayeron entre 4-9% hasta octubre de 2026, con contracción concentrada en segmentos de menor poder adquisitivo. El cambio de mix hacia botellas premium reflej",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The European Union’s Wine Trade Surplus Grew by €42 Million Through September",
+      "summary": "La UE incrementó su superávit comercial en vino en €42 millones hasta septiembre de 2026, impulsado por una caída más pronunciada en importaciones externas que compensó una leve contracción del 0.2% e",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2186,7 +2217,7 @@
     },
     {
       "title": "Nine Governments Endorse Voluntary Sustainability Principles for Wine Trade",
-      "summary": "Nueve gobiernos respaldaron principios voluntarios de sustentabilidad para el comercio vinícola, estableciendo directrices ambientales para producción, packaging y etiquetado. La iniciativa busca armo",
+      "summary": "Nueve gobiernos respaldaron principios voluntarios de sustentabilidad para el comercio vinícola, enfocándose en regulación ambiental para producción, packaging y etiquetado. El marco busca alinear est",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2196,7 +2227,7 @@
     },
     {
       "title": "Both Chambers of Colombia’s Congress Back a 19% Value-Added Tax on Liquor and Wine",
-      "summary": "El Congreso colombiano aprobó en ambas cámaras un impuesto al valor agregado del 19% sobre licores y vino, con implementación gradual hasta mayo de 2027 y exención para bebidas tradicionales como bich",
+      "summary": "El Congreso colombiano aprobó en ambas cámaras un impuesto al valor agregado del 19% sobre licores y vino, con vigencia hasta mayo de 2027 y exenciones para bebidas tradicionales como biche y ñeque. E",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2206,7 +2237,7 @@
     },
     {
       "title": "U.S. Proposal Would Raise Tariffs on Most European Union Wines to 15% From 10%",
-      "summary": "Estados Unidos propone aumentar aranceles sobre vinos de la UE del 10% al 15%, además de impactar cervezas, destilados y productos de corcho. La medida afecta directamente la competitividad de bebidas",
+      "summary": "Estados Unidos propone elevar aranceles sobre vinos de la UE del 10% al 15%, con medidas adicionales que incluyen cerveza, destilados y productos de corcho. Aunque la noticia se enfoca en la UE, estab",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2215,8 +2246,18 @@
       "region": "Mundial"
     },
     {
+      "title": "Rains Linked to El Niño Cut Brazil’s 2026 Barley Harvest by 18.7%",
+      "summary": "Las lluvias asociadas a El Niño reducirán la cosecha de cebada de Brasil en 2026 un 18,7%, impactando directamente la disponibilidad de grano para malteado. Esta contracción obligará a cervecerías a i",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "supply_chain_commodities"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Brewdog owner to acquire Carlsberg’s Canadian business – The Brewers Journal",
-      "summary": "Tilray Brands (propietaria de BrewDog desde 2026) adquirirá la operación canadiense de Carlsberg Group, incluyendo instalaciones de producción en Ontario y marcas locales Laker y Waterloo, más licenci",
+      "summary": "Tilray Brands (propietaria de BrewDog desde inicio 2026) adquirirá el negocio canadiense de Carlsberg Group, incluyendo operaciones de producción en Ontario y las marcas locales Laker y Waterloo, más ",
       "companies": [
         "Carlsberg Group"
       ],
@@ -2225,6 +2266,15 @@
         "packaging_sustainability"
       ],
       "region": "Mundial"
+    },
+    {
+      "title": "Bavaria incorpora una cerveza sin gluten a su portafolio colombiano para responder a nuevas preferencias de consumo - Portafolio.co",
+      "summary": "Bavaria lanza cerveza sin gluten en Colombia, expandiendo su portafolio para capturar el segmento de consumidores con preferencias dietéticas y celíacos. Esta innovación refleja la tendencia global ha",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
     }
   ]
 }
