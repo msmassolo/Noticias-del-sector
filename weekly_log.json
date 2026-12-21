@@ -1,162 +1,4 @@
 {
-  "2026-12-13": [
-    {
-      "title": "Las ventas externas de vino subieron más del 19% interanual en noviembre - Reporte Asia",
-      "summary": "Las exportaciones de vino crecieron 19% interanual en noviembre, según datos de Reporte Asia. Este desempeño refleja recuperación en mercados externos clave, especialmente en Asia, región estratégica ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Los precios de los alimentos volvieron a acelerar y registraron la mayor suba semanal en un mes",
-      "summary": "Los precios de alimentos y bebidas aceleraron 0,5% en la segunda semana de diciembre, la mayor suba semanal en un mes, según LCG. Siete de diez categorías registraron incrementos, con aceites liderand",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Mercado de estabilizantes para bebidas proteicas até 2035: demanda por proteínas vegetais impulsiona o crescimento - Notícias e Estatísticas - IndexBox",
-      "summary": "El mercado de estabilizantes para bebidas proteicas experimenta crecimiento impulsado por la demanda creciente de proteínas vegetales, con proyecciones hasta 2035. Este segmento es estratégico para fa",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Premium Lagers and Alcohol-Free Beers Led Sales Growth in British Pubs",
-      "summary": "En Reino Unido, las cervezas premium sin alcohol y lagers premium lideran el crecimiento de ventas en bares, con Guinness Draught 0.0 registrando un aumento del 36.2% en volumen anual. Simultáneamente",
-      "companies": [
-        "Molson Coors",
-        "Diageo"
-      ],
-      "segments": [
-        "financial_results",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Fogarty Hall Agrees to Buy the Devil’s Lair Wine Brand",
-      "summary": "Fogarty Hall adquirió la marca Devil's Lair de Treasury Wine Estates, incluyendo la bodega ubicada en Margaret River, Australia Occidental, y la etiqueta Fifth Leg. Esta operación refleja consolidació",
-      "companies": [
-        "Treasury Wine Estates"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Carlsberg India Plans to Open Its IPO on Dec. 17 Without Raising New Capital",
-      "summary": "Carlsberg India abrirá su IPO el 17 de diciembre sin captar capital nuevo, siendo una oferta de venta de acciones existentes por parte de South Asian Breweries (accionista mayoritario). Se ofertarán h",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "PepsiCo board to weigh successors to CEO Laguarta as frustration over financial results grows: WSJ - The Business Times",
-      "summary": "El directorio de PepsiCo evalúa sucesores para el CEO Ramón Laguarta ante creciente insatisfacción con los resultados financieros. Esta transición en la máxima dirección de uno de los mayores players ",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Keurig Dr Pepper Plans to Split Its Coffee and Beverage Businesses. Harris Associates Sees Value in the Breakup - Yahoo Finance",
-      "summary": "Keurig Dr Pepper anuncia la separación de sus negocios de café y bebidas en dos compañías independientes, una estrategia de desinversión que busca maximizar valor accionario. Harris Associates respald",
-      "companies": [
-        "Keurig Dr Pepper"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Ghana’s Parliament Passes a Two-Part Tax on Imported Wine",
-      "summary": "Ghana implementó un nuevo régimen fiscal de dos componentes para vino importado: 42% del precio ex-fábrica más 0,50 cedis por 100ml. Esta medida afecta directamente la estrategia de importación y comp",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Romanian Brewers Ask Lawmakers to Freeze Beer Taxes for 2027 and 2028",
-      "summary": "Cerveceros rumanos solicitan al parlamento congelar los impuestos a la cerveza durante 2027-2028, argumentando que la producción doméstica cayó 9% en H1 2026 tras aumentos tributarios repetidos. Esta ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Colombian Shopkeepers Oppose a Proposed Beer Tax of 40 Pesos per Degree of Alcohol",
-      "summary": "Colombia avanza en un proyecto de impuesto a la cerveza de 40 pesos por grado de alcohol que ya pasó su primer debate legislativo. Los minoristas locales advierten que el incremento de precios podría ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Turkey Raises the Minimum Tax on Malt Beer by 23%",
-      "summary": "Turquía incrementó el impuesto mínimo a la cerveza de malta en 23%, medida que impacta principalmente en los segmentos de precios bajos donde la tasa se mantiene en 63% del valor de venta. Este cambio",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Proposes Raising Tariffs on Most E.U. Wines and Spirits to 15%",
-      "summary": "Estados Unidos propone aumentar aranceles sobre vinos y destilados europeos del 10% al 15%, con excepción de Champagne. La medida afecta principalmente a productores franceses e impacta la estrategia ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Bans Hemp-Derived Drinks and Foods, Threatening Billion-Dollar Industry - Seoul Economic Daily",
-      "summary": "Estados Unidos prohibió bebidas y alimentos derivados del cáñamo, amenazando una industria valuada en miles de millones de dólares. Esta regulación afecta directamente a productores de bebidas innovad",
-      "companies": [],
-      "segments": [
-        "alternative_ingredients",
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Italian Wine Exports Rose 6% by Value in the Third Quarter of 2026",
-      "summary": "Las exportaciones de vino italiano crecieron 6% en valor durante el Q3 2026, impulsadas por restock de distribuidores estadounidenses a pesar de caídas de volumen del 4.8% en los primeros 10 meses del",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    }
-  ],
   "2026-12-14": [
     {
       "title": "Los precios de los alimentos volvieron a acelerar y registraron la mayor suba semanal en un mes",
@@ -2275,6 +2117,321 @@
         "consumer_market_trends"
       ],
       "region": "Regional"
+    }
+  ],
+  "2026-12-21": [
+    {
+      "title": "La Mesa de Promoción Vitivinícola tiene su primera misión: Desembarca en Wine Paris 2027 con 75 bodegas pymes | Coviar",
+      "summary": "La Mesa de Promoción Vitivinícola argentina participará en Wine Paris 2027 con 75 bodegas pymes, resultado de una articulación entre COVIAR, CFI, gobiernos provinciales y agencias de promoción. Esta i",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Mayoristas reclaman una reducción de Ingresos Brutos y advierten por el impacto en los precios",
+      "summary": "La carga de Ingresos Brutos sobre distribuidores mayoristas creció 49,6% entre 2010 y 2026, alcanzando máximos históricos y absorbiendo el 50% del margen comercial según Cadam. Esta presión tributaria",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "La UIA va a ver a Caputo: la INDUSTRIA cae y los empresarios reclaman MENOS IMPUESTOS",
+      "summary": "La carga tributaria sobre Ingresos Brutos en el canal mayorista aumentó 49,6% entre 2010 y 2026, alcanzando su nivel máximo en 16 años. Este incremento afecta directamente a distribuidores y mayorista",
+      "companies": [],
+      "segments": [
+        "distribution_execution",
+        "financial_results"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre",
+      "summary": "La inflación mayorista de noviembre registró 0%, mientras la minorista alcanzó 1,5%, generando expectativa sobre el comportamiento de diciembre que determinará la inflación anual. Pese a la estacional",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Tres lanzamientos de vino en 2026: Gewürztraminer patagónico, Raboso y Chardonnay",
+      "summary": "Bodega argentina lanza tres vinos premium en 2026: Gewürztraminer patagónico (1.200 botellas), blend con Raboso y Chardonnay de alta gama. Los precios oscilan entre $25.900 y $41.600, reflejando estra",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Mercado Libre y Heineken convertirán bares en puntos de entrega de paquetes en CDMX",
+      "summary": "Heineken y Mercado Libre lanzan 'Social Pick-Up' en CDMX, transformando bares aliados en puntos de recolección de paquetes. La iniciativa posiciona establecimientos de consumo como nodos de distribuci",
+      "companies": [
+        "Heineken"
+      ],
+      "segments": [
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Categorias natalinas de marcas próprias crescem 18%; vinhos se destacam com alta de 733%",
+      "summary": "Las marcas propias de supermercados en Brasil crecen 18% en categorías navideñas para 2026, impulsadas por presión inflacionaria sobre presupuestos familiares. El vino lidera con incremento de 733%, s",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Heineken perde participação no mercado de cervejas do Brasil - Correio do Povo Penedo",
+      "summary": "Heineken registra pérdida de participación de mercado en el segmento cervecero brasileño. Esta contracción es estratégicamente relevante dado que Brasil es el mercado de bebidas más grande de Latinoam",
+      "companies": [
+        "Heineken"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Abarroteros y mayoristas piden incentivos a la inversión ante mayores costos laborales, presión fiscal e inseguridad",
+      "summary": "La ANAM solicita incentivos fiscales y mejoras en seguridad de rutas de distribución ante aumentos en costos laborales e inseguridad. Esta demanda afecta directamente a las bebidas de consumo masivo, ",
+      "companies": [],
+      "segments": [
+        "distribution_execution",
+        "ma_and_strategy"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "China Focus: Moutai’s next moves, ingredient supply risks, GLP-1 and gut health",
+      "summary": "Kweichow Moutai, el principal productor de baijiu chino, implementa tecnología digital para fortalecer control de calidad y trazabilidad en 2026, buscando precisión en producción y gestión integral de",
+      "companies": [
+        "Kweichow Moutai"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat - Livemint",
+      "summary": "Elliott Management, inversor de $4 mil millones en PepsiCo, está identificando candidatos para el directorio en un contexto de estancamiento en ventas de marcas clave como Lay's y Cheetos. Este activi",
+      "companies": [
+        "PepsiCo"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Nestlé, Danone & Lactalis infant formula crisis: Investigation findings",
+      "summary": "El gobierno británico completó su investigación sobre la crisis de fórmula infantil contaminada con toxina cereulida que afectó a Nestlé, Danone y Lactalis hace aproximadamente un año. Este hallazgo e",
+      "companies": [
+        "Danone"
+      ],
+      "segments": [
+        "risk_crisis_reputation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "India’s Food Regulator Presses Whisky Makers to Disclose Scotch Content on Labels",
+      "summary": "El regulador indio de alimentos presiona a fabricantes de whisky (Diageo y Pernod Ricard) para revelar el contenido de Scotch en etiquetas, enfrentando resistencia por secreto industrial. India es el ",
+      "companies": [
+        "Diageo",
+        "Pernod Ricard"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Heineken Says 304 Pubs It Is Buying in Britain Can Keep Guinness on Tap",
+      "summary": "Heineken adquirió 304 pubs del grupo Stonegate en Reino Unido y permitirá que mantengan a Guinness en sus taps, evitando la obligación de migrar a Murphy's (marca competidora de Diageo). Esta decisión",
+      "companies": [
+        "Heineken",
+        "Diageo"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Pernod Ricard’s Indian Subsidiary Confidentially Files for an I.P.O.",
+      "summary": "Pernod Ricard prepara una oferta pública inicial (IPO) confidencial de su subsidiaria india, enfocada en su negocio de whisky. Esta movida estratégica permite monetizar activos en un mercado en crecim",
+      "companies": [
+        "Pernod Ricard"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Consumer Trends Shaping Beverages in 2027 – Brightfield Group Q4 2026",
+      "summary": "Brightfield Group proyecta cinco tendencias clave para bebidas en 2027, incluyendo prioridades cambiantes en sueño y bienestar, migración de ingredientes de suplementos tradicionales hacia bebidas fun",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "WSTA expects record ‘low and no’ sales for Christmas period - Harpers Wine & Spirit Trade News",
+      "summary": "El mercado de bebidas bajas en alcohol y sin alcohol en el Reino Unido experimenta un crecimiento acelerado, con ventas que crecieron 20% en volumen y 25% en valor durante los últimos 12 meses en el c",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Net Profit Falls 38.68% at Italian Wine Group Vi.V.O. Cantine",
+      "summary": "El grupo vínico italiano Vi.V.O. Cantine registró una caída de 38.68% en ganancias netas durante el año fiscal cerrado en agosto 2026, impulsada principalmente por una contracción de 17.15% en ingreso",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "HiteJinro’s Beer Operating Profit Rose 8.4% in the Third Quarter",
+      "summary": "HiteJinro, cervecera surcoreana, logró aumentar su ganancia operativa en cerveza 8.4% en Q3 a pesar de caída en ingresos y volumen de ventas. El resultado refleja mejora en márgenes operativos interan",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "La Marca Non-Alcoholic Sparkling",
+      "summary": "La Marca lanza su primer producto espumante sin alcohol (menos de 0,5% ABV), elaborado en Italia con vino desalcoholizado. Esta expansión de portafolio responde a la creciente demanda de bebidas sin a",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "non_alcoholic_beverages"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Netherlands plans sugar tax on food and drinks from 2030 | FoodBev Media",
+      "summary": "Países Bajos implementará un impuesto a bebidas azucaradas y alimentos preempacados a partir de enero 2030, con umbral de 13% de azúcar. Esta medida regulatoria impactará directamente la estrategia de",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "non_alcoholic_beverages"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Scientists leverage AI to help advance non-alcoholic beer – The Brewers Journal",
+      "summary": "Investigadores belgas utilizan IA para identificar los compuestos químicos responsables del cuerpo, aroma y sensación cálida del alcohol en la cerveza. Este avance permitiría a la industria mejorar si",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "non_alcoholic_beverages"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "A Year of Firsts: 7 Brew® Launches First-Ever App, Surpasses 1,100 Stands, Makes Retail Debut in Walmart, Expands Into New States and Internationally - 01net",
+      "summary": "7 Brew Coffee alcanzó hitos estratégicos clave: lanzó su primera app móvil, superó 1,100 locales, debutó en Walmart con productos minoristas y expandió operaciones a nuevos estados e internacionalment",
+      "companies": [
+        "Walmart"
+      ],
+      "segments": [
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Power Hydration’s 1-liter bottle features tethered closure",
+      "summary": "Power Hydration lanzó una botella de 1 litro de agua alcalina premium con tapa sujeta (tethered closure) Omni mini XP 28mm de Closure Systems International, siendo la primera marca estadounidense en a",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Mexico’s Congress Keeps Price-Based Wine Tax Through at Least 2027",
+      "summary": "El Congreso mexicano rechazó la propuesta de viñedos para eliminar o reformar el impuesto especial del 26.5% sobre vinos, manteniéndolo basado en precio minorista hasta 2027. Esta decisión impacta dir",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "European Commission Sends Australia Trade Deal to EU Governments for Approval",
+      "summary": "La Comisión Europea remitió a gobiernos de la UE un acuerdo comercial con Australia que eliminaría el arancel actual del 5% sobre bebidas alcohólicas europeas calificadas. Este tratado comercial reduc",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Germany Will Raise Excise Taxes on Sherry, Port and Other Fortified Wines by About 20%",
+      "summary": "Alemania aumentará los impuestos especiales sobre vinos fortificados (jerez, oporto y similares) aproximadamente 20% a partir del 1 de enero de 2027, sin modificaciones en espumantes ni vinos tranquil",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Polish Brewers Say a Beer Tax Increase Could Cut Lager Demand by More Than 9% in 2027",
+      "summary": "Los cerveceros polacos advierten que un aumento impositivo a la cerveza podría reducir la demanda de lager en más del 9% en 2027. El nuevo gravamen entra en vigor el 1 de enero y se proyecta que gener",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "CompañíA CerveceríAs Unidas Is Down 20% But Remains For Comparatively Expensive (CCU) - Seeking Alpha",
+      "summary": "Las acciones de Compañía Cervecerías Unidas (CCU) han caído 20%, aunque mantiene un valor de mercado comparativamente alto. Esta caída afecta directamente a uno de los principales jugadores de la indu",
+      "companies": [
+        "CCU",
+        "CCU"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Drink Sales Fall for an Eighth Straight Week at Britain’s Managed Hospitality Venues",
+      "summary": "Las ventas de bebidas en locales de hospitalidad gestionados del Reino Unido cayeron 3,1% interanual en la semana del 12 de diciembre, marcando la octava semana consecutiva de contracción. El segmento",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
     }
   ]
 }
