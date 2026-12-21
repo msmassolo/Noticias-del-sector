@@ -2122,7 +2122,7 @@
   "2026-12-21": [
     {
       "title": "La Mesa de Promoción Vitivinícola tiene su primera misión: Desembarca en Wine Paris 2027 con 75 bodegas pymes | Coviar",
-      "summary": "La Mesa de Promoción Vitivinícola argentina participará en Wine Paris 2027 con 75 bodegas pymes, resultado de una articulación entre COVIAR, CFI, gobiernos provinciales y agencias de promoción. Esta i",
+      "summary": "La Mesa de Promoción Vitivinícola argentina participará en Wine Paris 2027 con 75 bodegas pymes, resultado de una articulación público-privada entre COVIAR, CFI, gobiernos provinciales y cámaras secto",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2132,7 +2132,7 @@
     },
     {
       "title": "Mayoristas reclaman una reducción de Ingresos Brutos y advierten por el impacto en los precios",
-      "summary": "La carga de Ingresos Brutos sobre distribuidores mayoristas creció 49,6% entre 2010 y 2026, alcanzando máximos históricos y absorbiendo el 50% del margen comercial según Cadam. Esta presión tributaria",
+      "summary": "La presión tributaria por Ingresos Brutos en la distribución mayorista alcanzó máximos en 16 años, con incremento acumulado de 49,6% entre 2010-2026. Cadam advierte que esta carga ya consume el 50% de",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2142,7 +2142,7 @@
     },
     {
       "title": "La UIA va a ver a Caputo: la INDUSTRIA cae y los empresarios reclaman MENOS IMPUESTOS",
-      "summary": "La carga tributaria sobre Ingresos Brutos en el canal mayorista aumentó 49,6% entre 2010 y 2026, alcanzando su nivel máximo en 16 años. Este incremento afecta directamente a distribuidores y mayorista",
+      "summary": "La carga tributaria sobre Ingresos Brutos para mayoristas alcanzó su nivel máximo en 16 años, con un incremento de 49,6% entre 2010 y 2026. Este aumento afecta directamente el canal de distribución ma",
       "companies": [],
       "segments": [
         "distribution_execution",
@@ -2151,18 +2151,8 @@
       "region": "Local"
     },
     {
-      "title": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre",
-      "summary": "La inflación mayorista de noviembre registró 0%, mientras la minorista alcanzó 1,5%, generando expectativa sobre el comportamiento de diciembre que determinará la inflación anual. Pese a la estacional",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
       "title": "Tres lanzamientos de vino en 2026: Gewürztraminer patagónico, Raboso y Chardonnay",
-      "summary": "Bodega argentina lanza tres vinos premium en 2026: Gewürztraminer patagónico (1.200 botellas), blend con Raboso y Chardonnay de alta gama. Los precios oscilan entre $25.900 y $41.600, reflejando estra",
+      "summary": "Bodega argentina anuncia tres lanzamientos de vino premium para 2026: Gewürztraminer patagónico (1.200 botellas), blend con Raboso y Chardonnay de alta gama. Los precios oscilan entre $25.900 y $41.60",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2170,29 +2160,8 @@
       "region": "Local"
     },
     {
-      "title": "Mercado Libre y Heineken convertirán bares en puntos de entrega de paquetes en CDMX",
-      "summary": "Heineken y Mercado Libre lanzan 'Social Pick-Up' en CDMX, transformando bares aliados en puntos de recolección de paquetes. La iniciativa posiciona establecimientos de consumo como nodos de distribuci",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Categorias natalinas de marcas próprias crescem 18%; vinhos se destacam com alta de 733%",
-      "summary": "Las marcas propias de supermercados en Brasil crecen 18% en categorías navideñas para 2026, impulsadas por presión inflacionaria sobre presupuestos familiares. El vino lidera con incremento de 733%, s",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Heineken perde participação no mercado de cervejas do Brasil - Correio do Povo Penedo",
-      "summary": "Heineken registra pérdida de participación de mercado en el segmento cervecero brasileño. Esta contracción es estratégicamente relevante dado que Brasil es el mercado de bebidas más grande de Latinoam",
+      "summary": "Heineken registra pérdida de participación de mercado en el segmento cervecero brasileño. Esta contracción es estratégicamente relevante para competidores regionales como Ambev y Quilmes, e indica cam",
       "companies": [
         "Heineken"
       ],
@@ -2203,7 +2172,7 @@
     },
     {
       "title": "Abarroteros y mayoristas piden incentivos a la inversión ante mayores costos laborales, presión fiscal e inseguridad",
-      "summary": "La ANAM solicita incentivos fiscales y mejoras en seguridad de rutas de distribución ante aumentos en costos laborales e inseguridad. Esta demanda afecta directamente a las bebidas de consumo masivo, ",
+      "summary": "La ANAM solicita al gobierno incentivos para abarroteros y mayoristas frente a costos laborales, presión fiscal e inseguridad en rutas. La asociación advierte sobre presiones competitivas que afectan ",
       "companies": [],
       "segments": [
         "distribution_execution",
@@ -2212,8 +2181,20 @@
       "region": "Regional"
     },
     {
+      "title": "Coca-Cola HBC commits €3.5m to community projects across 28 markets",
+      "summary": "Coca-Cola HBC anunció una inversión de €3.5M en iniciativas comunitarias a través de su fundación en 28 mercados, alcanzando €9M en compromisos totales desde 2023. La estrategia abarca empoderamiento ",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "packaging_sustainability"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "China Focus: Moutai’s next moves, ingredient supply risks, GLP-1 and gut health",
-      "summary": "Kweichow Moutai, el principal productor de baijiu chino, implementa tecnología digital para fortalecer control de calidad y trazabilidad en 2026, buscando precisión en producción y gestión integral de",
+      "summary": "Kweichow Moutai, el principal productor de baijiu chino, implementa tecnología digital para mejorar control de calidad y trazabilidad en 2026, buscando optimizar precisión productiva desde materias pr",
       "companies": [
         "Kweichow Moutai"
       ],
@@ -2224,8 +2205,21 @@
       "region": "Mundial"
     },
     {
+      "title": "China Resources Beer Plans to Double Capacity at Its Heineken Brewery in Xiamen",
+      "summary": "China Resources Beer planea duplicar la capacidad de su cervecería Heineken en Xiamen con una inversión de 1.399 mil millones de yuanes, elevando la capacidad de diseño a 800 millones de litros anuale",
+      "companies": [
+        "Heineken",
+        "China Resources Snow Breweries"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat - Livemint",
-      "summary": "Elliott Management, inversor de $4 mil millones en PepsiCo, está identificando candidatos para el directorio en un contexto de estancamiento en ventas de marcas clave como Lay's y Cheetos. Este activi",
+      "summary": "Elliott Management, inversor de USD 4.000 millones en PepsiCo, está identificando candidatos para la junta directiva ante el estancamiento en ventas de marcas clave como Lay's y Cheetos. Este movimien",
       "companies": [
         "PepsiCo"
       ],
@@ -2236,7 +2230,7 @@
     },
     {
       "title": "Nestlé, Danone & Lactalis infant formula crisis: Investigation findings",
-      "summary": "El gobierno británico completó su investigación sobre la crisis de fórmula infantil contaminada con toxina cereulida que afectó a Nestlé, Danone y Lactalis hace aproximadamente un año. Este hallazgo e",
+      "summary": "El gobierno británico completó su investigación sobre la crisis de fórmula infantil de 2024 causada por contaminación con toxina cereulida, afectando a marcas líderes como Nestlé, Danone y Lactalis. E",
       "companies": [
         "Danone"
       ],
@@ -2246,32 +2240,45 @@
       "region": "Mundial"
     },
     {
-      "title": "India’s Food Regulator Presses Whisky Makers to Disclose Scotch Content on Labels",
-      "summary": "El regulador indio de alimentos presiona a fabricantes de whisky (Diageo y Pernod Ricard) para revelar el contenido de Scotch en etiquetas, enfrentando resistencia por secreto industrial. India es el ",
+      "title": "Carlsberg India’s I.P.O. Draws Orders for 64.76 Times the Shares Available to the Public",
+      "summary": "Carlsberg India logró una IPO altamente demandada con 64.76 veces el volumen de acciones ofrecidas, impulsada principalmente por inversores institucionales en el último día de colocación. Este evento ",
       "companies": [
-        "Diageo",
-        "Pernod Ricard"
+        "Carlsberg Group"
       ],
       "segments": [
-        "company_news"
+        "consumer_market_trends"
       ],
       "region": "Mundial"
     },
     {
-      "title": "Heineken Says 304 Pubs It Is Buying in Britain Can Keep Guinness on Tap",
-      "summary": "Heineken adquirió 304 pubs del grupo Stonegate en Reino Unido y permitirá que mantengan a Guinness en sus taps, evitando la obligación de migrar a Murphy's (marca competidora de Diageo). Esta decisión",
+      "title": "Coca-Cola Europacific Partners (LSE:CCEP) Nordic Bottling Plan Lifts Its Soft Drinks Story - Kalkine Media",
+      "summary": "Coca-Cola Europacific Partners (CCEP) está expandiendo su capacidad de embotellado en la región nórdica, reforzando su posición en un mercado estratégico de Europa. Esta inversión en infraestructura d",
       "companies": [
-        "Heineken",
-        "Diageo"
+        "The Coca-Cola Company",
+        "Coca-Cola Europacific Partners"
       ],
       "segments": [
-        "company_news"
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Compania Cervecerias Unidas: A Buy As Earnings Rise But Shares Haven't Yet (NYSE:CCU) - Seeking Alpha",
+      "summary": "Compañía Cervecerías Unidas (CCU), cotizada en NYSE, presenta una oportunidad de compra según análisis de Seeking Alpha dado que sus ganancias están en aumento pero el precio de sus acciones aún no lo",
+      "companies": [
+        "CCU",
+        "CCU"
+      ],
+      "segments": [
+        "financial_results",
+        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
       "title": "Pernod Ricard’s Indian Subsidiary Confidentially Files for an I.P.O.",
-      "summary": "Pernod Ricard prepara una oferta pública inicial (IPO) confidencial de su subsidiaria india, enfocada en su negocio de whisky. Esta movida estratégica permite monetizar activos en un mercado en crecim",
+      "summary": "La subsidiaria india de Pernod Ricard presentó confidencialmente una solicitud de IPO, buscando listar su negocio de whisky en India. La operación refuerza la estrategia del grupo de monetizar activos",
       "companies": [
         "Pernod Ricard"
       ],
@@ -2282,17 +2289,27 @@
     },
     {
       "title": "Consumer Trends Shaping Beverages in 2027 – Brightfield Group Q4 2026",
-      "summary": "Brightfield Group proyecta cinco tendencias clave para bebidas en 2027, incluyendo prioridades cambiantes en sueño y bienestar, migración de ingredientes de suplementos tradicionales hacia bebidas fun",
+      "summary": "Brightfield Group proyecta cinco tendencias clave para bebidas en 2027, con énfasis en wellness, sueño y la incorporación de ingredientes de suplementos tradicionales en bebidas funcionales. El report",
       "companies": [],
       "segments": [
         "consumer_market_trends",
         "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Supermarket Beer Sales in Japan Rose 62.75% From a Year Earlier in Mid-December",
+      "summary": "Las ventas de cerveza en supermercados japoneses crecieron 62,75% interanual en mediados de diciembre, impulsadas por reformulaciones de productos tras una reducción impositiva en octubre. Este caso e",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
       ],
       "region": "Mundial"
     },
     {
       "title": "WSTA expects record ‘low and no’ sales for Christmas period - Harpers Wine & Spirit Trade News",
-      "summary": "El mercado de bebidas bajas en alcohol y sin alcohol en el Reino Unido experimenta un crecimiento acelerado, con ventas que crecieron 20% en volumen y 25% en valor durante los últimos 12 meses en el c",
+      "summary": "El Reino Unido experimenta un crecimiento acelerado en bebidas bajas y sin alcohol, con un aumento del 20% en volumen (280.000 hls) y del 25% en valor (£340 millones) en los últimos 12 meses en el can",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2301,18 +2318,30 @@
       "region": "Mundial"
     },
     {
-      "title": "Net Profit Falls 38.68% at Italian Wine Group Vi.V.O. Cantine",
-      "summary": "El grupo vínico italiano Vi.V.O. Cantine registró una caída de 38.68% en ganancias netas durante el año fiscal cerrado en agosto 2026, impulsada principalmente por una contracción de 17.15% en ingreso",
-      "companies": [],
+      "title": "Celsius Holdings retreats 6% as beverage peers and staples stocks decline (CELH) - Seeking Alpha",
+      "summary": "Las acciones de Celsius Holdings (CELH) cayeron 6% en línea con una caída general del sector de bebidas y productos de consumo básico. Este movimiento refleja presión en el segmento de bebidas funcion",
+      "companies": [
+        "Celsius Holdings"
+      ],
       "segments": [
-        "consumer_market_trends",
-        "financial_results"
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Celsius Holdings (NASDAQ:CELH) Wins Fresh Bullish Calls As Wall Street Warms To Energy Drinks - Kalkine Media",
+      "summary": "Celsius Holdings recibe recomendaciones alcistas de Wall Street en un contexto de creciente interés en bebidas energéticas. La compañía, líder en el segmento de energy drinks funcionales, se beneficia",
+      "companies": [
+        "Celsius Holdings"
+      ],
+      "segments": [
+        "consumer_market_trends"
       ],
       "region": "Mundial"
     },
     {
       "title": "HiteJinro’s Beer Operating Profit Rose 8.4% in the Third Quarter",
-      "summary": "HiteJinro, cervecera surcoreana, logró aumentar su ganancia operativa en cerveza 8.4% en Q3 a pesar de caída en ingresos y volumen de ventas. El resultado refleja mejora en márgenes operativos interan",
+      "summary": "HiteJinro, cervecera surcoreana relevante en mercados asiáticos, reportó crecimiento de 8.4% en ganancia operativa de su división de cerveza en Q3, mejorando márgenes operacionales año a año pese a ca",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2321,18 +2350,8 @@
       "region": "Mundial"
     },
     {
-      "title": "La Marca Non-Alcoholic Sparkling",
-      "summary": "La Marca lanza su primer producto espumante sin alcohol (menos de 0,5% ABV), elaborado en Italia con vino desalcoholizado. Esta expansión de portafolio responde a la creciente demanda de bebidas sin a",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Netherlands plans sugar tax on food and drinks from 2030 | FoodBev Media",
-      "summary": "Países Bajos implementará un impuesto a bebidas azucaradas y alimentos preempacados a partir de enero 2030, con umbral de 13% de azúcar. Esta medida regulatoria impactará directamente la estrategia de",
+      "summary": "Países Bajos implementará impuesto a bebidas y alimentos azucarados a partir de enero 2030, afectando productos con más del 13% de azúcar. Esta medida regulatoria impactará directamente la estrategia ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2341,8 +2360,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Scientists leverage AI to help advance non-alcoholic beer – The Brewers Journal",
-      "summary": "Investigadores belgas utilizan IA para identificar los compuestos químicos responsables del cuerpo, aroma y sensación cálida del alcohol en la cerveza. Este avance permitiría a la industria mejorar si",
+      "title": "La Marca Non-Alcoholic Sparkling",
+      "summary": "La Marca lanzó su primer producto espumante sin alcohol (menos de 0,5% ABV), elaborado en Italia con vino dealcoholizado. La iniciativa responde a la creciente demanda de bebidas alcohólicas alternati",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2352,7 +2371,7 @@
     },
     {
       "title": "A Year of Firsts: 7 Brew® Launches First-Ever App, Surpasses 1,100 Stands, Makes Retail Debut in Walmart, Expands Into New States and Internationally - 01net",
-      "summary": "7 Brew Coffee alcanzó hitos estratégicos clave: lanzó su primera app móvil, superó 1,100 locales, debutó en Walmart con productos minoristas y expandió operaciones a nuevos estados e internacionalment",
+      "summary": "7 Brew Coffee alcanzó hitos estratégicos significativos: superó 1,100 locales, lanzó su primera app móvil, debutó en retail a través de Walmart y expandió geográficamente hacia nuevos estados e intern",
       "companies": [
         "Walmart"
       ],
@@ -2363,7 +2382,7 @@
     },
     {
       "title": "Power Hydration’s 1-liter bottle features tethered closure",
-      "summary": "Power Hydration lanzó una botella de 1 litro de agua alcalina premium con tapa sujeta (tethered closure) Omni mini XP 28mm de Closure Systems International, siendo la primera marca estadounidense en a",
+      "summary": "Power Hydration lanzó una botella de 1 litro de agua alcalina premium con tapa TwistFlip vinculada (Omni mini XP 28mm de CSI), siendo la primera marca estadounidense en adoptar esta tecnología. La inn",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2372,51 +2391,10 @@
       "region": "Mundial"
     },
     {
-      "title": "Mexico’s Congress Keeps Price-Based Wine Tax Through at Least 2027",
-      "summary": "El Congreso mexicano rechazó la propuesta de viñedos para eliminar o reformar el impuesto especial del 26.5% sobre vinos, manteniéndolo basado en precio minorista hasta 2027. Esta decisión impacta dir",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "European Commission Sends Australia Trade Deal to EU Governments for Approval",
-      "summary": "La Comisión Europea remitió a gobiernos de la UE un acuerdo comercial con Australia que eliminaría el arancel actual del 5% sobre bebidas alcohólicas europeas calificadas. Este tratado comercial reduc",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Germany Will Raise Excise Taxes on Sherry, Port and Other Fortified Wines by About 20%",
-      "summary": "Alemania aumentará los impuestos especiales sobre vinos fortificados (jerez, oporto y similares) aproximadamente 20% a partir del 1 de enero de 2027, sin modificaciones en espumantes ni vinos tranquil",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Polish Brewers Say a Beer Tax Increase Could Cut Lager Demand by More Than 9% in 2027",
-      "summary": "Los cerveceros polacos advierten que un aumento impositivo a la cerveza podría reducir la demanda de lager en más del 9% en 2027. El nuevo gravamen entra en vigor el 1 de enero y se proyecta que gener",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "CompañíA CerveceríAs Unidas Is Down 20% But Remains For Comparatively Expensive (CCU) - Seeking Alpha",
-      "summary": "Las acciones de Compañía Cervecerías Unidas (CCU) han caído 20%, aunque mantiene un valor de mercado comparativamente alto. Esta caída afecta directamente a uno de los principales jugadores de la indu",
+      "title": "Pernod Ricard’s Indian Unit Files Confidential Papers for an I.P.O.",
+      "summary": "La división india de Pernod Ricard ha presentado documentación confidencial para un IPO que podría recaudar hasta $1,000 millones según Bloomberg. Este movimiento refleja la estrategia del grupo de fo",
       "companies": [
-        "CCU",
-        "CCU"
+        "Pernod Ricard"
       ],
       "segments": [
         "company_news"
@@ -2425,11 +2403,21 @@
     },
     {
       "title": "Drink Sales Fall for an Eighth Straight Week at Britain’s Managed Hospitality Venues",
-      "summary": "Las ventas de bebidas en locales de hospitalidad gestionados del Reino Unido cayeron 3,1% interanual en la semana del 12 de diciembre, marcando la octava semana consecutiva de contracción. El segmento",
+      "summary": "Las ventas de bebidas en establecimientos de hospitalidad gestionados del Reino Unido cayeron 3,1% interanual en la semana del 12 de diciembre, marcando el octavo descenso consecutivo. La caída es par",
       "companies": [],
       "segments": [
         "consumer_market_trends",
         "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Banfi Signs New York Distribution Deal With Manhattan Beer & Beverage Distributors",
+      "summary": "Banfi concretó un acuerdo de distribución con Manhattan Beer & Beverage Distributors para expandir su portafolio de vinos y espíritus en Nueva York. Este movimiento estratégico amplía la cobertura de ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
       ],
       "region": "Mundial"
     }
