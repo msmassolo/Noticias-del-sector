@@ -2296,7 +2296,7 @@
   "2026-12-22": [
     {
       "title": "La Mesa de Promoción Vitivinícola tiene su primera misión: Desembarca en Wine Paris 2027 con 75 bodegas pymes | Coviar",
-      "summary": "La Mesa de Promoción Vitivinícola argentina participará en Wine Paris 2027 con 75 bodegas pymes, resultado de una articulación entre COVIAR, CFI, gobiernos provinciales y cámaras sectoriales. Esta ini",
+      "summary": "La Mesa de Promoción Vitivinícola argentina llevará 75 bodegas pymes a Wine Paris 2027, con financiamiento coordinado de COVIAR, CFI y gobiernos provinciales. Esta iniciativa de promoción colectiva po",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2306,7 +2306,7 @@
     },
     {
       "title": "Con residuos convertidos en energía, una empresa de Bell Ville ingresa al mercado mayorista de electricidad",
-      "summary": "Arbio, emprendimiento de Arinco con base en Bell Ville, fue autorizado para operar como agente generador en el Mercado Eléctrico Mayorista (MEM) argentino. La empresa convierte residuos agroindustrial",
+      "summary": "Arbio, emprendimiento de Arinco con base en Bell Ville, fue autorizado para operar como generador en el Mercado Eléctrico Mayorista (MEM) tras convertir residuos agroindustriales en biogás y electrici",
       "companies": [],
       "segments": [
         "distribution_execution"
@@ -2314,20 +2314,8 @@
       "region": "Local"
     },
     {
-      "title": "O refrigerante de Natal sueco que a Coca-Cola não conseguiu derrotar",
-      "summary": "El julmust, refrigerante sueco oscuro y espumoso creado en 1910, mantiene liderazgo en su categoría navideña con 50 millones de litros consumidos anualmente, resistiendo los intentos de Coca-Cola por ",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Corona, da Ambev, assume patrocínio do Rock in Rio no lugar da Heineken",
-      "summary": "Ambev aseguró el patrocinio de Corona como cerveza oficial del Rock in Rio para 2028-2032, desplazando a Heineken. El acuerdo supera en valor el contrato anterior, posicionando a Corona como marca pre",
+      "summary": "Ambev aseguró el patrocinio de Corona como cerveza oficial del Rock in Rio para 2028-2032, desplazando a Heineken. Este acuerdo representa un incremento de inversión respecto al contrato anterior y po",
       "companies": [
         "Heineken",
         "Ambev"
@@ -2340,7 +2328,7 @@
     },
     {
       "title": "Walmart aumenta 129% el uso de su asistente de inteligencia artificial Sparky: los consumidores compran 40% más productos por pedido",
-      "summary": "Walmart incrementó 129% la adopción de su asistente IA Sparky, logrando que los consumidores aumenten 40% el volumen de compra por pedido. Este cambio representa una transformación del modelo de negoc",
+      "summary": "Walmart incrementó 129% la adopción de su asistente IA Sparky, logrando que los consumidores aumenten 40% el volumen de productos por pedido. Esta tecnología impacta directamente en la industria de be",
       "companies": [
         "Walmart"
       ],
@@ -2350,19 +2338,30 @@
       "region": "Regional"
     },
     {
-      "title": "Heineken perde participação no mercado brasileiro e registra quatro trimestres de retração - ADVFN",
-      "summary": "Heineken registra caída consecutiva de participación de mercado en Brasil durante cuatro trimestres, evidenciando debilidad competitiva en uno de los mayores mercados cerveceros de Latinoamérica. Esta",
+      "title": "Juros altos limitam retomada de fusões e aquisições em bens de consumo em 2027",
+      "summary": "El mercado de M&A en bienes de consumo enfrentará una recuperación moderada en 2027 tras caída de 53% en operaciones durante 2026 (69 vs 146 en 9M). Los tasas de interés elevadas y debilidad del consu",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Cervezas, aguas y más: la apuesta de CCU Argentina para un consumo que se reinventa - IN Salta",
+      "summary": "CCU Argentina anuncia una estrategia de diversificación de su portafolio más allá de cervezas, incluyendo aguas y otras categorías de bebidas. Esta reorientación responde a cambios en patrones de cons",
       "companies": [
-        "Heineken"
+        "CCU",
+        "CCU"
       ],
       "segments": [
-        "company_news"
+        "consumer_market_trends"
       ],
       "region": "Regional"
     },
     {
       "title": "Ano da proteína? Marcas levam versões proteicas a novas categorias em 2026",
-      "summary": "En 2026, la proteína se consolida como tendencia transversal en bebidas y alimentos, con lanzamientos en categorías diversas como cerveza, agua, helados y chocolate. Marcas amplían la oferta más allá ",
+      "summary": "En 2026, la proteína se consolidó como tendencia transversal en lanzamientos de alimentos y bebidas, trascendiendo categorías tradicionales de suplementos. Marcas ingresaron al segmento con versiones ",
       "companies": [],
       "segments": [
         "consumer_market_trends"
@@ -2371,7 +2370,7 @@
     },
     {
       "title": "Consumo de fin de año se reparte entre supermercados, tiendas mayoristas y comercio electrónico",
-      "summary": "En México, el consumo de fin de año se distribuye entre supermercados (crecimiento de 17%), tiendas mayoristas (12%) y e-commerce (11%), según NielsenIQ. Este desplazamiento de demanda entre canales d",
+      "summary": "En México, el consumo de fin de año se distribuye entre supermercados (+17%), tiendas mayoristas (+12%) y e-commerce (+11%) versus semanas regulares, según NielsenIQ. Este patrón de distribución multi",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2381,7 +2380,7 @@
     },
     {
       "title": "Coca-Cola HBC commits €3.5m to community projects across 28 markets",
-      "summary": "Coca-Cola HBC anunció una inversión de €3.5M en iniciativas comunitarias en 28 mercados a través de su fundación, alcanzando €9M en compromisos totales desde 2023. Los fondos se destinan a empoderamie",
+      "summary": "Coca-Cola HBC anunció una inversión de €3.5M en iniciativas comunitarias en 28 mercados a través de su fundación, alcanzando €9M en compromisos totales desde 2023. Los fondos se orientan a empoderamie",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2392,20 +2391,45 @@
       "region": "Mundial"
     },
     {
-      "title": "China Focus: Moutai’s next moves, ingredient supply risks, GLP-1 and gut health",
-      "summary": "Kweichow Moutai implementa tecnología digital en 2026 para fortalecer control de calidad y trazabilidad en toda su cadena de producción, desde materias primas hasta producto terminado. Paralelamente, ",
+      "title": "Johnnie Walker, Jiayi Li celebrate Year of the Goat with pack design",
+      "summary": "Johnnie Walker lanza edición limitada de Blue Label con diseño especial para Año Nuevo Lunar 2027 (Año de la Cabra), en colaboración con la ilustradora china Jiayi Li. La iniciativa combina el posicio",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "marketing_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Moutai Will Base 2027 Shipments of Sauce-Aroma Baijiu on Consumer Sales",
+      "summary": "Moutai, el principal productor chino de baijiu (licor destilado), implementará a partir de 2027 un modelo de distribución variable donde el volumen de envíos a distribuidores se ajustará según la velo",
       "companies": [
         "Kweichow Moutai"
       ],
       "segments": [
+        "financial_results",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Will Poppi Acquisition Help PepsiCo Capture the Prebiotic Soda Market? - Yahoo Finance",
+      "summary": "PepsiCo adquirió Poppi, marca líder en bebidas de soda prebiótica, en una estrategia para capturar el segmento de bebidas funcionales de rápido crecimiento. Poppi compite directamente en la categoría ",
+      "companies": [
+        "PepsiCo",
+        "Poppi"
+      ],
+      "segments": [
         "consumer_market_trends",
-        "product_innovation"
+        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
     {
       "title": "China Resources Beer Plans to Double Capacity at Its Heineken Brewery in Xiamen",
-      "summary": "China Resources Beer planifica duplicar la capacidad de su cervecería Heineken en Xiamen con una inversión de 1.399 mil millones de yuanes, elevando la capacidad de diseño a 800 millones de litros anu",
+      "summary": "China Resources Beer planea duplicar la capacidad de su cervecería Heineken en Xiamen mediante una inversión de 1.399 mil millones de yuanes, elevando la capacidad de diseño a 800 millones de litros a",
       "companies": [
         "Heineken",
         "China Resources Snow Breweries"
@@ -2417,10 +2441,22 @@
       "region": "Mundial"
     },
     {
-      "title": "Celsius expands UK energy drink range with new citrus flavour | FoodBev Media",
-      "summary": "Celsius lanza nuevo sabor de bebida energética (limón-lima) en el mercado UK, ampliando su portafolio de productos sin azúcar. La formulación incluye cafeína, guaraná y té verde, posicionándose en el ",
+      "title": "Carlsberg India’s IPO Draws Bids for Nearly 65 Times the Shares on Offer",
+      "summary": "Carlsberg India lanzó su IPO con una demanda extraordinaria de 65 veces la cantidad de acciones ofrecidas, impulsada principalmente por inversores institucionales que bidaron 178 veces su asignación. ",
       "companies": [
-        "Celsius Holdings"
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Budweiser China Rolls Out A.I. Quality Checks at More Than 20 Breweries",
+      "summary": "Budweiser China implementó sistemas de control de calidad basados en IA en más de 20 cervecerías, integrando notas de catadores humanos con registros de lotes para identificar variaciones de sabor. Es",
+      "companies": [
+        "AB InBev"
       ],
       "segments": [
         "consumer_market_trends"
@@ -2429,7 +2465,7 @@
     },
     {
       "title": "Oatly offloads Chinese business for $30m as strategic review concludes",
-      "summary": "Oatly vende su negocio en China por $30M a un consorcio liderado por su presidente local David Zhang tras completar una revisión estratégica. La operación refleja dificultades post-pandemia en el merc",
+      "summary": "Oatly vende su negocio en China por $30M a un consorcio liderado por su presidente local David Zhang tras completar una revisión estratégica. La operación refleja dificultades persistentes de la marca",
       "companies": [
         "Oatly"
       ],
@@ -2439,8 +2475,51 @@
       "region": "Mundial"
     },
     {
+      "title": "Celsius expands UK energy drink range with new citrus flavour | FoodBev Media",
+      "summary": "Celsius lanza nuevo sabor cítrico (limón-lima) en su línea de bebidas energizantes en el Reino Unido, posicionándose en el segmento de bebidas funcionales sin azúcar. El producto refuerza la estrategi",
+      "companies": [
+        "Celsius Holdings"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage vs. On Holding: Which Company Enjoys the Better Revenue Trend? - The Motley Fool",
+      "summary": "Análisis comparativo de tendencias de ingresos entre Monster Beverage y On Holding, dos actores clave en el segmento de bebidas funcionales/energéticas. Monster domina el mercado global de bebidas ene",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Beer Category Needs ‘Hell of a Close’ to Match 2025 Numbers, per Circana Weekly Scans",
+      "summary": "Las ventas de bebidas alcohólicas fuera del hogar entraron en territorio negativo durante la segunda semana de diciembre, según datos de Circana. La categoría de cerveza enfrenta desafíos para cerrar ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The On-Premise Beer Outlook: Headwinds and Opportunities for 2027 – NIQ Dec 2026",
+      "summary": "El mercado de cerveza en bares y restaurantes enfrenta caídas volumétricas del 5% año a año hasta octubre, con tendencias clave para 2027: expansión de bebidas sin alcohol, fortaleza relativa de cerve",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Nestlé, Danone & Lactalis infant formula crisis: Investigation findings",
-      "summary": "El gobierno británico completó su investigación sobre la crisis de fórmula infantil contaminada con toxina cereulida que afectó a Nestlé, Danone y Lactalis hace aproximadamente un año. Este incidente ",
+      "summary": "El gobierno británico completó su investigación sobre la crisis de fórmula infantil contaminada con toxina cereulida que afectó a Nestlé, Danone y Lactalis hace un año. El caso involucra a tres de los",
       "companies": [
         "Danone"
       ],
@@ -2451,7 +2530,7 @@
     },
     {
       "title": "Nestlé, Mars, Danone and Unilever: What were the biggest brand stories of the year?",
-      "summary": "Nestlé, Mars, Danone y Unilever protagonizaron los principales movimientos de la industria de alimentos y bebidas en 2026, incluyendo fusiones, adquisiciones, ciberataques, retiros de productos e inno",
+      "summary": "Análisis anual de 2026 que cubre las principales historias corporativas de gigantes globales como Nestlé, Mars, Danone y Unilever, incluyendo fusiones, adquisiciones, ciberataques, retiros de producto",
       "companies": [
         "PepsiCo",
         "Danone"
@@ -2463,7 +2542,7 @@
     },
     {
       "title": "IN BRIEF: Diageo pushes Kenya beer and spirits deal completion to 2027 - London South East",
-      "summary": "Diageo postergó la finalización de su operación en Kenia para bebidas de cerveza y espíritus hasta 2027, ampliando el cronograma originalmente planeado. Este movimiento refleja complejidades regulator",
+      "summary": "Diageo retrasa la finalización de su operación de cerveza y spirits en Kenia hasta 2027, posiblemente debido a complicaciones regulatorias o de integración. Este movimiento refleja desafíos en mercado",
       "companies": [
         "Diageo"
       ],
@@ -2475,7 +2554,7 @@
     },
     {
       "title": "From GLP-1 to alcohol-free: 5 beverage trends for 2027",
-      "summary": "GLP-1 medications están alcanzando penetración masiva (10-12% de población en UK y US) con impacto directo en la formulación de bebidas hacia 2027. Circana proyecta que estos fármacos generarán demand",
+      "summary": "GLP-1 drugs están transformando el mercado de bebidas: 10-12% de adultos en UK/US los usan, generando demanda por bebidas con mayor contenido de fibra e hidratación para contrarrestar efectos secundar",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2484,19 +2563,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Carlsberg India’s I.P.O. Draws Orders for 64.76 Times the Shares Available to the Public",
-      "summary": "Carlsberg India completó su oferta pública inicial (IPO) con una demanda extraordinaria de 64,76 veces las acciones disponibles, liderada por inversores institucionales en el último día. Esta valoraci",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Coca-Cola Europacific Partners (LSE:CCEP) Nordic Bottling Plan Lifts Its Soft Drinks Story - Kalkine Media",
-      "summary": "Coca-Cola Europacific Partners (CCEP) implementa un plan de embotellamiento en la región nórdica enfocado en bebidas sin alcohol, reforzando su posicionamiento en un mercado clave de Europa. Esta inic",
+      "summary": "Coca-Cola Europacific Partners (CCEP) implementa un plan de embotellamiento en la región nórdica para potenciar su portafolio de bebidas sin alcohol. Esta iniciativa estratégica de CCEP, embotellador ",
       "companies": [
         "The Coca-Cola Company",
         "Coca-Cola Europacific Partners"
@@ -2509,7 +2577,7 @@
     },
     {
       "title": "Compania Cervecerias Unidas: A Buy As Earnings Rise But Shares Haven't Yet (NYSE:CCU) - Seeking Alpha",
-      "summary": "Compañía Cervecerías Unidas (CCU), cotizada en NYSE, presenta oportunidad de inversión con ganancias en alza que aún no se reflejan en el precio de sus acciones. CCU es uno de los mayores productores ",
+      "summary": "Compañía Cervecerías Unidas (CCU), cotizada en NYSE, presenta oportunidad de inversión según análisis de Seeking Alpha debido a crecimiento de ganancias que aún no se refleja en el precio de la acción",
       "companies": [
         "CCU",
         "CCU"
@@ -2521,19 +2589,60 @@
       "region": "Mundial"
     },
     {
-      "title": "Pernod Ricard’s Indian Unit Files Confidential Papers for an I.P.O.",
-      "summary": "Pernod Ricard India presentó documentos confidenciales para lanzar su IPO, con potencial de recaudar hasta USD 1.000 millones según Bloomberg. Esta salida a bolsa representa una estrategia de Pernod R",
+      "title": "5 things Beyond Meat’s outgoing CEO told us before exit",
+      "summary": "Ethan Brown, fundador de Beyond Meat, fue removido de su posición como CEO tras problemas de desempeño financiero y operacional según el presidente del directorio Seth Goldman. Este cambio de liderazg",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Life After the Ban: Will THC Drinkers Turn to RTDs?",
+      "summary": "La prohibición de bebidas de cáñamo con THC en EE.UU. abre una incógnita sobre la canalización de demanda hacia bebidas alcohólicas RTD (ready-to-drink). Este cambio regulatorio elimina un segmento em",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Consumer Trends Shaping Beverages in 2027 – Brightfield Group Q4 2026",
+      "summary": "Brightfield Group proyecta cinco tendencias clave para 2027 en bebidas, incluyendo evolución en funcionalidades de sueño y wellness, migración de ingredientes suplementarios hacia bebidas, y nuevos fo",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Pernod Ricard GTR targets Chinese travelers with Martell Year of the Goat campaign - Global Travel Retail Magazine",
+      "summary": "Pernod Ricard activa una campaña de marketing para Martell dirigida a viajeros chinos en canales de duty-free, aprovechando la festividad del Año de la Cabra. La iniciativa busca capturar demanda en s",
       "companies": [
         "Pernod Ricard"
       ],
       "segments": [
-        "company_news"
+        "distribution_execution",
+        "marketing_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Taste Radio: From Zero To Market Leader: Proving An Early Bet Right",
+      "summary": "Sean Goldsmith, CEO de The Zero Proof, una plataforma de bebidas sin alcohol, comparte cómo identificó una tendencia de consumo emergente antes de su masificación y la validó mediante datos de ventas ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
       ],
       "region": "Mundial"
     },
     {
       "title": "Supermarket Beer Sales in Japan Rose 62.75% From a Year Earlier in Mid-December",
-      "summary": "Las ventas de cerveza en supermercados japoneses crecieron 62,75% interanual en mediados de diciembre, impulsadas por reformulaciones de productos tras la reducción impositiva de octubre. Este caso de",
+      "summary": "Las ventas de cerveza en supermercados japoneses crecieron 62.75% interanual a mediados de diciembre, impulsadas por una reducción de impuestos a la cerveza en octubre que incentivó el lanzamiento de ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2543,27 +2652,17 @@
     },
     {
       "title": "Sales of No- and Low-Alcohol Drinks Rose 20% by Volume in Britain’s Pubs, Bars and Restaurants",
-      "summary": "Las bebidas sin alcohol y bajas en alcohol registraron un crecimiento del 20% en volumen en bares y restaurantes británicos en el último año, aunque siguen representando solo el 1.4% del volumen total",
+      "summary": "Las bebidas sin alcohol y bajas en alcohol registraron un crecimiento de 20% en volumen en bares y restaurantes británicos durante el período analizado, aunque representan apenas el 1,4% del total de ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
         "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "WSTA expects record ‘low and no’ sales for Christmas period - Harpers Wine & Spirit Trade News",
-      "summary": "El mercado de bebidas bajas y sin alcohol en Reino Unido experimenta un crecimiento acelerado previo a Navidad, con incrementos del 20% en volumen (280.000 hectolitros) y 25% en valor (£340 millones) ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
       ],
       "region": "Mundial"
     },
     {
       "title": "Ocado: Expansion of small-format drinks range driven by ‘surge’ in demand - Harpers Wine & Spirit Trade News",
-      "summary": "Ocado reporta un aumento de 238% en búsquedas de destilados en formato miniatura y crecimiento de 192% en ventas de botellas de 5cl. En respuesta, el retailer online expandió su rango de espíritus de ",
+      "summary": "Ocado registra un aumento explosivo en demanda de formatos pequeños de bebidas alcohólicas: búsquedas de spirits miniatura subieron 238% interanual y ventas de botellas de 5cl crecieron 192% interanua",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2572,70 +2671,11 @@
       "region": "Mundial"
     },
     {
-      "title": "Celsius Holdings retreats 6% as beverage peers and staples stocks decline (CELH) - Seeking Alpha",
-      "summary": "Las acciones de Celsius Holdings cayeron 6% en línea con un desempeño débil del sector de bebidas y bienes de consumo. El movimiento refleja presión general en valuaciones de empresas de bebidas energ",
+      "title": "China Focus: Moutai’s next moves, ingredient supply risks, GLP-1 and gut health",
+      "summary": "Kweichow Moutai, el principal productor de baijiu chino, implementa tecnología digital en 2026 para fortalecer control de calidad y trazabilidad en toda su cadena de producción, estableciendo un siste",
       "companies": [
-        "Celsius Holdings"
+        "Kweichow Moutai"
       ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "The European Union’s Wine Trade Surplus Rose to €11.1 Billion Through September",
-      "summary": "La UE alcanzó un superávit comercial de €11,1 mil millones en vino hasta septiembre, impulsado por la reducción de importaciones que compensó una caída de €25 millones en exportaciones. Esta dinámica ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Hawkstone Brewery sales fizz as Jeremy Clarkson’s beer brand ramps up supermarket listings",
-      "summary": "Hawkstone Brewery, la marca de cerveza del presentador Jeremy Clarkson, triplicó sus ventas en supermercados aumentando la cobertura de distribución en canal retail cinco veces durante el año fiscal 2",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "La Marca Non-Alcoholic Sparkling",
-      "summary": "La Marca lanzó su primera bebida espumante sin alcohol, elaborada en Italia con vino dealcoholizado (menos de 0.5% ABV). El producto amplía el portafolio de la marca para capturar la demanda creciente",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Scientists leverage AI to help advance non-alcoholic beer – The Brewers Journal",
-      "summary": "Investigadores belgas utilizan IA para identificar compuestos químicos que replican las características sensoriales del alcohol (cuerpo, aroma, sensación térmica) en cervezas sin o bajas en alcohol. E",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Netherlands plans sugar tax on food and drinks from 2030 | FoodBev Media",
-      "summary": "Los Países Bajos implementarán un impuesto al azúcar en alimentos y bebidas pre-envasados a partir de enero de 2030, con umbral de 13% de contenido de azúcar. La medida incluye reforma del impuesto es",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "non_alcoholic_beverages"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Low-, no-alcohol beverage category strengthens",
-      "summary": "La categoría de bebidas bajas y sin alcohol crece a doble dígito (14.6% interanual), alcanzando $1.08 mil millones en canales off-premise medidos por NielsenIQ. El segmento atrae múltiples nuevos comp",
-      "companies": [],
       "segments": [
         "consumer_market_trends",
         "product_innovation"
@@ -2643,8 +2683,19 @@
       "region": "Mundial"
     },
     {
+      "title": "Carlsberg India’s I.P.O. Draws Orders for 64.76 Times the Shares Available to the Public",
+      "summary": "Carlsberg India logró un IPO con una demanda extraordinaria de 64,76 veces las acciones ofrecidas al público, liderada por compradores institucionales en el último día de colocación. Este hito refleja",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Coca-Cola Europacific Partners (LSE:CCEP): Bottling Scale Across Two Regions Keeps Cash Flowing - kalkine.co.uk",
-      "summary": "Coca-Cola Europacific Partners (CCEP) mantiene flujo de caja positivo gracias a su escala operativa en Europa y la región Pacífico, dos mercados estratégicos clave. La capacidad de CCEP para generar c",
+      "summary": "Coca-Cola Europacific Partners (CCEP) mantiene flujos de caja sólidos gracias a su escala operativa en Europa y Pacífico, dos regiones estratégicas clave. La diversificación geográfica del embotellado",
       "companies": [
         "The Coca-Cola Company",
         "Coca-Cola Europacific Partners"
@@ -2655,8 +2706,19 @@
       "region": "Mundial"
     },
     {
-      "title": "Consumer Trends Shaping Beverages in 2027 – Brightfield Group Q4 2026",
-      "summary": "Brightfield Group publica análisis de tendencias de bebidas para 2027 identificando cinco temas emergentes clave: prioridades cambiantes en sueño y bienestar, migración de ingredientes de suplementos ",
+      "title": "Oatly to Sell Greater China Business for $30M",
+      "summary": "Oatly vende su negocio en Gran China por $30M para reorientar recursos hacia América del Norte y Europa. La decisión refleja dificultades operativas en el mercado chino y una estrategia de concentraci",
+      "companies": [
+        "Oatly"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "On-Premise Beverage Outlook: Key Trends for 2027 – NIQ Dec 2026",
+      "summary": "NIQ proyecta tendencias clave para 2027 en el canal on-premise: spirits mantiene estabilidad en ventas en dólares con volúmenes decrecientes, mientras que las bebidas alcohólicas listas para consumir ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2665,23 +2727,13 @@
       "region": "Mundial"
     },
     {
-      "title": "Celsius Holdings (NASDAQ:CELH) Stock Trading Down 7% Today as Beverage Shares Slide With No Company News - kalkine.com",
-      "summary": "Las acciones de Celsius Holdings (NASDAQ:CELH) cayeron 7% sin noticias específicas de la compañía, reflejando una caída más amplia del sector de bebidas. Este movimiento de precio es relevante para mo",
+      "title": "Celsius Holdings retreats 6% as beverage peers and staples stocks decline (CELH) - Seeking Alpha",
+      "summary": "Celsius Holdings retrocedió 6% en bolsa en línea con la caída general del sector de bebidas y productos de consumo masivo. Este movimiento refleja presión sectorial más amplia que impacta a los compet",
       "companies": [
         "Celsius Holdings"
       ],
       "segments": [
         "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Banfi Signs New York Distribution Deal With Manhattan Beer & Beverage Distributors",
-      "summary": "Banfi, productor de vinos y bebidas espirituosas, cerró un acuerdo de distribución con Manhattan Beer & Beverage Distributors para ampliar su cobertura en Nueva York. La alianza busca incrementar la p",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
       ],
       "region": "Mundial"
     }
