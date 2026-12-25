@@ -2373,20 +2373,8 @@
   ],
   "2026-12-25": [
     {
-      "title": "Sistema Coca-Cola investe R$ 1 milhão em cooperativas de catadores",
-      "summary": "Coca-Cola Brasil invierte R$ 1 millón en cuatro cooperativas de recicladores en Pernambuco, São Paulo, Rio de Janeiro y Distrito Federal, mediante suministro de alimentos e infraestructura durante sei",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Walmart, Chedraui, Soriana y La Comer enfrentan una Navidad de menor crecimiento",
-      "summary": "Las principales cadenas de supermercados mexicanas (Walmart, Chedraui, Soriana, La Comer) proyectan un crecimiento menor en la temporada navideña 2024, cuando históricamente se concentra una de las ma",
+      "summary": "Las principales cadenas de supermercados mexicanas (Walmart, Chedraui, Soriana y La Comer) proyectan un crecimiento menor en la temporada navideña, cuando se concentra una de las temporadas comerciale",
       "companies": [
         "Walmart"
       ],
@@ -2397,20 +2385,8 @@
       "region": "Regional"
     },
     {
-      "title": "Bodega Aurrera, Walmart y Soriana disputan el gasto de los hogares mexicanos en supermercados",
-      "summary": "Las principales cadenas de distribución mexicanas (Bodega Aurrera/Walmart, Soriana y otras) intensifican la competencia por captura de gasto en supermercados físicos y e-commerce. Este panorama afecta",
-      "companies": [
-        "Walmart"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Walmart and Sam’s Club have combined their memberships for $120 a year: the new strategy integrates shopping, delivery, and entertainment",
-      "summary": "Walmart fusionó las membresías de Walmart+ y Sam's Club en un único plan anual de $120 USD, estrategia dirigida a 130 millones de hogares estadounidenses. La integración combina compras, entregas y en",
+      "summary": "Walmart integró sus membresías de Walmart+ y Sam's Club en un único plan de $120 anuales, estrategia dirigida a 130 millones de hogares estadounidenses. La propuesta combina compras, delivery y entret",
       "companies": [
         "Walmart"
       ],
@@ -2421,7 +2397,7 @@
     },
     {
       "title": "Lei do carbono completa dois anos com regras pendentes",
-      "summary": "Brasil cumple dos años de su Ley de Comercio de Emisiones (SBCE) con normativas pendientes. El gobierno federal enfrenta vencimiento de plazo en diciembre 2026 para completar regulaciones de la primer",
+      "summary": "Brasil cumple dos años de su Ley de Comercio de Emisiones (SBCE) con normativas aún pendientes. El gobierno federal enfrenta vencimiento de plazo en diciembre 2026 para completar regulaciones de la pr",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2431,7 +2407,7 @@
     },
     {
       "title": "Cerveza Patagonia reemplaza sus paisajes de montaña por bosques quemados y exhibe latas vacías en supermercados",
-      "summary": "Cerveza Patagonia ejecutó una campaña integrada de posicionamiento de sustentabilidad en colaboración con draftLine AR, modificando el diseño de sus latas para reflejar bosques quemados en lugar de pa",
+      "summary": "Cerveza Patagonia ejecutó una campaña integrada de marketing y sustentabilidad reemplazando sus diseños de lata tradicionales con imágenes de bosques quemados, acompañada por exhibiciones de latas vac",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2440,8 +2416,19 @@
       "region": "Regional"
     },
     {
+      "title": "Concha y Toro afronta la crisis del vino con planes de crecimiento: Argentina, parte de su base productiva - Comercio y Justicia",
+      "summary": "Concha y Toro, principal productor vínico latinoamericano, implementa planes de crecimiento en contexto de crisis sectorial, posicionando Argentina como componente estratégico de su base productiva. L",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "Diageo-Asahi Kenya deal delayed until 2027",
-      "summary": "Diageo retrasó hasta 2027 la venta de su participación controladora (65%) en East African Breweries Limited (EABL) a Asahi Group Holdings por una orden judicial temporal en Kenia. El acuerdo, valuado ",
+      "summary": "Diageo retrasó hasta 2027 la venta de su participación mayoritaria (65%) en East African Breweries Limited a Asahi Group Holdings por una orden judicial temporal en Kenia, en un acuerdo valuado en ~$3",
       "companies": [
         "Asahi Group",
         "Diageo"
@@ -2453,8 +2440,31 @@
       "region": "Mundial"
     },
     {
+      "title": "Guinness Sales Rose About 25% in the U.S. Over a Decade",
+      "summary": "Guinness experimentó un crecimiento de aproximadamente 25% en ventas en EE.UU. durante la última década, impulsado por la captura de audiencia más joven fuera de pubs irlandeses tradicionales. El crec",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg India Shares Rise 18.5% in Stock Market Debut",
+      "summary": "Carlsberg India debuta en bolsa con una valoración de $3,12 mil millones, marcando el primer IPO de un cervecero en India desde 2008 y el primer benchmark público para la compañía en ese mercado. Las ",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Carlsberg and Sapporo complete $643m JV | FoodBev Media",
-      "summary": "Carlsberg y Sapporo Breweries completaron su joint venture de $643M (Carlsberg Sapporo Alliance) en Sudeste Asiático y Hong Kong, formalización de un acuerdo anunciado en julio 2026. La alianza refuer",
+      "summary": "Carlsberg y Sapporo Breweries completaron su joint venture de $643 millones en Southeast Asia y Hong Kong, formalizando la alianza Carlsberg Sapporo Alliance anunciada en julio de 2026. La operación c",
       "companies": [
         "Carlsberg Group"
       ],
@@ -2464,20 +2474,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Treasury Wine Estates Will Move Its New York Distribution to Manhattan Beer & Beverage",
-      "summary": "Treasury Wine Estates (TWE), propietaria de marcas premium como Penfolds y Stags' Leap, trasladará su distribución en Nueva York a Manhattan Beer & Beverage a partir de enero de 2027. El cambio obedec",
-      "companies": [
-        "Treasury Wine Estates"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Constellation Brands Set for 6% Plus Swing After Q3 Earnings Next Month, Say Options Traders - TipRanks",
-      "summary": "Constellation Brands, mayor productor global de cerveza (Corona, Modelo) y bebidas alcohólicas, se perfila para movimientos accionarios superiores al 6% tras la publicación de resultados Q3. Los trade",
+      "summary": "Constellation Brands, principal productor de cerveza en México y distribuidor en EE.UU. (Corona, Pacifico, Modelo), espera resultados de Q3 con volatilidad accionaria proyectada en +6%. Los operadores",
       "companies": [
         "Constellation Brands"
       ],
@@ -2488,7 +2486,7 @@
     },
     {
       "title": "PepsiCo India unveils first corporate campaign, plans Rs 5,700 crore investment by 2030 - Storyboard18",
-      "summary": "PepsiCo India lanzó su primera campaña corporativa y anunció una inversión de Rs 5,700 crores (aproximadamente USD 680 millones) hasta 2030. La iniciativa marca un reposicionamiento estratégico de la ",
+      "summary": "PepsiCo India lanzó su primera campaña corporativa y anunció una inversión de Rs 5.700 crores (aproximadamente USD 680 millones) hasta 2030. La inversión fortalece la posición estratégica de PepsiCo e",
       "companies": [
         "PepsiCo"
       ],
@@ -2500,7 +2498,7 @@
     },
     {
       "title": "Top Ten Articles of 2026, #9: Danone’s Strategy to Build a Circular Packaging System",
-      "summary": "Danone implementa una estrategia de economía circular mediante transición a envases PET, abordando la evolución de los sistemas de reciclaje globales. La iniciativa refleja la presión regulatoria crec",
+      "summary": "Danone implementa una estrategia de economía circular mediante la transición a envases PET, respondiendo a la evolución de sistemas de reciclaje globales. Esta iniciativa representa un movimiento estr",
       "companies": [
         "Danone"
       ],
@@ -2510,19 +2508,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Carlsberg India Shares Debut 20% Above Their Offering Price",
-      "summary": "Carlsberg India realizó su debut en bolsa con una valoración 20% superior al precio de oferta, estableciendo un nuevo parámetro de mercado para la industria cervecera india. La operación refleja el cr",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "New beverage launches: Ole Smoky, Bijou, Vidrate and more",
-      "summary": "Nuevos lanzamientos de bebidas (Ole Smoky, Bijou, Vidrate y otros) evidencian la aceleración innovadora en la industria respondiendo a demandas de conveniencia, funcionalidad y experiencias premium. L",
+      "summary": "Se registra una ola de innovación en lanzamientos de bebidas (Ole Smoky, Bijou, Vidrate y otros) que responden a demandas crecientes de conveniencia, funcionalidad y experiencias premium. Las bebidas ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2532,7 +2519,7 @@
     },
     {
       "title": "Distribution Losses Explain About Two-Thirds of the Deepening U.S. Retail Wine Slump, an Analysis Finds",
-      "summary": "Las ventas de vino en EE.UU. cayeron 5,5% en las cuatro semanas hasta el 12 de diciembre versus el año anterior, siendo las pérdidas en distribución responsables de aproximadamente dos tercios de esta",
+      "summary": "Las ventas de vino en EE.UU. cayeron 5.5% en las cuatro semanas hasta el 12 de diciembre interanual, con pérdidas de distribución explicando dos tercios de la caída. Aunque la demanda débil sigue sien",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2542,7 +2529,7 @@
     },
     {
       "title": "Citi raises Celsius price target to $48 and names it top beverage pick for 2027 - PrimeXBT",
-      "summary": "Citibank elevó el precio objetivo de Celsius a $48 USD y la designó como su principal recomendación en el sector de bebidas para 2027. Este movimiento refleja confianza analítica en la estrategia y po",
+      "summary": "Citigroup elevó su precio objetivo para Celsius a $48 USD y la designó como su principal recomendación en la industria de bebidas para 2027. Este movimiento refleja confianza analítica en la estrategi",
       "companies": [
         "Celsius Holdings"
       ],
@@ -2552,78 +2539,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Ése debuts tequila-based drink in resealable pouch | FoodBev Media",
-      "summary": "Ése Tequila, marca británica, lanza bebida RTD a base de tequila en formato de pouch resellable de 50ml, dirigida a retail de conveniencia en Londres y enfocada en socialización de generaciones más jó",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Jumex launches Mexican fruit punch for holiday season | FoodBev Media",
-      "summary": "Jumex lanzó una bebida de ponche de frutas mexicano en edición limitada en el mercado estadounidense para la temporada navideña. El producto, basado en la tradicional bebida mexicana de invierno, comb",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Colombia Approves a Tax Increase to 19% From 5% on Wine and Spirits",
-      "summary": "Colombia incrementó el IVA para vinos y bebidas alcohólicas de 5% a 19%, entrando en vigor cuatro meses después de su publicación en el Diario Oficial. Esta medida afectará significativamente los prec",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Empire Merchants Plans to End New York Wine and Spirits Distribution by February 28",
-      "summary": "Empire Merchants, importante distribuidor de vinos y destilados en Nueva York, planifica cerrar operaciones antes del 28 de febrero, afectando aproximadamente 1.000 empleos en el área metropolitana. E",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "From regulatory scrutiny to retail price wars: What’s next for food and beverage?",
-      "summary": "La administración Trump propone una definición estándar de alimentos ultraprocesados (publicada el 2 de diciembre) enfocada en investigación, no en regulación de etiquetado o políticas estatales. Simu",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Kids’ Drinks: Mature With the Times",
-      "summary": "El segmento de bebidas infantiles enfrenta un dilema estratégico: innovar para atraer a consumidores jóvenes mientras se alinea con valores parentales que determinan la compra. Las marcas nuevas busca",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Carlsberg Completes Beer Venture With Sapporo in Five Asian Markets",
-      "summary": "Carlsberg completó una alianza estratégica con Sapporo mediante la venta de una participación del 25% en su negocio asiático por USD 643 millones. La operación cubre cinco mercados clave (Malasia, Sin",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Treasury Wine Estates Will Move Its New York Distribution to Manhattan Beer & Beverage - Vinetur",
-      "summary": "Treasury Wine Estates (TWE), productora australiana de vinos de marcas reconocidas como Penfolds y Beringer, relocalizará su distribución en Nueva York hacia Manhattan Beer & Beverage. Este cambio de ",
+      "summary": "Treasury Wine Estates trasladará su distribución en Nueva York a Manhattan Beer & Beverage, un cambio estratégico en su red de distribución en uno de los mercados más importantes de bebidas alcohólica",
       "companies": [
         "Treasury Wine Estates"
       ],
@@ -2634,12 +2551,102 @@
       "region": "Mundial"
     },
     {
-      "title": "From regulatory scrutiny to retail price wars: What’s next for food and beverage? - FoodNavigator.com",
-      "summary": "Análisis de tendencias críticas para la industria de alimentos y bebidas: intensificación de escrutinio regulatorio y guerra de precios en retail. El artículo señala dos fuerzas disruptivas que están ",
+      "title": "Jeremy Clarkson-Backed Hawkstone Expands Into More Than 4,000 British Pubs",
+      "summary": "Hawkstone, marca de cerveza y sidra respaldada por Jeremy Clarkson, expandió su distribución a más de 4.000 pubs británicos, triplicando sus ventas en el canal horeca de £7,8 millones a £20,6 millones",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Ése debuts tequila-based drink in resealable pouch | FoodBev Media",
+      "summary": "Ése Tequila, marca británica, lanzó un coctel listo para beber en formato innovador de pouch resellable de 50ml, dirigido al segmento RTD. La estrategia apunta a retail de conveniencia en Londres con ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "product_innovation"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Jumex launches Mexican fruit punch for holiday season | FoodBev Media",
+      "summary": "Jumex lanzó una bebida limitada de ponche mexicano en el mercado estadounidense para la temporada navideña, expandiendo su portafolio de bebidas listas para beber. El producto combina néctares de manz",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Paulaner Plans to More Than Double Capacity at Its Gotha Plant",
+      "summary": "Paulaner expandirá su planta de Gotha en Alemania oriental, duplicando la capacidad anual a 3.5 millones de hectolitros. La inversión generará aproximadamente 45 empleos en esta instalación que produc",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombia Approves a Tax Increase to 19% From 5% on Wine and Spirits",
+      "summary": "Colombia incrementará el IVA sobre vinos y destilados de 5% a 19%, con vigencia cuatro meses después de su publicación en el Diario Oficial. Esta medida impactará directamente los precios minoristas y",
       "companies": [],
       "segments": [
         "consumer_market_trends",
         "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "From regulatory scrutiny to retail price wars: What’s next for food and beverage?",
+      "summary": "El análisis aborda tres dinámicas críticas para la industria de bebidas: (1) la propuesta regulatoria de la administración Trump sobre definición de alimentos ultraprocesados que podría impactar inves",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Kids’ Drinks: Mature With the Times",
+      "summary": "La categoría de bebidas infantiles experimenta una transformación competitiva donde marcas emergentes desafían a líderes tradicionales, enfrentando el reto dual de captar a consumidores jóvenes con sa",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Nigeria’s Counterfeit Alcohol Market Is Valued at 859 Billion Naira, Report Says",
+      "summary": "Nigeria enfrenta un mercado de alcohol falsificado valuado en 859 mil millones de nairas, impulsado por la demanda de fin de año y precios elevados de bebidas alcohólicas genuinas. Este fenómeno de co",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg Completes Beer Venture With Sapporo in Five Asian Markets",
+      "summary": "Carlsberg completó una operación de joint venture con Sapporo en cinco mercados asiáticos clave (Malasia, Singapur, Hong Kong, Laos y Vietnam), donde Sapporo adquirió una participación del 25% por $64",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg India Shares Debut 20% Above Their Offering Price",
+      "summary": "Carlsberg India realizó su debut en bolsa con una valoración 20% superior al precio de oferta, estableciendo un nuevo parámetro de valuación para la industria cervecera india. El evento refleja el cre",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends"
       ],
       "region": "Mundial"
     }
