@@ -1,319 +1,4 @@
 {
-  "2026-12-18": [
-    {
-      "title": "Arcor consiguió una fuerte respuesta del mercado para reordenar sus cuentas",
-      "summary": "Arcor logró acceso favorable al mercado de capitales para refinanciar su deuda tras completar la adquisición de Mastellone e integrarla con Danone. Esta operación consolida a Arcor como actor dominant",
-      "companies": [
-        "Danone"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Cencosud reinauguró Makro GIGA San Martín, segunda tienda del nuevo formato mayorista",
-      "summary": "Cencosud reinauguró Makro GIGA San Martín, segunda tienda del nuevo formato mayorista con 1.500 m² y 1.000 productos adicionales. La estrategia amplía la cobertura de distribución mayorista en el conu",
-      "companies": [],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Cornejo pide reconvertir la vitivinicultura ante la caÃ­da del consumo de vino",
-      "summary": "El gobernador de Mendoza reconoce la crisis estructural en la industria vitivinícola argentina por caída del consumo doméstico y presión competitiva internacional. Plantea necesidad de reconversión se",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Ambev impulsiona inovação na cerveja através do portfólio wellness",
-      "summary": "Ambev expande su portafolio con innovaciones en la línea wellness, lideradas por Stella Artois Pure Gold (sin glúten y reducida en calorías), que registró un crecimiento de volumen superior al 195% en",
-      "companies": [
-        "AB InBev",
-        "Ambev"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Bimbo, Coca-Cola y Nestlé reformulan sus productos y abren un nuevo negocio para los proveedores de ingredientes",
-      "summary": "Grandes jugadores de bebidas y alimentos (Coca-Cola, PepsiCo, Bimbo, Nestlé) están reformulando productos para reducir azúcar y eliminar aditivos artificiales, generando demanda de nuevos ingredientes",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Así Coca-Cola Zero Zero presenta una nueva imagen y plataforma para conectar con más consumidores",
-      "summary": "Coca-Cola Zero Zero rediseña su identidad de marca y plataforma de comunicación para ampliar su base de consumidores. La iniciativa tiene impacto estratégico significativo en España, donde la variedad",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Tilray to Acquire Carlsberg’s Canadian Beer Biz for $69M",
-      "summary": "Tilray Brands adquiere las operaciones canadienses de Carlsberg Group por $100 millones CAD (~$69M USD), consolidando su posición en el segmento de bebidas alcohólicas en Canadá. La transacción integr",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Diageo to end 20-year Drinkaware partnership",
-      "summary": "Diageo finaliza su asociación de 20 años con Drinkaware, la organización benéfica de consumo responsable, cuando venza el acuerdo en marzo de 2027. El grupo de bebidas alcohólicas (Johnnie Walker, Gui",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "How Olipop’s New CEO Plans to Scale Without Losing Its Identity",
-      "summary": "Olipop nombró un nuevo CEO con un proceso de selección exhaustivo que incluye inmersión profunda en la cultura fundadora. Este cambio de liderazgo ocurre en un momento crítico para la marca de bebidas",
-      "companies": [
-        "Olipop"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "BTIG initiates coverage of Monster Beverage at Buy, sets price target at $53 - TradingView",
-      "summary": "BTIG inicia cobertura de Monster Beverage con calificación de Compra y precio objetivo de $53. Esta acción de un banco de inversión relevante refleja confianza institucional en el principal competidor",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Pantone’s Aqua Fresh signals more than a color trend in food",
-      "summary": "Pantone designó Aqua Splash como Color del Año 2027, reflejando una tendencia cultural hacia el wellness que impacta directamente en la industria de bebidas. Las marcas enfrentan presión regulatoria (",
-      "companies": [
-        "Danone"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "8 Drinks Trends to Look Out for in 2027",
-      "summary": "VinePair identifica 8 tendencias clave para bebidas en 2027 tras analizar 2026. Destaca el dominio de RTDs en canal off-premise, fortalecimiento de bebidas alcohólicas (cervezas y sidras con mayor con",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Carlsberg India IPO booked 1.48 times by Day 2, NIIs lead demand; Should you bet on the beer major’s issue - The Economic Times",
-      "summary": "Carlsberg India lanzó una OPV (IPO) que alcanzó 1.48 veces de suscripción al segundo día, con fuerte demanda de inversores institucionales no residentes (NIIs). Este movimiento es estratégico para Car",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monin CEO Philippe Bergerault on growth and the future of flavour",
-      "summary": "Philippe Bergerault, CEO de Monin para la región EMEA, comparte su visión estratégica sobre el crecimiento y futuro de la empresa de jarabes y saborizantes. Con 25 años en la compañía, incluyendo la e",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Beyond Founder Ethan Brown Steps Down as CEO Amid Turnaround Efforts",
-      "summary": "Ethan Brown, fundador de Beyond Meat, dejó su cargo de CEO mientras la empresa implementa un plan de recuperación tras años de caída en ventas. Este movimiento de liderazgo es crítico para el sector d",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Retail Beer Sales Rose 0.7% From a Year Earlier in the Week Ending Dec. 5",
-      "summary": "Las ventas de cerveza en retail estadounidense crecieron 0.7% en la semana del 5 de diciembre según NielsenIQ, mostrando una desaceleración en las caídas observadas en períodos anteriores. Sin embargo",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Wine Sales Fell 4.7% in the Four Weeks Through Dec. 5",
-      "summary": "Las ventas de vino en EE.UU. cayeron 4,7% en las cuatro semanas hasta el 5 de diciembre, según NielsenIQ, con debilidad en la demanda como principal factor. Los problemas de distribución representan u",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "U.S. Retail Sales of Prepared Cocktails Rose 3.5% in the Four Weeks Through Dec. 5",
-      "summary": "Las ventas minoristas de cócteles preparados en EE.UU. crecieron 3.5% en las cuatro semanas hasta el 5 de diciembre, impulsadas por cócteles listos para beber (RTD) a base de destilados que registraro",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Tilray expands Carlsberg partnership with Canadian business acquisition | FoodBev Media",
-      "summary": "Tilray Brands adquiere la operación canadiense de Carlsberg por CAD 121 millones (USD 83,7 millones), expandiendo su alianza estratégica con el cervecero danés hacia Canadá y Estados Unidos. La operac",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "BrewDog owner Tilray Brands buys Carlsberg Canada",
-      "summary": "Tilray Brands (propietaria de BrewDog) adquiere el negocio de Carlsberg en Canadá, posicionándose como el cuarto cervecero más grande del país con ingresos anualizados superiores a $500M USD. La opera",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monster Beverage stock gets Buy rating, $53 price target from BTIG - Investing.com Nigeria",
-      "summary": "BTIG asignó rating 'Buy' a Monster Beverage con precio objetivo de $53, reflejando confianza en la valoración de la empresa. Esta señal de analistas sobre un competidor global clave es relevante para ",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Tilray Brands to Acquire Carlsberg Canada, Expand North American Beverage Partnership and Licensing Rights - Quiver Quantitative",
-      "summary": "Tilray Brands adquiere Carlsberg Canada, ampliando su portafolio de bebidas en Norteamérica y profundizando la alianza de beberage con Carlsberg. La transacción incluye derechos de licencia y distribu",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola",
-      "summary": "Principales marcas globales (The Macallan, Rémy Martin, Coca-Cola) lanzan nuevos productos reflejando cambios en preferencias de consumo. Se destacan tres ejes estratégicos: bebidas funcionales con vi",
-      "companies": [
-        "The Coca-Cola Company",
-        "Remy Cointreau"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Simply expands permanent juice portfolio",
-      "summary": "Coca-Cola expande su portafolio de jugos premium a través de Simply con el lanzamiento permanente de Simply Immune Support, una línea de tres bebidas sin azúcares añadidos enriquecidas con vitaminas C",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola Europacific Partners set to take over Coca-Cola bottling rights in Finland and Denmark | FoodBev Media",
-      "summary": "Coca-Cola Europacific Partners (CCEP) acordó una carta de intención no vinculante para asumir los derechos de embotellamiento de Coca-Cola en Finlandia y Dinamarca, incluyendo Groenlandia e Islas Fero",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "When Topo Chico Went Off Shelf, Other Brands Made Their Move",
-      "summary": "Topo Chico, marca premium de agua con gas de Coca-Cola, enfrentó un desabastecimiento significativo en 2024, lo que creó una oportunidad de mercado que competidores aprovecharon para ganar cuota de me",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "supply_chain_commodities"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola Europacific Partners to take over Denmark, Finland bottling rights - Food Business Middle East & Africa",
-      "summary": "Coca-Cola Europacific Partners (CCEP) asume los derechos de embotellado en Dinamarca y Finlandia, ampliando su portafolio de operaciones en Europa. Esta consolidación de derechos de distribución refue",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola Europacific Partners set to take over bottling rights in Finland and Denmark - FoodBev Media",
-      "summary": "Coca-Cola Europacific Partners (CCEP) asume los derechos de embotellamiento en Finlandia y Dinamarca, consolidando su control operativo en la región nórdica. Esta integración vertical amplía la capaci",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    }
-  ],
   "2026-12-19": [
     {
       "title": "Gin sin alcohol, la inédita apuesta de destilerías argentinas para salir de la crisis",
@@ -2647,6 +2332,227 @@
       ],
       "segments": [
         "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    }
+  ],
+  "2026-12-26": [
+    {
+      "title": "La facturación mensual de las exportaciones de vino argentino crece más de un 20% interanual - Vinetur",
+      "summary": "Las exportaciones de vino argentino registran un crecimiento de facturación superior al 20% interanual, evidenciando recuperación en mercados internacionales. Este desempeño es relevante para el secto",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Ex-GPA assume atacarejo de R$ 8 bilhões: 'Queremos mais eficiência'",
+      "summary": "Tenda Atacado (R$ 8 mil millones de facturación) cambió su estrategia de crecimiento, nombrando nuevo liderazgo enfocado en eficiencia operacional y rentabilidad en lugar de expansión acelerada. Este ",
+      "companies": [
+        "Walmart"
+      ],
+      "segments": [
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Cia. Müller de Bebidas tem novo CEO; confira outras mudanças",
+      "summary": "Cia. Müller de Bebidas anunció cambio de CEO, junto con otros movimientos directivos en empresas de consumo brasileñas. Este cambio de liderazgo en una empresa de bebidas relevante en la región impact",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Guinness Sales Rose About 25% in the U.S. Over a Decade",
+      "summary": "Guinness experimentó un crecimiento del 25% en ventas en EE.UU. durante la última década, impulsado por la expansión hacia audiencias más jóvenes fuera de los pubs irlandeses tradicionales. El crecimi",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg India Shares Rise 18.5% in Stock Market Debut",
+      "summary": "Carlsberg India debutó en bolsa con una revalorización del 18,5%, alcanzando una valuación de $3.12 mil millones. Este es el primer listado de un cervecero en India desde 2008, marcando un hito signif",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Carlsberg and Sapporo Seal Beer Venture in Five Asian Markets",
+      "summary": "Carlsberg y Sapporo formalizaron una alianza estratégica para distribuir Sapporo Premium Beer en cinco mercados asiáticos clave (Malasia, Hong Kong, Singapur, Laos y Vietnam), con derechos exclusivos ",
+      "companies": [
+        "Carlsberg Group"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Final rush to buy cult-favorite PepsiCo soda being discontinued in days: ‘Devastated’ - New York Post",
+      "summary": "PepsiCo descontinuará una bebida de culto en los próximos días, generando una carrera final de compras entre consumidores. Esta decisión refleja cambios en la estrategia de portafolio de PepsiCo y su ",
+      "companies": [
+        "PepsiCo"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Top Ten Articles of 2026, #9: Danone’s Strategy to Build a Circular Packaging System",
+      "summary": "Danone implementa una estrategia de economía circular enfocada en sistemas de packaging sostenible, transitando hacia PET reciclado. Esta iniciativa aborda regulaciones ambientales crecientes en merca",
+      "companies": [
+        "Danone"
+      ],
+      "segments": [
+        "packaging_sustainability"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Distribution Losses Explain About Two-Thirds of the Deepening U.S. Retail Wine Slump, an Analysis Finds",
+      "summary": "Las ventas de vino en EE.UU. cayeron 5,5% en las cuatro semanas hasta el 12 de diciembre interanual, con pérdidas de distribución explicando aproximadamente dos tercios de la contracción. El análisis ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Monster Beverage (NASDAQ:MNST) Charges Ahead As Global Demand Fuels Record Gains - Kalkine Media",
+      "summary": "Monster Beverage reporta ganancias récord impulsadas por demanda global sostenida, posicionándose como líder en el segmento de bebidas energéticas. Este desempeño refleja la fortaleza del consumidor e",
+      "companies": [
+        "Monster Beverage"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Paulaner Plans to More Than Double Capacity at Its Gotha Plant",
+      "summary": "Paulaner invertirá en expandir su planta de Gotha (Alemania Oriental) para más que duplicar la capacidad productiva a 3,5 millones de hectolitros anuales, con creación de ~45 puestos de trabajo. La in",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombia Approves a Tax Increase to 19% From 5% on Wine and Spirits",
+      "summary": "Colombia incrementó el IVA en vinos y bebidas alcohólicas de 5% a 19%, con vigencia cuatro meses después de su publicación en la Gaceta Oficial. Esta medida impactará directamente los márgenes de rent",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Dislicores Keeps Its Best-Case Growth Target at 5% for 2027 Despite Colombia’s Planned Tax Increase",
+      "summary": "Dislicores, distribuidor colombiano de vinos y destilados, mantiene su meta de crecimiento del 5% para 2027 pese al aumento tributario planificado en mayo que elevará sus precios 11% en promedio. La d",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "U.S. Retail Beer Spending Hit an Inflation-Adjusted Record in November",
+      "summary": "El gasto minorista en cerveza en EE.UU. alcanzó un máximo histórico ajustado por inflación en noviembre, con un ritmo anual de $86.9 mil millones (en dólares de 2017). Este dato indica fortaleza en la",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "RNDC’s Collapse Accelerates Consolidation Among U.S. Beverage Distributors",
+      "summary": "La quiebra de RNDC, principal distribuidor de bebidas en EE.UU., está acelerando la consolidación en el sector de distribución mayorista. Los distribuidores están expandiendo infraestructura para inco",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "The Netherlands Will Raise Its Standard Beer Excise Tax by 2.59% on Jan. 1, 2027",
+      "summary": "Países Bajos incrementará el impuesto especial a la cerveza en 2.59% a partir del 1 de enero de 2027, el primer aumento en tres años. La tasa reducida para cervecerías independientes calificadas tambi",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Japan’s Tax Agency Proposes a 73.2% Increase in Support for Alcoholic Beverage Makers",
+      "summary": "La agencia tributaria japonesa propone un aumento del 73.2% en fondos de apoyo a productores de bebidas alcohólicas para el año fiscal 2027, alcanzando 3.81 mil millones de yenes. Las inversiones se d",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Vietnam Will Introduce an 8% Tax on Sugary Soft Drinks",
+      "summary": "Vietnam implementará un impuesto del 8% sobre bebidas gaseosas azucaradas a partir del 1 de enero de 2027, junto con aumentos tributarios en cerveza y destilados. Esta medida regulatoria impactará dir",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Nigeria’s Counterfeit Alcohol Market Is Valued at 859 Billion Naira, Report Says",
+      "summary": "El mercado de alcohol falsificado en Nigeria alcanza 859 mil millones de naira, impulsado por demanda estacional y precios elevados de bebidas genuinas durante la temporada festiva. Esta situación ref",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Food And Beverage Sector Outlook: Rising Production Costs And Picky Customers - BusinessToday Malaysia",
+      "summary": "El sector de alimentos y bebidas enfrenta presiones simultáneas de aumento de costos de producción y consumidores más exigentes en sus preferencias. Esta combinación limita el margen operativo de las ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Argentina’s Wine Export Revenue Rose More Than 20% in November",
+      "summary": "Las exportaciones de vino argentino crecieron más del 20% en noviembre, impulsadas principalmente por envíos atrasados y una débil comparativa interanual (solo 0.6% superior a noviembre 2024). Este de",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
       ],
       "region": "Mundial"
     }
