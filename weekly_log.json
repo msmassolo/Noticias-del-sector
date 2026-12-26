@@ -2338,8 +2338,19 @@
   ],
   "2026-12-26": [
     {
-      "title": "La facturación mensual de las exportaciones de vino argentino crece más de un 20% interanual - Vinetur",
-      "summary": "Las exportaciones de vino argentino registran un crecimiento de facturación superior al 20% interanual, evidenciando recuperación en mercados internacionales. Este desempeño es relevante para el secto",
+      "title": "Una bodega argentina de alta gama pasa a manos de los chilenos de Concha y Toro",
+      "summary": "Concha y Toro adquirió Zorzal Wines, bodega mendocina de alta gama ubicada en Gualtallary, Valle de Uco, consolidando su segunda operación vitivinícola en Argentina tras Trivento. La operación refuerz",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Bodega que produce vinos que son boom de ventas despidió a 30 empleados - iProfesional",
+      "summary": "Una bodega argentina productora de vinos de alto desempeño en ventas despidió a 30 empleados, señalando potenciales presiones operacionales o restructuraciones en la cadena de valor. Este movimiento e",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2348,19 +2359,18 @@
       "region": "Local"
     },
     {
-      "title": "Ex-GPA assume atacarejo de R$ 8 bilhões: 'Queremos mais eficiência'",
-      "summary": "Tenda Atacado (R$ 8 mil millones de facturación) cambió su estrategia de crecimiento, nombrando nuevo liderazgo enfocado en eficiencia operacional y rentabilidad en lugar de expansión acelerada. Este ",
-      "companies": [
-        "Walmart"
-      ],
+      "title": "La facturación mensual de las exportaciones de vino argentino crece más de un 20% interanual - Vinetur",
+      "summary": "Las exportaciones de vino argentino registran un crecimiento de facturación superior al 20% interanual, fortaleciendo la posición del país en mercados internacionales. Este desempeño refleja una recup",
+      "companies": [],
       "segments": [
-        "distribution_execution"
+        "consumer_market_trends",
+        "financial_results"
       ],
-      "region": "Regional"
+      "region": "Local"
     },
     {
       "title": "Cia. Müller de Bebidas tem novo CEO; confira outras mudanças",
-      "summary": "Cia. Müller de Bebidas anunció cambio de CEO, junto con otros movimientos directivos en empresas de consumo brasileñas. Este cambio de liderazgo en una empresa de bebidas relevante en la región impact",
+      "summary": "Cia. Müller de Bebidas anunció cambio de CEO, confirmando reorganización en la dirección ejecutiva de una empresa clave en la industria de bebidas brasileña. Este movimiento de liderazgo es relevante ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2369,37 +2379,13 @@
       "region": "Regional"
     },
     {
-      "title": "Guinness Sales Rose About 25% in the U.S. Over a Decade",
-      "summary": "Guinness experimentó un crecimiento del 25% en ventas en EE.UU. durante la última década, impulsado por la expansión hacia audiencias más jóvenes fuera de los pubs irlandeses tradicionales. El crecimi",
+      "title": "Kweichow Moutai Accounts for More Than Half of Combined Revenue at 19 Listed Chinese Baijiu Producers",
+      "summary": "Kweichow Moutai, el productor de baijiu chino dominante, concentró más del 50% de los ingresos combinados entre los 19 mayores productores cotizados de baijiu en 2026, con una participación aún mayor ",
       "companies": [
-        "Diageo"
+        "Kweichow Moutai"
       ],
       "segments": [
         "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Carlsberg India Shares Rise 18.5% in Stock Market Debut",
-      "summary": "Carlsberg India debutó en bolsa con una revalorización del 18,5%, alcanzando una valuación de $3.12 mil millones. Este es el primer listado de un cervecero en India desde 2008, marcando un hito signif",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Carlsberg and Sapporo Seal Beer Venture in Five Asian Markets",
-      "summary": "Carlsberg y Sapporo formalizaron una alianza estratégica para distribuir Sapporo Premium Beer en cinco mercados asiáticos clave (Malasia, Hong Kong, Singapur, Laos y Vietnam), con derechos exclusivos ",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
       ],
       "region": "Mundial"
     },
@@ -2417,7 +2403,7 @@
     },
     {
       "title": "Top Ten Articles of 2026, #9: Danone’s Strategy to Build a Circular Packaging System",
-      "summary": "Danone implementa una estrategia de economía circular enfocada en sistemas de packaging sostenible, transitando hacia PET reciclado. Esta iniciativa aborda regulaciones ambientales crecientes en merca",
+      "summary": "Danone implementa una estrategia de economía circular mediante la transición a envases PET, buscando alinearse con sistemas de reciclaje en evolución. La iniciativa refleja el compromiso de un competi",
       "companies": [
         "Danone"
       ],
@@ -2427,18 +2413,30 @@
       "region": "Mundial"
     },
     {
-      "title": "Distribution Losses Explain About Two-Thirds of the Deepening U.S. Retail Wine Slump, an Analysis Finds",
-      "summary": "Las ventas de vino en EE.UU. cayeron 5,5% en las cuatro semanas hasta el 12 de diciembre interanual, con pérdidas de distribución explicando aproximadamente dos tercios de la contracción. El análisis ",
-      "companies": [],
+      "title": "Carlsberg India Shares Close 18.54% Above Their Offer Price in Market Debut",
+      "summary": "Carlsberg India debuta en bolsa con una valoración 18.54% por encima del precio de oferta, consolidando la estrategia de expansión de Carlsberg en mercados emergentes de alto crecimiento. La oferta pú",
+      "companies": [
+        "Carlsberg Group"
+      ],
       "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Buffalo Trace Bourbon More Than Doubled Its U.S. Shipment Volume From 2021 to 2025",
+      "summary": "Buffalo Trace duplicó más que sus envíos en EE.UU. en el período 2021-2025, alcanzando 930 mil cajas de 9 litros en 2025 con crecimiento del 15.5% anual. Este desempeño ocurre en un contexto de contra",
+      "companies": [
+        "Sazerac Company"
+      ],
+      "segments": [
+        "company_news"
       ],
       "region": "Mundial"
     },
     {
       "title": "Monster Beverage (NASDAQ:MNST) Charges Ahead As Global Demand Fuels Record Gains - Kalkine Media",
-      "summary": "Monster Beverage reporta ganancias récord impulsadas por demanda global sostenida, posicionándose como líder en el segmento de bebidas energéticas. Este desempeño refleja la fortaleza del consumidor e",
+      "summary": "Monster Beverage reporta ganancias récord impulsadas por demanda global sostenida, consolidando su posición como líder en la categoría de bebidas energéticas. Este desempeño refleja la fortaleza del s",
       "companies": [
         "Monster Beverage"
       ],
@@ -2448,68 +2446,58 @@
       "region": "Mundial"
     },
     {
-      "title": "Paulaner Plans to More Than Double Capacity at Its Gotha Plant",
-      "summary": "Paulaner invertirá en expandir su planta de Gotha (Alemania Oriental) para más que duplicar la capacidad productiva a 3,5 millones de hectolitros anuales, con creación de ~45 puestos de trabajo. La in",
+      "title": "Nonalcoholic Beer Revenue Rose 56% at South Korea’s 7-Eleven Stores From Dec. 1 to 22",
+      "summary": "Las ventas de cerveza sin alcohol en tiendas 7-Eleven de Corea del Sur crecieron 56% interanual en diciembre, continuando una tendencia más amplia de 63% de crecimiento acumulado enero-noviembre. Este",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "ma_and_strategy"
+        "financial_results"
       ],
       "region": "Mundial"
     },
     {
-      "title": "Colombia Approves a Tax Increase to 19% From 5% on Wine and Spirits",
-      "summary": "Colombia incrementó el IVA en vinos y bebidas alcohólicas de 5% a 19%, con vigencia cuatro meses después de su publicación en la Gaceta Oficial. Esta medida impactará directamente los márgenes de rent",
+      "title": "Japan’s Beer Exports More Than Doubled in Value in November",
+      "summary": "Las exportaciones de cerveza japonesa se duplicaron en valor durante noviembre de 2026, con China representando casi tres cuartas partes del crecimiento interanual y más del 50% de los ingresos mensua",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "distribution_execution"
+        "financial_results"
       ],
       "region": "Mundial"
     },
     {
-      "title": "Dislicores Keeps Its Best-Case Growth Target at 5% for 2027 Despite Colombia’s Planned Tax Increase",
-      "summary": "Dislicores, distribuidor colombiano de vinos y destilados, mantiene su meta de crecimiento del 5% para 2027 pese al aumento tributario planificado en mayo que elevará sus precios 11% en promedio. La d",
+      "title": "Spirits Sales Fall More Than 21% at Britain’s Hospitality Chains in Each of Two December Weeks",
+      "summary": "Las ventas de bebidas espirituosas cayeron más del 21% interanual en dos semanas consecutivas de diciembre en cadenas de hospitality británicas, según datos de NIQ. Los espirituosos registraron la may",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "distribution_execution"
+        "financial_results"
       ],
       "region": "Mundial"
     },
     {
-      "title": "U.S. Retail Beer Spending Hit an Inflation-Adjusted Record in November",
-      "summary": "El gasto minorista en cerveza en EE.UU. alcanzó un máximo histórico ajustado por inflación en noviembre, con un ritmo anual de $86.9 mil millones (en dólares de 2017). Este dato indica fortaleza en la",
+      "title": "Spain’s Wine Export Volume Falls 12.4% in the First 10 Months of 2026",
+      "summary": "Las exportaciones de vino español cayeron 12,4% en volumen durante los primeros diez meses de 2026, aunque los ingresos se contrajeron menos (-5,9% a €2.28 mil millones), indicando un mix de productos",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "distribution_execution"
+        "financial_results"
       ],
       "region": "Mundial"
     },
     {
-      "title": "RNDC’s Collapse Accelerates Consolidation Among U.S. Beverage Distributors",
-      "summary": "La quiebra de RNDC, principal distribuidor de bebidas en EE.UU., está acelerando la consolidación en el sector de distribución mayorista. Los distribuidores están expandiendo infraestructura para inco",
+      "title": "Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August",
+      "summary": "El comercio mundial de vino a granel cayó 11,6% en volumen en el período hasta agosto, reflejando debilidad en la demanda global de vinos tintos. España mantiene su posición como principal exportador ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "distribution_execution"
+        "financial_results"
       ],
       "region": "Mundial"
     },
     {
-      "title": "The Netherlands Will Raise Its Standard Beer Excise Tax by 2.59% on Jan. 1, 2027",
-      "summary": "Países Bajos incrementará el impuesto especial a la cerveza en 2.59% a partir del 1 de enero de 2027, el primer aumento en tres años. La tasa reducida para cervecerías independientes calificadas tambi",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Japan’s Tax Agency Proposes a 73.2% Increase in Support for Alcoholic Beverage Makers",
-      "summary": "La agencia tributaria japonesa propone un aumento del 73.2% en fondos de apoyo a productores de bebidas alcohólicas para el año fiscal 2027, alcanzando 3.81 mil millones de yenes. Las inversiones se d",
+      "title": "Brazil Delays Its New Tax on Distilled Spirits Until March 1, 2027",
+      "summary": "Brasil postergó la implementación de su nuevo impuesto a bebidas destiladas hasta el 1 de marzo de 2027, permitiendo que productores, importadores y distribuidores continúen bajo las reglas vigentes h",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2518,8 +2506,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Vietnam Will Introduce an 8% Tax on Sugary Soft Drinks",
-      "summary": "Vietnam implementará un impuesto del 8% sobre bebidas gaseosas azucaradas a partir del 1 de enero de 2027, junto con aumentos tributarios en cerveza y destilados. Esta medida regulatoria impactará dir",
+      "title": "Colombia Raises the Value-Added Tax on Most Distilled Spirits From 5% to 19%",
+      "summary": "Colombia incrementó el IVA en destilados del 5% al 19%, con vigencia tras cuatro meses de transición. Se mantiene alícuota reducida del 5% para espíritus artesanales domésticos que cumplan nuevas regu",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2528,17 +2516,28 @@
       "region": "Mundial"
     },
     {
-      "title": "Nigeria’s Counterfeit Alcohol Market Is Valued at 859 Billion Naira, Report Says",
-      "summary": "El mercado de alcohol falsificado en Nigeria alcanza 859 mil millones de naira, impulsado por demanda estacional y precios elevados de bebidas genuinas durante la temporada festiva. Esta situación ref",
+      "title": "Vietnam Will Raise Its Spirits Tax on Jan. 1, Starting Five Years of Increases",
+      "summary": "Vietnam aumentará el impuesto a bebidas espirituosas en 5 puntos porcentuales anuales desde el 1 de enero hasta 2031, afectando tanto productos locales como importados. Esta política fiscal progresiva",
       "companies": [],
       "segments": [
-        "consumer_market_trends"
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombia Enacts Beer Tax Based on Alcohol Content and Container Size",
+      "summary": "Colombia implementará a partir de mayo de 2027 un nuevo impuesto sobre cerveza basado en contenido alcohólico y tamaño de envase, aplicable a marcas domésticas e importadas. La medida incluye exencion",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
       ],
       "region": "Mundial"
     },
     {
       "title": "Food And Beverage Sector Outlook: Rising Production Costs And Picky Customers - BusinessToday Malaysia",
-      "summary": "El sector de alimentos y bebidas enfrenta presiones simultáneas de aumento de costos de producción y consumidores más exigentes en sus preferencias. Esta combinación limita el margen operativo de las ",
+      "summary": "El sector de alimentos y bebidas enfrenta presiones simultáneas de aumento de costos de producción y consumidores más exigentes. Esta dinámica impacta directamente márgenes operativos y requiere innov",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2547,14 +2546,26 @@
       "region": "Mundial"
     },
     {
-      "title": "Argentina’s Wine Export Revenue Rose More Than 20% in November",
-      "summary": "Las exportaciones de vino argentino crecieron más del 20% en noviembre, impulsadas principalmente por envíos atrasados y una débil comparativa interanual (solo 0.6% superior a noviembre 2024). Este de",
-      "companies": [],
+      "title": "Chile’s Concha y Toro Buys Argentina’s Zorzal Wines",
+      "summary": "Concha y Toro, principal productor chileno, adquirió Zorzal Wines, agregando 70 hectares de viñedos en el Valle de Uco, Mendoza. Esta expansión estratégica consolida la presencia del grupo en el segme",
+      "companies": [
+        "Concha y Toro"
+      ],
       "segments": [
-        "consumer_market_trends",
-        "financial_results"
+        "ma_and_strategy"
       ],
       "region": "Mundial"
+    },
+    {
+      "title": "El grupo chileno Concha y Toro compró otra bodega de alta gama en la Argentina - https://www.noticiero9.com.ar/",
+      "summary": "Concha y Toro, principal productor de vinos chileno, adquirió otra bodega de alta gama en Argentina, consolidando su estrategia de expansión en el mercado de vinos premium sudamericano. Esta operación",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
     }
   ]
 }
