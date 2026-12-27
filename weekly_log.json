@@ -2220,7 +2220,7 @@
   "2026-12-27": [
     {
       "title": "Una bodega argentina de alta gama pasa a manos de los chilenos de Concha y Toro",
-      "summary": "Concha y Toro adquirió Zorzal Wines, bodega mendocina de alta gama ubicada en Valle de Uco, consolidando su segunda operación en Argentina tras Trivento. La transacción fortalece la posición del grupo",
+      "summary": "Concha y Toro, holding chileno de bebidas alcohólicas, adquirió Zorzal Wines, bodega mendocina de alta gama, a través de su filial argentina. Esta es su segunda adquisición en el país tras Trivento, c",
       "companies": [
         "Concha y Toro"
       ],
@@ -2231,7 +2231,7 @@
     },
     {
       "title": "La facturación mensual de las exportaciones de vino argentino crece más de un 20% interanual - Vinetur",
-      "summary": "Las exportaciones de vino argentino registran un crecimiento de facturación superior al 20% interanual, evidenciando una recuperación significativa en el desempeño del sector. Este dato es estratégico",
+      "summary": "Las exportaciones de vino argentino registran un crecimiento de facturación superior al 20% interanual, evidenciando recuperación en mercados internacionales. Esta tendencia positiva impacta directame",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2241,7 +2241,7 @@
     },
     {
       "title": "IA ajuda Brasal a recuperar R$ 2 milhões em compras de pontos de venda",
-      "summary": "Brasal Refrigerantes, embotelladora de Coca-Cola en Brasilia, implementó agentes de IA para identificar puntos de venta inactivos y recuperar ventas perdidas. La iniciativa recuperó aproximadamente R$",
+      "summary": "Brasal Refrigerantes, embotelladora de Coca-Cola en Brasilia, implementó agentes de IA para identificar puntos de venta inactivos y automatizar sugerencias de pedidos, recuperando R$ 2 millones en ven",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2253,7 +2253,7 @@
     },
     {
       "title": "Mercado Ads e Johnnie Walker se unem para impulsionar marca de whisky no marketplace",
-      "summary": "Mercado Ads (plataforma de publicidad de Mercado Libre) y Johnnie Walker lanzan campaña conjunta para expandir la presencia del whisky escocés en el e-commerce latinoamericano. La iniciativa integra e",
+      "summary": "Mercado Ads (unidad publicitaria de Mercado Libre) y Johnnie Walker lanzan campaña conjunta para fortalecer la presencia del whisky escocés en el e-commerce latinoamericano. La iniciativa integra la p",
       "companies": [
         "Diageo"
       ],
@@ -2264,8 +2264,18 @@
       "region": "Regional"
     },
     {
+      "title": "Fundador da Coco Leve entra para a Forbes Under 30 após construir negócio de R$ 100 milhões com gelos para drinks",
+      "summary": "Pedro Henrique Lima Silva, cofundador de Coco Leve, fue reconocido por Forbes Under 30 2026 tras construir un negocio de R$ 100 millones en 2025. La empresa controla más del 50% del mercado brasileño ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "San Jorge, más allá de las galletas y agua: asoman nuevas líneas y futura planta",
-      "summary": "Grupo San Jorge, empresa peruana de consumo masivo, expande su portafolio más allá de galletas y agua con nuevas líneas de productos y planes de construcción de planta adicional. El mercado peruano pr",
+      "summary": "Grupo San Jorge, empresa peruana de consumo masivo, amplía su portafolio más allá de galletas y agua con nuevas líneas de productos y planes de expansión con una futura planta. El mercado peruano proy",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2275,7 +2285,7 @@
     },
     {
       "title": "Cia. Müller de Bebidas tem novo CEO; confira outras mudanças",
-      "summary": "Cia. Müller de Bebidas anunció cambio de CEO como parte de movimientos directivos en la industria de bebidas en Brasil. Este cambio en la cúpula estratégica de un jugador relevante en la región tiene ",
+      "summary": "Cia. Müller de Bebidas anunció cambio de CEO, acompañado de movimientos directivos en otras empresas de consumo brasileñas. Este cambio de liderazgo en una empresa de bebidas relevante en la región ma",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2284,8 +2294,20 @@
       "region": "Regional"
     },
     {
+      "title": "Cervezas, aguas y más: la apuesta de CCU Argentina para un consumo que se reinventa - IN Salta",
+      "summary": "CCU Argentina expande su portafolio más allá de cervezas, incorporando aguas y otras categorías de bebidas para adaptarse a nuevos patrones de consumo. Esta diversificación estratégica de uno de los p",
+      "companies": [
+        "CCU",
+        "CCU"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
       "title": "Kweichow Moutai Accounts for More Than Half of Combined Revenue at 19 Listed Chinese Baijiu Producers",
-      "summary": "Kweichow Moutai consolidó su dominio en el mercado chino de baijiu (bebida espirituosa tradicional), generando más del 50% de los ingresos combinados de 19 productores cotizados y 66% de las ganancias",
+      "summary": "Kweichow Moutai concentra más del 50% de los ingresos combinados entre 19 productores cotizados de baijiu chino, alcanzando el 66% de las ganancias netas atribuibles del grupo en los primeros nueve me",
       "companies": [
         "Kweichow Moutai"
       ],
@@ -2295,19 +2317,20 @@
       "region": "Mundial"
     },
     {
-      "title": "SLMG Group Ropes In Coca-Cola Veteran Kayan Sharma To Lead Sales And Commercial Operations - Mena FN",
-      "summary": "SLMG Group contrató a Kayan Sharma, ejecutivo senior de Coca-Cola, para liderar operaciones de ventas y comerciales. Este movimiento refleja la búsqueda de talento especializado en la región MENA, con",
+      "title": "Moutai Unveils a 2027 Plan to Overhaul How It Distributes Baijiu",
+      "summary": "Moutai, el principal productor chino de baijiu, implementará cambios estructurales en su modelo de distribución a partir de 2027. La estrategia vincula comisiones a métricas de desempeño y amplía resp",
       "companies": [
-        "The Coca-Cola Company"
+        "Kweichow Moutai"
       ],
       "segments": [
-        "financial_results"
+        "distribution_execution",
+        "marketing_innovation"
       ],
       "region": "Mundial"
     },
     {
       "title": "Buffalo Trace Bourbon More Than Doubled Its U.S. Shipment Volume From 2021 to 2025",
-      "summary": "Buffalo Trace duplicó sus volúmenes de envío en EE.UU. entre 2021 y 2025, alcanzando 930.000 cajas de nueve litros con un crecimiento anual del 15,5%. El desempeño de la marca contrasta con una contra",
+      "summary": "Buffalo Trace incrementó sus envíos en EE.UU. a 930,000 cajas de 9 litros en 2025, creciendo 15.5% interanual y más que duplicando volúmenes desde 2021, demostrando expansión contra una contracción de",
       "companies": [
         "Sazerac Company"
       ],
@@ -2317,8 +2340,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Spirits Sales Fall More Than 21% at Britain’s Hospitality Chains in Each of Two December Weeks",
-      "summary": "Las ventas de bebidas alcohólicas (spirits) en cadenas de hostelería británicas cayeron más del 21% interanual en dos semanas de diciembre, registrando la mayor contracción entre todas las categorías ",
+      "title": "Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August",
+      "summary": "El comercio global de vino a granel cayó 11,6% en volumen durante el año hasta agosto, afectado por débil demanda de vinos tintos. España mantiene su liderazgo como mayor exportador con aproximadament",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2328,17 +2351,7 @@
     },
     {
       "title": "Spain’s Wine Export Volume Falls 12.4% in the First 10 Months of 2026",
-      "summary": "España registró una caída del 12,4% en volumen de exportaciones de vino durante los primeros 10 meses de 2026, aunque los ingresos bajaron más moderadamente (-5,9% a €2.28 mil millones), indicando un ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August",
-      "summary": "El comercio global de vino a granel cayó 11,6% en volumen durante el año hasta agosto, impulsado por débil demanda de vinos tintos. España mantiene su posición como mayor exportador (casi un tercio de",
+      "summary": "Las exportaciones de vino español cayeron 12.4% en volumen durante los primeros 10 meses de 2026, aunque los ingresos se contrajeron menos (-5.9% a €2.28B) gracias a precios más altos. Este dato refle",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2348,7 +2361,7 @@
     },
     {
       "title": "Colombia Will Raise Its Value-Added Tax on Liquor From 5% to 19% in Late April 2027",
-      "summary": "Colombia incrementará el IVA sobre bebidas alcohólicas de 5% a 19% a finales de abril de 2027, lo que impactará directamente en precios de venta al público. Este aumento ocurre días antes de cambios t",
+      "summary": "Colombia incrementará el IVA en bebidas alcohólicas de 5% a 19% a partir de abril de 2027, con impacto inmediato en precios de licores. Este cambio fiscal coincide con modificaciones tributarias adici",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2357,18 +2370,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Colombia Enacts Beer Tax Based on Alcohol Content and Container Size",
-      "summary": "Colombia implementará a partir del 1 de mayo de 2027 un nuevo impuesto a la cerveza basado en el contenido alcohólico y el tamaño del envase, aplicable a cervecerías nacionales e importadas. La medida",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Brazil Delays Its New Tax on Distilled Spirits Until March 1, 2027",
-      "summary": "Brasil postergó la implementación de su nuevo impuesto a bebidas destiladas hasta el 1 de marzo de 2027, manteniendo las reglas actuales hasta febrero. Productores, importadores y distribuidores opera",
+      "summary": "Brasil aplazó hasta el 1 de marzo de 2027 la implementación de un nuevo impuesto sobre bebidas destiladas, otorgando una prórroga de varios meses para que productores, importadores y distribuidores se",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2378,7 +2381,7 @@
     },
     {
       "title": "Vietnam Will Raise Its Spirits Tax on Jan. 1, Starting Five Years of Increases",
-      "summary": "Vietnam aumentará el impuesto a bebidas alcohólicas en 5 puntos porcentuales anuales desde el 1º de enero, con incrementos programados hasta 2031. Esta política afecta directamente a productores e imp",
+      "summary": "Vietnam aumentará el impuesto a bebidas alcohólicas en 5 puntos porcentuales anuales desde el 1 de enero hasta 2031. Esta política fiscal afecta tanto a productores locales como a importadores, impact",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2388,7 +2391,7 @@
     },
     {
       "title": "Food And Beverage Sector Outlook: Rising Production Costs And Picky Customers - BusinessToday Malaysia",
-      "summary": "El sector de alimentos y bebidas enfrenta presiones simultáneas de aumento de costos de producción y cambios en las preferencias de consumidores. Esta dinámica afecta directamente márgenes operativos ",
+      "summary": "El sector de alimentos y bebidas enfrenta presiones simultáneas de aumento de costos de producción y cambios en preferencias de consumidores más exigentes. Este outlook impacta directamente en márgene",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2398,7 +2401,7 @@
     },
     {
       "title": "Chile’s Concha y Toro Buys Argentina’s Zorzal Wines",
-      "summary": "Concha y Toro, empresa chilena de bebidas alcohólicas, adquirió Zorzal Wines, productora argentina de vinos premium. La operación incluye 70 hectáreas de viñedos en el Valle de Uco, Mendoza, fortaleci",
+      "summary": "Concha y Toro, empresa vitivinícola chilena, adquirió Zorzal Wines en Argentina, incorporando 70 hectáreas de viñedos en el Valle de Uco (Mendoza). La operación fortalece la presencia del grupo en el ",
       "companies": [
         "Concha y Toro"
       ],
@@ -2409,7 +2412,7 @@
     },
     {
       "title": "Final rush to buy cult-favorite PepsiCo soda being discontinued in days: ‘Devastated’ - New York Post",
-      "summary": "PepsiCo descontinúa una bebida con seguidor de culto, generando demanda de última hora entre consumidores. Esta decisión refleja cambios estratégicos en el portafolio de marcas, potencialmente impulsa",
+      "summary": "PepsiCo descontinúa una bebida de marca cult en los próximos días, generando una carrera final de compras entre consumidores. La decisión refleja un portafolio editorial dentro de la estrategia de rac",
       "companies": [
         "PepsiCo"
       ],
@@ -2421,7 +2424,7 @@
     },
     {
       "title": "Concha y Toro compra la bodega argentina de vinos de alta gama Zorzal Wines - Vinetur",
-      "summary": "Concha y Toro, empresa chilena líder en bebidas alcohólicas, adquirió Zorzal Wines, bodega argentina especializada en vinos de alta gama. Esta operación representa una estrategia de expansión territor",
+      "summary": "Concha y Toro, principal productor vínico latinoamericano, adquirió Zorzal Wines, bodega argentina especializada en vinos de alta gama. Esta M&A refuerza la posición del grupo en el mercado de bebidas",
       "companies": [
         "Concha y Toro"
       ],
@@ -2433,7 +2436,7 @@
     },
     {
       "title": "Concha y Toro compra Zorzal Wines y suma otra bodega en Argentina - Impacto Castex",
-      "summary": "Concha y Toro, principal productor vínico chileno, adquiere Zorzal Wines, expandiendo su portafolio en Argentina con una bodega adicional en Castex. Esta M&A refuerza la estrategia de consolidación de",
+      "summary": "Concha y Toro, principal productor vínico chileno, adquiere Zorzal Wines, expandiendo su presencia en Argentina con una nueva bodega. La operación refuerza la estrategia de consolidación regional del ",
       "companies": [
         "Concha y Toro"
       ],
@@ -2444,8 +2447,8 @@
       "region": "Local"
     },
     {
-      "title": "Fans rush to purchase popular PepsiCo soda ahead of discontinuation: 'Liquid gold' - WKRC",
-      "summary": "PepsiCo descontinúa una línea de bebidas gaseosas popular, generando compras de pánico entre consumidores que la consideran un producto de alta demanda. Este movimiento refleja decisiones de racionali",
+      "title": "Fans rush to purchase popular PepsiCo soda ahead of discontinuation: 'Liquid gold' - WXLV",
+      "summary": "PepsiCo descontinúa una bebida de soda popular, generando comportamiento de compra de pánico entre consumidores que la califican como 'oro líquido'. Este evento evidencia la lealtad de marca y la dema",
       "companies": [
         "PepsiCo"
       ],
@@ -2455,8 +2458,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Una bodega argentina de alta gama pasa a manos de los chilenos de Concha y Toro - Clarin.com",
-      "summary": "Concha y Toro, principal productor vinícola chileno, adquirió una bodega argentina de alta gama, consolidando su estrategia de expansión regional en América Latina. Esta operación refuerza la presenci",
+      "title": "El grupo chileno Concha y Toro compró otra bodega de alta gama en la Argentina - https://www.noticiero9.com.ar/",
+      "summary": "Concha y Toro, principal productor de vinos chileno, adquirió otra bodega de alta gama en Argentina, consolidando su estrategia de expansión en el mercado de vinos premium sudamericano. Esta es una op",
       "companies": [
         "Concha y Toro"
       ],
@@ -2467,35 +2470,13 @@
     },
     {
       "title": "Colombia Raises the Value-Added Tax on Most Distilled Spirits From 5% to 19%",
-      "summary": "Colombia incrementó el IVA de bebidas destiladas del 5% al 19%, con vigencia tras cuatro meses de transición. Se mantiene tasa del 5% para destilados artesanales domésticos que cumplan futuras regulac",
+      "summary": "Colombia incrementó el IVA para destilados de 5% a 19%, con efectividad tras cuatro meses de transición. Se mantiene tasa reducida de 5% para bebidas alcohólicas artesanales domésticas que cumplan nor",
       "companies": [],
       "segments": [
         "consumer_market_trends",
         "regulation_tax_policy"
       ],
       "region": "Mundial"
-    },
-    {
-      "title": "El grupo chileno Concha y Toro compró otra bodega de alta gama en la Argentina - https://www.noticiero9.com.ar/",
-      "summary": "Concha y Toro, principal productor de vinos chileno, adquirió otra bodega de alta gama en Argentina, consolidando su estrategia de expansión en el mercado de bebidas premium regional. Esta operación r",
-      "companies": [
-        "Concha y Toro"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "La chilena Concha y Toro compró Zorzal, una bodega mendocina de alta gama - www.examedia.com.ar",
-      "summary": "Concha y Toro, empresa chilena líder en bebidas alcohólicas, adquirió Zorzal, bodega mendocina especializada en vinos de alta gama. La operación representa consolidación de presencia regional en el se",
-      "companies": [
-        "Concha y Toro"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
     }
   ]
 }
