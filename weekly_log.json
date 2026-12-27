@@ -1,355 +1,4 @@
 {
-  "2026-12-19": [
-    {
-      "title": "Gin sin alcohol, la inédita apuesta de destilerías argentinas para salir de la crisis",
-      "summary": "Destilerías argentinas lanzan gin sin alcohol como estrategia de innovación frente a la caída de ventas de bebidas alcohólicas tradicionales. La iniciativa responde a la contracción del consumo y busc",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "La industria de alimentos y bebidas trabajó al 67% de su capacidad instalada en octubre - https://diariolapluma.com.ar/",
-      "summary": "La industria de alimentos y bebidas operó a 67% de su capacidad instalada en octubre, reflejando un nivel de utilización significativamente por debajo del óptimo. Este indicador sugiere capacidad ocio",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Cencosud reinauguró Makro GIGA San Martín, segunda tienda del nuevo formato mayorista",
-      "summary": "Cencosud reinauguró Makro GIGA San Martín, segunda tienda del formato mayorista renovado, con 1.500 m² y 1.000 productos adicionales. La estrategia apunta a fortalecer la presencia en el canal mayoris",
-      "companies": [],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
-      "title": "Irmãos da Pod protagonizam disputa no Shark Tank Brasil",
-      "summary": "Los fundadores de Pod, una foodtech de bebidas funcionales con sede en Santa Catarina, Brasil, rechazaron una oferta de R$ 4 millones por el 33% de la empresa en Shark Tank Brasil. La decisión refleja",
-      "companies": [
-        "Walmart"
-      ],
-      "segments": [
-        "alternative_ingredients",
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Backus invertirá US$ 425 millones en Perú: ¿a qué destinará los recursos?",
-      "summary": "Backus anunciará inversión de US$ 425 millones en Perú en los próximos cinco años, destinada a ampliar capacidad productiva, modernizar operaciones y fortalecer la cadena de valor, con énfasis en prod",
-      "companies": [
-        "Backus"
-      ],
-      "segments": [
-        "ma_and_strategy",
-        "marketing_innovation"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Miller High Life quiere que regales cerveza en Navidad, ¿qué ofrece además del six-pack?",
-      "summary": "Miller High Life lanzó 'The Beer Card', un innovador formato de regalo navideño con diseño de tarjeta que incluye un código QR para acceder a beneficios variables, posicionándose como alternativa prem",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Heineken y Mercado Libre convierten bares de CDMX en puntos de recolección de paquetes con cerveza de cortesía",
-      "summary": "Heineken y Mercado Libre lanzan Social Pick-Up en CDMX, un modelo innovador que convierte bares en puntos de retiro de compras online, ofreciendo cerveza de cortesía como incentivo. La iniciativa comb",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Bimbo, Coca-Cola y Nestlé reformulan sus productos y abren un nuevo negocio para los proveedores de ingredientes",
-      "summary": "Grandes jugadores de la industria (Bimbo, Coca-Cola, PepsiCo, Nestlé) están reformulando productos para reducir azúcar y eliminar colorantes artificiales, generando oportunidad de negocio para proveed",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Así Coca-Cola Zero Zero presenta una nueva imagen y plataforma para conectar con más consumidores",
-      "summary": "Coca-Cola Zero Zero rediseña su imagen y plataforma de comunicación para ampliar su base de consumidores. España es mercado estratégico, representando el 44% del volumen global de esta variedad tras 1",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Smirnoff, marca de US$ 3 bilhões, amplia portfólio no Brasil de olho no crescimento do consumo - Times Brasil | CNBC",
-      "summary": "Smirnoff, marca valorizada en US$ 3 mil millones, expande su portfólio en Brasil apuntando al crecimiento del consumo local. La estrategia de diversificación de productos responde a la demanda crecien",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "New beverage launches: The Macallan, Rémy Martin and Coca-Cola",
-      "summary": "La industria de bebidas está aceleando lanzamientos de nuevos productos alineados con preferencias cambiantes: bebidas funcionales con vitaminas y minerales para consumidores health-conscious, opcione",
-      "companies": [
-        "The Coca-Cola Company",
-        "Remy Cointreau"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Tilray to Acquire Carlsberg’s Canadian Beer Biz for $69M",
-      "summary": "Tilray Brands adquiere las operaciones canadienses de Carlsberg Group por $100M CAD (~$69M USD), consolidando su posición en la bebida alcohólica. Esta integración fortalece el portafolio de cervezas ",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Wuliangye Reports a 35% Rise in Sales at Its Official Online Stores",
-      "summary": "Wuliangye, principal destilería de baijiu chino, reportó un incremento del 35% en ventas a través de sus tiendas online oficiales, con un 22% más de puntos de venta realizando pedidos. Este dato demue",
-      "companies": [
-        "Wuliangye"
-      ],
-      "segments": [
-        "distribution_execution",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola Europacific Partners set to take over Coca-Cola bottling rights in Finland and Denmark | FoodBev Media",
-      "summary": "Coca-Cola Europacific Partners (CCEP) firmó una carta de intención no vinculante con The Coca-Cola Company para asumir los derechos de embotellamiento en Finlandia y Dinamarca, incluyendo Groenlandia ",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "How Olipop’s New CEO Plans to Scale Without Losing Its Identity",
-      "summary": "Olipop designó un nuevo CEO con un proceso de selección exhaustivo que incluye inmersión profunda en la cultura fundacional de la empresa. La transición de liderazgo en esta marca de bebidas funcional",
-      "companies": [
-        "Olipop"
-      ],
-      "segments": [
-        "company_news"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "BTIG initiates coverage of Monster Beverage at Buy, sets price target at $53 - TradingView",
-      "summary": "BTIG inició cobertura sobre Monster Beverage con recomendación de compra y precio objetivo de $53. Esta señal de analista relevante sobre un competidor global clave en bebidas energéticas refleja conf",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Carlsberg India IPO booked 1.48 times by Day 2, NIIs lead demand; Should you bet on the beer major’s issue - The Economic Times",
-      "summary": "Carlsberg India lanzó una IPO que alcanzó 1.48 veces de suscripción al segundo día, con fuerte demanda de inversores institucionales no residentes (NIIs). Este movimiento representa la entrada de Carl",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Concha y Toro Will Move Its Entire New York Wine Portfolio to New York Wine & Spirits - Vinetur",
-      "summary": "Concha y Toro trasladará su cartera completa de vinos en Nueva York a New York Wine & Spirits, cambiando su estructura de distribución en uno de los mercados más importantes de EE.UU. Este movimiento ",
-      "companies": [
-        "Concha y Toro"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monin CEO Philippe Bergerault on growth and the future of flavour",
-      "summary": "Philippe Bergerault, CEO de Monin EMEA, comanda la expansión estratégica del fabricante de jarabes y saborizantes en Europa, Oriente Medio y África. Con 25 años en la empresa, Bergerault lideró operac",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Beyond Founder Ethan Brown Steps Down as CEO Amid Turnaround Efforts",
-      "summary": "Ethan Brown, fundador de Beyond Meat, dejó su cargo de CEO mientras la empresa intenta revertir años de caída en ventas y reposicionarse en el mercado de alimentos y bebidas. Este cambio de liderazgo ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Non-Alc Bevs Decelerate Over Thanksgiving as Bad Weather Hurt Sales",
-      "summary": "Las bebidas sin alcohol desaceleraron su crecimiento en las dos semanas previas a Thanksgiving (hasta el 28 de noviembre) según datos de NielsenIQ analizados por Goldman Sachs, con el mal tiempo como ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Argentina’s Wine Export Revenue Rises 20.2% in November",
-      "summary": "Las exportaciones de vino argentino crecieron 20.2% en noviembre de 2026, con EE.UU. como principal mercado dinamizador. Este desempeño acumulado en los primeros 11 meses del año posiciona a Argentina",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Spirits Sales Fell More Than 21% in Britain’s Directly Managed Pubs and Bars for Two Straight Weeks",
-      "summary": "Las ventas de bebidas alcohólicas (spirits) cayeron más del 21% en pubs y bares gestionados directamente en Reino Unido durante dos semanas consecutivas de fin de año, reflejando una contracción del 3",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Tilray expands Carlsberg partnership with Canadian business acquisition | FoodBev Media",
-      "summary": "Tilray Brands adquiere el negocio canadiense de Carlsberg por CAD 121 millones (USD 83,7 M), expandiendo su alianza estratégica con el cervecero danés hacia Canadá y EE.UU. La operación incluye Carlsb",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Brewdog owner to acquire Carlsberg’s Canadian business – The Brewers Journal",
-      "summary": "Tilray Brands (propietaria de BrewDog desde inicio 2026) adquirirá el negocio canadiense de Carlsberg Group, incluyendo operaciones de manufactura en Ontario, las marcas locales Laker y Waterloo, y un",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "ma_and_strategy",
-        "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Monster Beverage stock gets Buy rating, $53 price target from BTIG - Investing.com",
-      "summary": "BTIG otorgó una recomendación de Compra a Monster Beverage con un precio objetivo de $53, reflejando confianza en la valoración y perspectivas de la empresa. Esta posición de los analistas es relevant",
-      "companies": [
-        "Monster Beverage"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Large beer and cannabis company plans to buy Carlsberg Canada’s Kitchener brewery - CTV News",
-      "summary": "Un conglomerado cervecero-cannabico planea adquirir la cervecería de Carlsberg Canada en Kitchener, estrategia que refleja consolidación en el mercado canadiense y la convergencia entre bebidas alcohó",
-      "companies": [
-        "Carlsberg Group"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Harpoon’s Low Key Lets the Light In as Mid-Strength Beer Competition Heats Up",
-      "summary": "Harpoon Brewery lanzó Low Key, una cerveza lager clara de media intensidad en envases de vidrio transparente de 12 oz, reflejando la intensificación de la competencia en el segmento mid-strength. El l",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Concha y Toro cambiará de distribuidor en el estado de Nueva York ante el cierre previsto de Empire Merchants - Vinetur",
-      "summary": "Concha y Toro, principal productora de vinos chilenos, reorganiza su estrategia de distribución en Nueva York al cerrar Empire Merchants, su distribuidor actual. Este cambio es crítico para mantener p",
-      "companies": [
-        "Concha y Toro"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "When Topo Chico Went Off Shelf, Other Brands Made Their Move",
-      "summary": "Topo Chico, marca premium líder de agua mineral con gas, experimentó una salida del mercado en 2024, generando una oportunidad para competidores en la categoría de agua mineral gasificada. Este evento",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "supply_chain_commodities"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Coca-Cola Europacific Partners to take over Denmark, Finland bottling rights - Food Business Middle East & Africa",
-      "summary": "Coca-Cola Europacific Partners (CCEP) asume los derechos de embotellado en Dinamarca y Finlandia, consolidando su control operativo en la región nórdica. Esta integración vertical de CCEP expande su f",
-      "companies": [
-        "The Coca-Cola Company",
-        "Coca-Cola Europacific Partners"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Mundial"
-    }
-  ],
   "2026-12-20": [
     {
       "title": "Gin sin alcohol, la inédita apuesta de destilerías argentinas para salir de la crisis",
@@ -2559,6 +2208,287 @@
     {
       "title": "El grupo chileno Concha y Toro compró otra bodega de alta gama en la Argentina - https://www.noticiero9.com.ar/",
       "summary": "Concha y Toro, principal productor de vinos chileno, adquirió otra bodega de alta gama en Argentina, consolidando su estrategia de expansión en el mercado de vinos premium sudamericano. Esta operación",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    }
+  ],
+  "2026-12-27": [
+    {
+      "title": "Una bodega argentina de alta gama pasa a manos de los chilenos de Concha y Toro",
+      "summary": "Concha y Toro adquirió Zorzal Wines, bodega mendocina de alta gama ubicada en Valle de Uco, consolidando su segunda operación en Argentina tras Trivento. La transacción fortalece la posición del grupo",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "La facturación mensual de las exportaciones de vino argentino crece más de un 20% interanual - Vinetur",
+      "summary": "Las exportaciones de vino argentino registran un crecimiento de facturación superior al 20% interanual, evidenciando una recuperación significativa en el desempeño del sector. Este dato es estratégico",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "IA ajuda Brasal a recuperar R$ 2 milhões em compras de pontos de venda",
+      "summary": "Brasal Refrigerantes, embotelladora de Coca-Cola en Brasilia, implementó agentes de IA para identificar puntos de venta inactivos y recuperar ventas perdidas. La iniciativa recuperó aproximadamente R$",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Mercado Ads e Johnnie Walker se unem para impulsionar marca de whisky no marketplace",
+      "summary": "Mercado Ads (plataforma de publicidad de Mercado Libre) y Johnnie Walker lanzan campaña conjunta para expandir la presencia del whisky escocés en el e-commerce latinoamericano. La iniciativa integra e",
+      "companies": [
+        "Diageo"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "San Jorge, más allá de las galletas y agua: asoman nuevas líneas y futura planta",
+      "summary": "Grupo San Jorge, empresa peruana de consumo masivo, expande su portafolio más allá de galletas y agua con nuevas líneas de productos y planes de construcción de planta adicional. El mercado peruano pr",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Cia. Müller de Bebidas tem novo CEO; confira outras mudanças",
+      "summary": "Cia. Müller de Bebidas anunció cambio de CEO como parte de movimientos directivos en la industria de bebidas en Brasil. Este cambio en la cúpula estratégica de un jugador relevante en la región tiene ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Kweichow Moutai Accounts for More Than Half of Combined Revenue at 19 Listed Chinese Baijiu Producers",
+      "summary": "Kweichow Moutai consolidó su dominio en el mercado chino de baijiu (bebida espirituosa tradicional), generando más del 50% de los ingresos combinados de 19 productores cotizados y 66% de las ganancias",
+      "companies": [
+        "Kweichow Moutai"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "SLMG Group Ropes In Coca-Cola Veteran Kayan Sharma To Lead Sales And Commercial Operations - Mena FN",
+      "summary": "SLMG Group contrató a Kayan Sharma, ejecutivo senior de Coca-Cola, para liderar operaciones de ventas y comerciales. Este movimiento refleja la búsqueda de talento especializado en la región MENA, con",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Buffalo Trace Bourbon More Than Doubled Its U.S. Shipment Volume From 2021 to 2025",
+      "summary": "Buffalo Trace duplicó sus volúmenes de envío en EE.UU. entre 2021 y 2025, alcanzando 930.000 cajas de nueve litros con un crecimiento anual del 15,5%. El desempeño de la marca contrasta con una contra",
+      "companies": [
+        "Sazerac Company"
+      ],
+      "segments": [
+        "company_news"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Spirits Sales Fall More Than 21% at Britain’s Hospitality Chains in Each of Two December Weeks",
+      "summary": "Las ventas de bebidas alcohólicas (spirits) en cadenas de hostelería británicas cayeron más del 21% interanual en dos semanas de diciembre, registrando la mayor contracción entre todas las categorías ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Spain’s Wine Export Volume Falls 12.4% in the First 10 Months of 2026",
+      "summary": "España registró una caída del 12,4% en volumen de exportaciones de vino durante los primeros 10 meses de 2026, aunque los ingresos bajaron más moderadamente (-5,9% a €2.28 mil millones), indicando un ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Global Bulk Wine Trade Fell 11.6% by Volume in the Year Through August",
+      "summary": "El comercio global de vino a granel cayó 11,6% en volumen durante el año hasta agosto, impulsado por débil demanda de vinos tintos. España mantiene su posición como mayor exportador (casi un tercio de",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombia Will Raise Its Value-Added Tax on Liquor From 5% to 19% in Late April 2027",
+      "summary": "Colombia incrementará el IVA sobre bebidas alcohólicas de 5% a 19% a finales de abril de 2027, lo que impactará directamente en precios de venta al público. Este aumento ocurre días antes de cambios t",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Colombia Enacts Beer Tax Based on Alcohol Content and Container Size",
+      "summary": "Colombia implementará a partir del 1 de mayo de 2027 un nuevo impuesto a la cerveza basado en el contenido alcohólico y el tamaño del envase, aplicable a cervecerías nacionales e importadas. La medida",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Brazil Delays Its New Tax on Distilled Spirits Until March 1, 2027",
+      "summary": "Brasil postergó la implementación de su nuevo impuesto a bebidas destiladas hasta el 1 de marzo de 2027, manteniendo las reglas actuales hasta febrero. Productores, importadores y distribuidores opera",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Vietnam Will Raise Its Spirits Tax on Jan. 1, Starting Five Years of Increases",
+      "summary": "Vietnam aumentará el impuesto a bebidas alcohólicas en 5 puntos porcentuales anuales desde el 1º de enero, con incrementos programados hasta 2031. Esta política afecta directamente a productores e imp",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Food And Beverage Sector Outlook: Rising Production Costs And Picky Customers - BusinessToday Malaysia",
+      "summary": "El sector de alimentos y bebidas enfrenta presiones simultáneas de aumento de costos de producción y cambios en las preferencias de consumidores. Esta dinámica afecta directamente márgenes operativos ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Chile’s Concha y Toro Buys Argentina’s Zorzal Wines",
+      "summary": "Concha y Toro, empresa chilena de bebidas alcohólicas, adquirió Zorzal Wines, productora argentina de vinos premium. La operación incluye 70 hectáreas de viñedos en el Valle de Uco, Mendoza, fortaleci",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Final rush to buy cult-favorite PepsiCo soda being discontinued in days: ‘Devastated’ - New York Post",
+      "summary": "PepsiCo descontinúa una bebida con seguidor de culto, generando demanda de última hora entre consumidores. Esta decisión refleja cambios estratégicos en el portafolio de marcas, potencialmente impulsa",
+      "companies": [
+        "PepsiCo"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Concha y Toro compra la bodega argentina de vinos de alta gama Zorzal Wines - Vinetur",
+      "summary": "Concha y Toro, empresa chilena líder en bebidas alcohólicas, adquirió Zorzal Wines, bodega argentina especializada en vinos de alta gama. Esta operación representa una estrategia de expansión territor",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Concha y Toro compra Zorzal Wines y suma otra bodega en Argentina - Impacto Castex",
+      "summary": "Concha y Toro, principal productor vínico chileno, adquiere Zorzal Wines, expandiendo su portafolio en Argentina con una bodega adicional en Castex. Esta M&A refuerza la estrategia de consolidación de",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Local"
+    },
+    {
+      "title": "Fans rush to purchase popular PepsiCo soda ahead of discontinuation: 'Liquid gold' - WKRC",
+      "summary": "PepsiCo descontinúa una línea de bebidas gaseosas popular, generando compras de pánico entre consumidores que la consideran un producto de alta demanda. Este movimiento refleja decisiones de racionali",
+      "companies": [
+        "PepsiCo"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Una bodega argentina de alta gama pasa a manos de los chilenos de Concha y Toro - Clarin.com",
+      "summary": "Concha y Toro, principal productor vinícola chileno, adquirió una bodega argentina de alta gama, consolidando su estrategia de expansión regional en América Latina. Esta operación refuerza la presenci",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Colombia Raises the Value-Added Tax on Most Distilled Spirits From 5% to 19%",
+      "summary": "Colombia incrementó el IVA de bebidas destiladas del 5% al 19%, con vigencia tras cuatro meses de transición. Se mantiene tasa del 5% para destilados artesanales domésticos que cumplan futuras regulac",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "El grupo chileno Concha y Toro compró otra bodega de alta gama en la Argentina - https://www.noticiero9.com.ar/",
+      "summary": "Concha y Toro, principal productor de vinos chileno, adquirió otra bodega de alta gama en Argentina, consolidando su estrategia de expansión en el mercado de bebidas premium regional. Esta operación r",
+      "companies": [
+        "Concha y Toro"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "La chilena Concha y Toro compró Zorzal, una bodega mendocina de alta gama - www.examedia.com.ar",
+      "summary": "Concha y Toro, empresa chilena líder en bebidas alcohólicas, adquirió Zorzal, bodega mendocina especializada en vinos de alta gama. La operación representa consolidación de presencia regional en el se",
       "companies": [
         "Concha y Toro"
       ],
