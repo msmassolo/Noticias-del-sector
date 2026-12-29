@@ -2287,18 +2287,8 @@
   ],
   "2026-12-29": [
     {
-      "title": "El consumo masivo siguió en caída en noviembre: retrocedió 6,7% anual y los kioscos fueron los más golpeados",
-      "summary": "El consumo masivo en Argentina registró una contracción del 6,7% en volumen durante octubre-noviembre 2026, con bebidas como principal factor de caída según NielsenIQ. La retracción afectó todos los c",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Local"
-    },
-    {
       "title": "Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían el año en rojo",
-      "summary": "Las ventas en supermercados argentinos cayeron 2,2% interanual en octubre, acumulando diez meses consecutivos de retracción, aunque mostraron una leve recuperación de 0,6% respecto a septiembre (prime",
+      "summary": "Las ventas en supermercados argentinos cayeron 2,2% en octubre interanual, acumulando diez meses consecutivos de retracción, pero mostraron la primera recuperación mensual desde mayo (+0,6% vs. septie",
       "companies": [],
       "segments": [
         "distribution_execution",
@@ -2308,7 +2298,7 @@
     },
     {
       "title": "Las ventas en los mayoristas cayeron 4,9% en octubre y volviÃ³ a caer el empleo",
-      "summary": "Las ventas en autoservicios mayoristas cayeron 4,9% interanual en octubre, con contracción de 0,7% respecto a septiembre, acumulando tres meses consecutivos de baja. El sector registra caída acumulada",
+      "summary": "Las ventas en autoservicios mayoristas cayeron 4,9% interanual en octubre y 0,7% respecto a septiembre, registrando tres meses consecutivos de contracción con acumulado negativo de 2,7% en lo que va d",
       "companies": [],
       "segments": [
         "distribution_execution",
@@ -2317,18 +2307,18 @@
       "region": "Local"
     },
     {
-      "title": "Las ventas en supermercados repuntaron en octubre, pero acumulan diez meses de caída interanual",
-      "summary": "Las ventas en supermercados argentinos repuntaron en octubre tras cuatro meses de caída consecutiva, registrando un crecimiento de 0.6% desestacionalizado versus septiembre. Sin embargo, acumulan diez",
+      "title": "Datos Nielsen de Goldman Sachs muestran resultados mixtos en bebidas carbonatadas en Europa - Investing.com España",
+      "summary": "Goldman Sachs divulgó datos Nielsen sobre el desempeño heterogéneo del segmento de bebidas carbonatadas en Europa, indicando dinámicas variadas por región y marca. Este análisis es crítico para empres",
       "companies": [],
       "segments": [
-        "distribution_execution",
+        "consumer_market_trends",
         "financial_results"
       ],
       "region": "Local"
     },
     {
       "title": "Impuesto saludable no frena consumo de bebidas azucaradas en Colombia - Food News Latam",
-      "summary": "Colombia mantiene elevado consumo de bebidas azucaradas a pesar de la implementación de impuestos saludables, indicando que esta medida regulatoria no ha logrado el efecto disuasivo esperado. El halla",
+      "summary": "Colombia implementó un impuesto a bebidas azucaradas (impuesto saludable) pero los datos muestran que no logró reducir el consumo de este segmento. Este resultado es estratégico para operadores en la ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2338,7 +2328,7 @@
     },
     {
       "title": "Pernod Ricard monitora de perto situação em Cuba após ataques dos EUA",
-      "summary": "Pernod Ricard monitorea activamente la situación en Cuba tras ataques militares estadounidenses, donde opera una joint venture de producción de ron cubano desde los años 90. La inestabilidad política ",
+      "summary": "Pernod Ricard monitorea la situación en Cuba tras ataques militares estadounidenses que impactaron infraestructura en La Habana. El grupo francés opera una joint venture de producción de ron cubano co",
       "companies": [
         "Diageo",
         "Pernod Ricard"
@@ -2361,39 +2351,47 @@
       "region": "Regional"
     },
     {
-      "title": "Walmart ya puede entregar productos en menos de tres horas al 96% de los hogares de Estados Unidos: así aprovecha sus más de 5,000 tiendas y clubes",
-      "summary": "Walmart ha alcanzado capacidad de entrega en menos de 3 horas al 96% de hogares estadounidenses integrando sus 5,000+ tiendas como centros de distribución. Este modelo de omnicanalidad representa una ",
-      "companies": [
-        "Walmart"
-      ],
-      "segments": [
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Starbucks bets on licensing for growth: 68% of its coffee shops worldwide already operate under this model",
-      "summary": "Starbucks acelera su estrategia de licenciamiento internacional, con el 68% de sus cafeterías operando ya bajo este modelo. El CEO Brian Niccol identifica el negocio internacional como motor clave de ",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Maíz, plástico e inteligencia artificial, ¿cómo decide AMMI dónde invertir?",
-      "summary": "AMMI, holding de empresas de empaques e insumos, posee tres operativas con raíces en la industria de bebidas: PLIHSA (tapas corona en Honduras, ex-cerveceras globales), PTM (cajas y tarimas en México,",
+      "summary": "AMMI, holding que agrupa empresas de packaging y materiales para la industria de bebidas, opera tres compañías con trayectoria ligada a cerveceras globales: PLIHSA (tapas corona en Honduras), PTM (caj",
       "companies": [],
       "segments": [
         "consumer_market_trends",
         "ma_and_strategy"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Ventas de bebidas vegetales crecen 20% en Brasil y abren paso a nuevos usos culinarios - Food News Latam",
+      "summary": "Las ventas de bebidas vegetales en Brasil experimentaron un crecimiento del 20%, expandiendo su potencial más allá del consumo directo hacia aplicaciones culinarias. Este movimiento refleja una adopci",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Sector de bebidas gaseosas de Venezuela trabaja al 20% de su capacidad y puede abastecer el mercado - Food News Latam",
+      "summary": "El sector de bebidas gaseosas en Venezuela opera a solo 20% de su capacidad productiva, reflejando una situación crítica en la industria regional. Esta contracción severa indica colapso de infraestruc",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Regional"
+    },
+    {
+      "title": "Vino peruano es demandado en Francia: país europeo concentra el 71% de sus exportaciones",
+      "summary": "Perú incrementó exportaciones de vino y bebidas espirituosas un 5% interanual (US$ 14,7M en 10 meses de 2026), con Francia concentrando el 71% de las ventas internacionales. El crecimiento se sustenta",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends"
       ],
       "region": "Regional"
     },
     {
       "title": "Zacks Industry Outlook Highlights Anheuser-Busch InBev, Diageo, Constellation Brands, Brown-Forman and The Boston Beer Company - Yahoo Finance",
-      "summary": "Zacks Investment Research destaca a cinco gigantes globales de bebidas alcohólicas (AB InBev, Diageo, Constellation Brands, Brown-Forman y Boston Beer Company) en su análisis sectorial. Este tipo de o",
+      "summary": "Zacks Industry Outlook destaca a cinco gigantes globales del sector de bebidas alcohólicas: AB InBev, Diageo, Constellation Brands, Brown-Forman y Boston Beer Company. Este análisis de outlook de la i",
       "companies": [
         "AB InBev",
         "Boston Beer Company",
@@ -2407,7 +2405,7 @@
     },
     {
       "title": "RTD Moves From Carbliss, Dô Asian Cocktails, and More",
-      "summary": "Carbliss profundiza su penetración en mercados existentes mientras nuevas marcas de vodka seltzer ingresan al retail. E. & J. Gallo realignó su estrategia de distribución de High Noon hacia nuevos can",
+      "summary": "Movimientos estratégicos en el segmento RTD (Ready-to-Drink): Carbliss expande su presencia territorial, entra un nuevo vodka seltzer en retail, y Gallo realiza cambios en la distribución de High Noon",
       "companies": [
         "E. & J. Gallo Winery"
       ],
@@ -2417,30 +2415,8 @@
       "region": "Mundial"
     },
     {
-      "title": "China’s Baijiu Giants Expand Direct Sales Through Apps and Online Stores",
-      "summary": "Los gigantes chinos de baijiu, encabezados por Wuliangye, están expandiendo canales de venta directa a través de aplicaciones móviles y tiendas en línea con modelo de membresía. Esta estrategia preser",
-      "companies": [
-        "Wuliangye"
-      ],
-      "segments": [
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Orphan Barrel Latverian Cask",
-      "summary": "Diageo lanzó Orphan Barrel Latverian Cask, un whiskey estadounidense de edición única vinculado al estreno de 'Avengers: Doomsday' de Marvel Studios. Es el primer Light Whiskey americano de la marca O",
-      "companies": [
-        "Diageo"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Coca-Cola India's fizz fades as profit falls to Rs 524 crore, revenue slips to Rs 4,877 crore - The Economic Times",
-      "summary": "Coca-Cola India reportó caída significativa de rentabilidad con ganancias de Rs 524 crores y facturación de Rs 4,877 crores, reflejando deterioro operativo en un mercado clave de Asia. Este desempeño ",
+      "summary": "Coca-Cola India reportó una caída significativa en resultados: ingresos descendieron a 4.877 mil millones de rupias y ganancias se contrajeron a 524 mil millones de rupias. Este desempeño débil en un ",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2451,7 +2427,7 @@
     },
     {
       "title": "CPG Week: Why PepsiCo Is Weighing A CEO Change?",
-      "summary": "PepsiCo enfrenta posibles cambios en su liderazgo ejecutivo, con el directorio evaluando un relevo en la posición de CEO para el próximo año. Este movimiento es estratégico para la industria de bebida",
+      "summary": "El directorio de PepsiCo estaría evaluando un cambio de CEO para el próximo año, según reportes recientes. Este movimiento de gobernanza en uno de los principales competidores globales de bebidas y al",
       "companies": [
         "PepsiCo"
       ],
@@ -2462,7 +2438,7 @@
     },
     {
       "title": "Coca-Cola, PepsiCo, Monster, and More Are Discontinuing Popular Drinks - NewsBreak: Local News & Alerts",
-      "summary": "Grandes jugadores como Coca-Cola, PepsiCo y Monster están discontinuando bebidas populares, señalando cambios estratégicos en sus portfolios. Esta decisión refleja reposicionamiento hacia categorías d",
+      "summary": "Coca-Cola, PepsiCo y Monster discontinúan marcas populares de bebidas, señalando cambios estratégicos en sus portafolios. Esta reconfiguración refleja ajustes en la demanda del consumidor y posible re",
       "companies": [
         "The Coca-Cola Company",
         "PepsiCo"
@@ -2474,7 +2450,7 @@
     },
     {
       "title": "Fevertree Drinks (LSE:FEVR) Eases On The FTSE AIM All-Share Ahead Of The Reopening, With Beverage Products and Distribution On The Agenda - Kalkine Media",
-      "summary": "Fevertree Drinks, cotizada en LSE, presenta movimientos en su valuación bursátil con enfoque en estrategia de productos de bebidas y distribución. La empresa, líder en mixer premium, mantiene en agend",
+      "summary": "Fevertree Drinks, empresa cotizada en LSE especializada en bebidas premium (tónics y mixers), mostró movimiento en mercado con focus en productos de bebidas y estrategia de distribución. La noticia se",
       "companies": [
         "Fevertree Drinks"
       ],
@@ -2485,8 +2461,18 @@
       "region": "Mundial"
     },
     {
+      "title": "U.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas",
+      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 11.2% en la semana previa a Navidad, registrando la mayor contracción año a año entre las principales categorías alcohólicas según datos de Circana. Est",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "January set to be bumper month for no-and-low sales – The Brewers Journal",
-      "summary": "Se proyecta que enero registre un consumo récord de cerveza sin y baja alcohol en Reino Unido, con casi 20 millones de pintas según datos de la BBPA. La categoría alcohol-free experimenta crecimiento ",
+      "summary": "Se proyecta un crecimiento significativo en consumo de cervezas sin y bajas en alcohol en enero en Reino Unido, con casi 20 millones de pintas esperadas. La categoría no-and-low, impulsada por cambios",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2496,7 +2482,7 @@
     },
     {
       "title": "Shanghai Disney Resort Announces Expanded Partnership with PepsiCo China and KSF Beverages - Daps Magic",
-      "summary": "PepsiCo China y KSF Beverages expandieron su asociación con Shanghai Disney Resort, consolidando la presencia de bebidas PepsiCo en uno de los mayores parques temáticos de Asia. La alianza refuerza la",
+      "summary": "PepsiCo China y KSF Beverages expandieron su asociación con Shanghai Disney Resort, ampliando la presencia de bebidas en uno de los mayores parques temáticos de Asia. Este acuerdo refuerza la posición",
       "companies": [
         "PepsiCo"
       ],
@@ -2507,7 +2493,7 @@
     },
     {
       "title": "Constellation Brands Must Prove Its Beer Share Gains Can Survive A Shipment Hangover - Finviz",
-      "summary": "Constellation Brands enfrenta presión para demostrar que sus ganancias de participación de mercado en cerveza pueden sostenerse más allá de efectos de inventario temporales. El desafío radica en mante",
+      "summary": "Constellation Brands enfrenta el desafío de sostener sus ganancias de participación en el mercado de cervezas tras un período de exceso de envíos que generó un efecto temporal de demanda. El fabricant",
       "companies": [
         "Constellation Brands"
       ],
@@ -2518,7 +2504,7 @@
     },
     {
       "title": "Dreher to Distribute Guinness and Diageo Spirits in Hungary - BBJ - Budapest Business Journal",
-      "summary": "Dreher asumirá la distribución de Guinness y spirits de Diageo en Hungría, expandiendo su portafolio más allá de cerveza. Este acuerdo refuerza la posición de Dreher como distribuidor integral de bebi",
+      "summary": "Dreher asumió la distribución de Guinness y spirits de Diageo en Hungría, expandiendo su portafolio de marcas premium. Esta alianza fortalece la presencia de Diageo en Europa Central mediante un distr",
       "companies": [
         "Diageo"
       ],
@@ -2529,7 +2515,7 @@
     },
     {
       "title": "How Constellation Brands (NYSE:STZ) Slid on the S&P 500 as the Beer Maker Lagged Staples - kalkine.com",
-      "summary": "Constellation Brands (STZ), principal cervecero estadounidense y propietario de marcas líderes como Corona y Modelo, registró un desempeño rezagado en el S&P 500 en comparación con el sector de produc",
+      "summary": "Constellation Brands, el mayor productor de cerveza en EE.UU. y propietario de marcas líderes como Corona y Modelo, registró un desempeño rezagado respecto del S&P 500 y el sector de bienes de consumo",
       "companies": [
         "Constellation Brands"
       ],
@@ -2539,28 +2525,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Nonalcoholic Beer Revenue Rose 61.0% at South Korea’s 7-Eleven Stores Before Christmas",
-      "summary": "Las ventas de cerveza sin alcohol en tiendas 7-Eleven de Corea del Sur crecieron 61% en el período navideño (1-23 de diciembre), significativamente por encima del crecimiento de cerveza convencional (",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Sales of Italy’s Classic-Method Sparkling Wines Rise 14% by Volume in Italian Supermarkets",
-      "summary": "Las ventas de vinos espumantes italianos de método clásico crecieron 14% en volumen en supermercados italianos entre enero y septiembre, con un incremento de gasto del 9,6% a pesar de que el gasto tot",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "Distribution: Moves From Carbliss, Dô Asian Cocktails, and More",
-      "summary": "Carbliss profundiza su penetración en territorios existentes mientras nuevas marcas de vodka seltzer ingresan al retail. Gallo realizó cambios en la logística de distribución de High Noon mediante la ",
+      "summary": "Carbliss profundiza su penetración en territorios existentes mientras nuevas marcas de vodka seltzer ingresan al retail. E. & J. Gallo realizó cambios operacionales en la distribución de High Noon, re",
       "companies": [
         "E. & J. Gallo Winery"
       ],
@@ -2570,8 +2536,8 @@
       "region": "Mundial"
     },
     {
-      "title": "The cola wars get costlier for Coca-Cola India as FY26 profit falls 14.73% to ₹524 crore. Here's why - Fortune India",
-      "summary": "Coca-Cola India reportó una caída de 14,73% en ganancias para FY26, llegando a ₹524 crore, reflejando la intensificación de la competencia en el mercado de colas indio. Esta contracción de rentabilida",
+      "title": "Coca-Cola India's FY26 profit falls 14.73% to ₹524 cr, revenue slips 3.28% to ₹4,877 cr - Upstox",
+      "summary": "Coca-Cola India experimentó una contracción significativa en FY26 con caída de ingresos de 3.28% a ₹4,877 cr y reducción de ganancias de 14.73% a ₹524 cr. La caída de rentabilidad supera la contracció",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2581,8 +2547,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Coca-Cola India's FY26 profit falls 14.73% to ₹524 cr, revenue slips 3.28% - Business Standard",
-      "summary": "Coca-Cola India reportó caída de ganancia neta del 14,73% a ₹524 crores en FY26, con ingresos en retracción del 3,28%. Este desempeño refleja presiones en el mercado indio, uno de los mercados estraté",
+      "title": "The cola wars get costlier for Coca-Cola India as FY26 profit falls 14.73% to ₹524 crore. Here's why - Fortune India",
+      "summary": "Coca-Cola India reportó caída de ganancia de 14,73% en FY26 a ₹524 crore, impactada por intensas guerras competitivas en el mercado de colas. Este deterioro de rentabilidad en uno de los mercados clav",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2593,7 +2559,7 @@
     },
     {
       "title": "Minas Gerais Has Yet to Decide Whether to Extend Its Beer Tax Surcharge Into 2027",
-      "summary": "El estado brasileño de Minas Gerais debe decidir antes del 31 de diciembre si extiende un gravamen adicional del 2% sobre la cerveza sin alcohol, que vencería de lo contrario. La medida ya fue aprobad",
+      "summary": "El estado de Minas Gerais (Brasil) enfrenta una decisión crítica sobre extender un recargo fiscal de 2 puntos porcentuales aplicado a cerveza sin alcohol, que vence el 31 de diciembre a menos que se f",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2602,12 +2568,12 @@
       "region": "Mundial"
     },
     {
-      "title": "Ritual Zero Proof Margarita, G&T, and Spritz",
-      "summary": "Ritual Zero Proof lanza tres cócteles listos para beber (RTD) sin alcohol en latas: Margarita, G&T y Spritz, marcando su entrada al segmento de bebidas enlatadas. Los productos aprovechan la base de d",
+      "title": "Alcohol-Free Drinks Can Serve as Ads for Alcohol Brands, a Spanish Analysis Says",
+      "summary": "Un análisis de la Universidad de León revela que bebidas sin alcohol con logos y packaging compartidos actúan como herramientas de publicidad indirecta para marcas alcohólicas en mercados donde la pub",
       "companies": [],
       "segments": [
         "consumer_market_trends",
-        "product_innovation"
+        "non_alcoholic_beverages"
       ],
       "region": "Mundial"
     }
