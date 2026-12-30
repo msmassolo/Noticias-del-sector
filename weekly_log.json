@@ -2136,7 +2136,7 @@
   "2026-12-30": [
     {
       "title": "Las bodegas argentinas almacenan vino suficiente para cubrir casi 15 meses de ventas - Vinetur",
-      "summary": "Las bodegas argentinas acumulan stocks equivalentes a 15 meses de ventas, reflejando un desbalance crítico entre oferta y demanda. Esta sobrecapacidad de inventario presiona márgenes y genera riesgo d",
+      "summary": "Las bodegas argentinas mantienen inventarios que cubren casi 15 meses de ventas, reflejando una situación de sobreacopio en el sector vitivinícola. Este nivel de stocks elevados indica debilidad en la",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2145,8 +2145,18 @@
       "region": "Local"
     },
     {
+      "title": "Las bebidas sin alcohol ganan terreno en bares y boliches argentinos mientras cae el consumo masivo - LA17",
+      "summary": "El mercado de bebidas sin alcohol experimenta crecimiento en canales on-premise (bares y boliches) en Argentina, contrario a la tendencia de caída en consumo masivo. Este fenómeno representa un cambio",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "distribution_execution"
+      ],
+      "region": "Local"
+    },
+    {
       "title": "Oxígeno para el supermercado más complicado: vende su marca propia y alquila la sucursal estrella",
-      "summary": "Supermercados Toledo vende su participación del 50% en Primer Precio S.A. (marca propia compartida con Cooperativa Obrera) a esta última por USD 350.000, permitiendo que la cooperativa adquiera la tot",
+      "summary": "Supermercados Toledo vende su participación del 50% en Primer Precio S.A. (marca propia compartida con Cooperativa Obrera) a esta última por USD 350.000, permitiendo que Cooperativa Obrera controle co",
       "companies": [],
       "segments": [
         "distribution_execution",
@@ -2155,18 +2165,8 @@
       "region": "Local"
     },
     {
-      "title": "Impuesto saludable no frena consumo de bebidas azucaradas en Colombia - Food News Latam",
-      "summary": "Colombia implementó un impuesto a bebidas azucaradas que no logró reducir su consumo, desafiando la efectividad de esta medida regulatoria común en Latinoamérica. Este hallazgo es crítico para empresa",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Local"
-    },
-    {
       "title": "Mientras Sam’s Club impulsa las ventas comparables de Walmart en México, en China abre 12 clubes en un año y acelera su crecimiento",
-      "summary": "Walmart reporta que Sam's Club es el principal impulsor del crecimiento de ventas comparables en México durante Q3 2026, mientras simultáneamente acelera expansión en China con la apertura de 12 clube",
+      "summary": "Walmart reporta que Sam's Club lidera el crecimiento de ventas comparables en México en Q3 2026, mientras acelera expansión agresiva en China con apertura de 12 nuevos clubes en el último año. Esta es",
       "companies": [
         "Walmart"
       ],
@@ -2176,20 +2176,20 @@
       "region": "Regional"
     },
     {
-      "title": "Heineken conclui compra de controle de empresa dona de Praya, Mamba Water e Baer Mate",
-      "summary": "Heineken completó la adquisición de Better Drinks, empresa brasileña dueña de marcas como Praya, Mamba Water y Baer Mate, por aproximadamente R$ 400 millones. La operación refuerza la estrategia de di",
+      "title": "Heineken conclui compra da dona da Baer Matte por cerca de R$ 400 milhões",
+      "summary": "Heineken completó la adquisición del control de Better Drinks, empresa brasileña propietaria de las marcas Praya, Mamba Water y Baer Mate, por aproximadamente R$ 400 millones. Esta operación marca la ",
       "companies": [
         "Heineken"
       ],
       "segments": [
-        "ma_and_strategy",
-        "marketing_innovation"
+        "consumer_market_trends",
+        "ma_and_strategy"
       ],
       "region": "Regional"
     },
     {
       "title": "Coca-Cola FEMSA fortalece producción en Uruguay con inversión clave - Food News Latam",
-      "summary": "Coca-Cola FEMSA realiza una inversión estratégica para fortalecer su capacidad productiva en Uruguay, consolidando su presencia en un mercado clave del Cono Sur. Esta iniciativa refleja la apuesta del",
+      "summary": "Coca-Cola FEMSA realiza inversión estratégica en capacidad productiva en Uruguay, reforzando su posicionamiento en la región. Esta iniciativa refleja la estrategia de FEMSA de consolidar operaciones e",
       "companies": [
         "The Coca-Cola Company",
         "Coca-Cola FEMSA"
@@ -2201,7 +2201,7 @@
     },
     {
       "title": "Walmart, Rappi y Chedraui dominan las compras de supermercado por internet en México",
-      "summary": "Walmart, Rappi y Chedraui lideran el e-commerce de supermercados en México, consolidando un mercado donde la competencia trasciende el factor precio. Este fenómeno es crítico para bebidas, categoría d",
+      "summary": "Walmart, Rappi y Chedraui lideran el comercio electrónico de supermercados en México, consolidando una tendencia de compra online donde el precio deja de ser el único diferenciador. Este fenómeno impa",
       "companies": [
         "Walmart"
       ],
@@ -2212,7 +2212,7 @@
     },
     {
       "title": "Zacks Industry Outlook Highlights Anheuser-Busch InBev, Diageo, Constellation Brands, Brown-Forman and The Boston Beer Company - Yahoo Finance",
-      "summary": "Zacks Investment Research destaca análisis de tendencias en la industria de bebidas alcohólicas, enfocándose en cinco actores clave: AB InBev (cerveza global), Diageo (spirits), Constellation Brands (",
+      "summary": "Zacks Industry Outlook destaca a cinco jugadores globales clave en bebidas alcohólicas: AB InBev, Diageo, Constellation Brands, Brown-Forman y Boston Beer Company. Este análisis sectorial proporciona ",
       "companies": [
         "AB InBev",
         "Boston Beer Company",
@@ -2226,7 +2226,7 @@
     },
     {
       "title": "Coca-Cola India Profit Drops 14.7 Per Cent As Beverage Demand Slows - Retail News Asia",
-      "summary": "Coca-Cola India reportó una caída de ganancia del 14,7% debido a la desaceleración en la demanda de bebidas en el mercado indio. Este comportamiento refleja presiones de consumo en mercados emergentes",
+      "summary": "Coca-Cola India reportó una caída de ganancia del 14.7% debido a desaceleración en la demanda de bebidas. Este resultado es indicativo de presiones en mercados emergentes clave y contracción del consu",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2237,20 +2237,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Can PepsiCo Revive North American Beverage Sales Amid Weak Demand? - Yahoo Finance",
-      "summary": "PepsiCo enfrenta debilidad en la demanda de bebidas en Norteamérica, su mercado más importante, lo que impacta directamente en sus ingresos y estrategia de crecimiento regional. La empresa debe implem",
-      "companies": [
-        "PepsiCo"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "financial_results"
-      ],
-      "region": "Mundial"
-    },
-    {
       "title": "New Beverages: GORGIE Debuts Alix Earle Collab; Fable, Lazarus Pivot From Hemp",
-      "summary": "GORGIE lanza colaboración con la influenciadora Alix Earle, mientras marcas como Fable y Lazarus reposicionan sus portfolios alejándose del segmento hemp. Estos movimientos reflejan la estrategia de d",
+      "summary": "GORGIE lanza una colaboración con la influencer Alix Earle, mientras que marcas como Fable y Lazarus reorientan sus estrategias alejándose del segmento de bebidas con cáñamo. Estos movimientos refleja",
       "companies": [
         "Arizona Beverages"
       ],
@@ -2260,11 +2248,10 @@
       "region": "Mundial"
     },
     {
-      "title": "Coca-Cola, PepsiCo, Monster, and More Are Discontinuing Popular Drinks - NewsBreak: Local News & Alerts",
-      "summary": "Coca-Cola, PepsiCo y Monster están discontinuando bebidas populares, reflejando cambios estratégicos en sus portfolios. Esta decisión indica recalibraciones en la demanda de consumidores y posible ree",
+      "title": "S.Pellegrino, Ferrari celebrate connection with limited pack release",
+      "summary": "S.Pellegrino y Ferrari lanzaron un packaging limitado en co-branding que amplía su alianza estratégica existente con Scuderia Ferrari. Esta iniciativa refuerza el posicionamiento premium de S.Pellegri",
       "companies": [
-        "The Coca-Cola Company",
-        "PepsiCo"
+        "Nestle Waters"
       ],
       "segments": [
         "consumer_market_trends"
@@ -2273,7 +2260,7 @@
     },
     {
       "title": "New beverage launches: Buzzed Beans, Cook’s Champagne, SOFTY and more",
-      "summary": "La industria de bebidas anticipa lanzamientos estratégicos para 2027 con énfasis en funcionalidad y premiumización. Los estrenos incluyen vinos espumantes sin alcohol, cócteles innovadores (espresso m",
+      "summary": "La industria de bebidas se prepara para 2027 con lanzamientos que incluyen vinos espumantes sin alcohol, martinis de espresso innovadores, refrescos funcionales y cafés funcionales. La funcionalidad e",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2283,7 +2270,7 @@
     },
     {
       "title": "Can Coca-Cola Capitalize on Rising Demand for Sugar-Free Drinks? - The Globe and Mail",
-      "summary": "Coca-Cola enfrenta una oportunidad estratégica en el segmento de bebidas sin azúcar, donde crece la demanda global impulsada por cambios en preferencias de consumo y regulaciones sobre azúcares. El po",
+      "summary": "Coca-Cola enfrenta una oportunidad estratégica en el segmento de bebidas sin azúcar, donde la demanda crece debido a preocupaciones de salud del consumidor. Este movimiento es crítico para la compañía",
       "companies": [
         "The Coca-Cola Company"
       ],
@@ -2294,8 +2281,8 @@
       "region": "Mundial"
     },
     {
-      "title": "U.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas",
-      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 11,2% interanual en la semana previa a Navidad, registrando la contracción más pronunciada entre todas las categorías alcohólicas según datos de Circana",
+      "title": "SipScale Opens Beta to Help Independent Beverage Brands Plan Sales, Price Deals and Track State Compliance",
+      "summary": "SipScale lanzó una plataforma beta que permite a marcas independientes de bebidas (alcohólicas y no alcohólicas) planificar ventas, optimizar márgenes de negociación y rastrear cumplimiento normativo ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2304,19 +2291,18 @@
       "region": "Mundial"
     },
     {
-      "title": "How Constellation Brands (NYSE:STZ) Slid on the S&P 500 as the Beer Maker Lagged Staples - kalkine.com",
-      "summary": "Constellation Brands (STZ), principal cervecero estadounidense y propietario de marcas como Corona y Modelo, registró un desempeño inferior al S&P 500 y al sector de productos básicos. Este rezago en ",
-      "companies": [
-        "Constellation Brands"
-      ],
+      "title": "U.S. Retail Wine Sales Fell 11.2% in the Week Before Christmas",
+      "summary": "Las ventas minoristas de vino en EE.UU. cayeron 11,2% interanual en la semana previa a Navidad, registrando la mayor contracción entre categorías alcohólicas principales según datos de Circana. Este d",
+      "companies": [],
       "segments": [
-        "consumer_market_trends"
+        "consumer_market_trends",
+        "distribution_execution"
       ],
       "region": "Mundial"
     },
     {
       "title": "Dreher to Distribute Guinness and Diageo Spirits in Hungary - BBJ - Budapest Business Journal",
-      "summary": "Dreher asumirá la distribución de Guinness y bebidas espirituosas de Diageo en Hungría, expandiendo su portafolio más allá de cerveza. Este acuerdo refuerza la posición de Dreher como distribuidor mul",
+      "summary": "Dreher asumió la distribución de Guinness y bebidas espirituosas de Diageo en Hungría, expandiendo su portafolio más allá de cerveza. Este movimiento refuerza la posición de Dreher como distribuidor i",
       "companies": [
         "Diageo"
       ],
@@ -2326,8 +2312,19 @@
       "region": "Mundial"
     },
     {
+      "title": "How Constellation Brands (NYSE:STZ) Slid on the S&P 500 as the Beer Maker Lagged Staples - kalkine.com",
+      "summary": "Constellation Brands (STZ), principal fabricante de cerveza con operaciones en Argentina, mostró bajo desempeño en el S&P 500 en comparación con el sector de bienes de consumo básico. El rezago de la ",
+      "companies": [
+        "Constellation Brands"
+      ],
+      "segments": [
+        "consumer_market_trends"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "Brewbound Live 2026 Recap: How Beer Can Win Consumers’ Dollars and Attention",
-      "summary": "NIQ presentó análisis de comportamiento del consumidor de bebidas alcohólicas para 2027, anticipando impactos de Dry January, inflación y presión en el poder adquisitivo. El evento Brewbound Live reun",
+      "summary": "Análisis de comportamiento del consumidor de bebidas alcohólicas para 2027 presentado en Brewbound Live por NIQ. La conferencia aborda cómo fenómenos como Dry January, inflación y presión en el poder ",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2336,30 +2333,19 @@
       "region": "Mundial"
     },
     {
-      "title": "Carlsberg and Sapporo partner to expand beer operations in Southeast Asia and Hong Kong - FoodTechBiz",
-      "summary": "Carlsberg y Sapporo formalizaron una alianza estratégica para expandir operaciones cerveceras en el Sudeste Asiático y Hong Kong. Esta asociación entre dos grandes productores permite multiplicar pres",
+      "title": "From Zepto to Coca-Cola: 2027 Could Test How Much India’s Consumer Brands Are Really Worth - Open Magazine",
+      "summary": "India enfrenta un punto de inflexión en 2027 que reevaluará el valor real de sus marcas de consumo masivo, incluyendo actores como Zepto y Coca-Cola. El artículo analiza cómo las presiones regulatoria",
       "companies": [
-        "Carlsberg Group"
+        "The Coca-Cola Company"
       ],
       "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Döhler, Danone, and Innocent Drinks collaborate to boost Egyptian strawberry farmers' livelihoods - FoodTechBiz",
-      "summary": "Döhler, Danone e Innocent Drinks establecen una colaboración en Egipto para mejorar las condiciones de vida de productores de fresa. La iniciativa aborda la cadena de suministro de materia prima críti",
-      "companies": [
-        "Danone"
-      ],
-      "segments": [
-        "consumer_market_trends"
+        "company_news"
       ],
       "region": "Mundial"
     },
     {
       "title": "John Lee Hooker Legacy Spirits Makes Costco Debut With Award-Winning Boogie Chillen Bourbon - azcentral.com and The Arizona Republic",
-      "summary": "John Lee Hooker Legacy Spirits lanza su bourbon Boogie Chillen en Costco, expandiendo su distribución a través de uno de los mayores retailers de Norteamérica. Este movimiento representa un hito estra",
+      "summary": "John Lee Hooker Legacy Spirits lanza su bourbon Boogie Chillen en Costco, ampliando su distribución a un canal minorista masivo de alto volumen. Este movimiento estratégico de distribución en una cade",
       "companies": [
         "Arizona Beverages",
         "Costco"
@@ -2371,7 +2357,7 @@
     },
     {
       "title": "GORGIE, Alix Earle collab on latest limited-edition release",
-      "summary": "GORGIE lanzó Kiwi Lime, un sabor limitado en colaboración con la influencer y empresaria Alix Earle, quien se convirtió en inversora de la marca en 2025 y participó activamente en la co-creación del p",
+      "summary": "GORGIE lanzó Kiwi Lime, un sabor limitado en colaboración con la influencer Alix Earle, quien se convirtió en inversora de la marca en 2025 y participó activamente en el desarrollo del producto y dise",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2380,35 +2366,47 @@
       "region": "Mundial"
     },
     {
-      "title": "Robôs chegam aos salões de padarias, cafés e restaurantes para driblar falta de mão de obra e fim da escala 6x1",
-      "summary": "Establecimientos de food & beverage en Brasil adoptan robots de servicio para optimizar operaciones en salón, transportando bebidas y bandejas mientras personal se dedica a atención al cliente. La tec",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Heineken assume controle da Better Drinks, dona de Praya e Mamba Water, por cerca de R$ 400 milhões - BPMoney",
-      "summary": "Heineken adquirió el control de Better Drinks (propietaria de las marcas Praya y Mamba Water) por aproximadamente R$ 400 millones. Esta operación refuerza la estrategia de diversificación del gigante ",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "consumer_market_trends"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Poland Will Raise Its Excise Tax on Spirits by 20.47% on Jan. 1",
-      "summary": "Polonia aumentará el impuesto específico (excise tax) sobre bebidas espirituosas un 20,47% a partir del 1 de enero. Una botella de vodka de 500 ml a 40% de alcohol podría incrementar su precio en 4,23",
+      "summary": "Polonia incrementará el impuesto especial sobre bebidas alcohólicas (spirits) un 20,47% a partir del 1 de enero, lo que podría aumentar el precio minorista de una botella de vodka de medio litro en ap",
       "companies": [],
       "segments": [
         "consumer_market_trends",
         "regulation_tax_policy"
       ],
       "region": "Mundial"
+    },
+    {
+      "title": "Germany Will Raise Its Tax on Distilled Spirits by 20% on Jan. 1",
+      "summary": "Alemania incrementará los impuestos a bebidas destiladas en un 20% a partir del 1 de enero, lo que podría aumentar el precio de una botella de vodka estándar aproximadamente €0,87. Esta medida fiscal ",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Coca-Cola India’s FY26 net profit falls 14.7 per cent to Rs 524 crore as revenue slips - Goa Chronicle",
+      "summary": "Coca-Cola India reportó una caída del 14,7% en ganancias netas para FY26, alcanzando Rs 524 crore, con contracción simultánea de ingresos. Este desempeño en el mercado indio, uno de los más dinámicos ",
+      "companies": [
+        "The Coca-Cola Company"
+      ],
+      "segments": [
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Heineken conclui compra da Better Drinks com investimento de R$ 400 milhões - InvestNews",
+      "summary": "Heineken completó la adquisición de Better Drinks con una inversión de R$ 400 millones (aproximadamente USD 80-85 millones). Esta operación refleja la estrategia global del grupo de expandir su portaf",
+      "companies": [
+        "Heineken"
+      ],
+      "segments": [
+        "consumer_market_trends",
+        "ma_and_strategy"
+      ],
+      "region": "Regional"
     }
   ]
 }
