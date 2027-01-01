@@ -2141,18 +2141,6 @@
   ],
   "2027-01-01": [
     {
-      "title": "Lanzamiento: Coca-Cola amplía su portafolio para 2027",
-      "summary": "Noticias de marketing, publicidad, medios, redes sociales, mercadotecnia, empresas, marcas, inteligencia artificial, retail",
-      "companies": [
-        "The Coca-Cola Company"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "product_innovation"
-      ],
-      "region": "Regional"
-    },
-    {
       "title": "Mais ricos do mundo ampliam fortuna pelo quarto ano consecutivo em 2026",
       "summary": "As 500 pessoas mais abastadas acrescentaram coletivamente US$ 617 bilhões às suas fortunas este ano",
       "companies": [
@@ -2172,16 +2160,6 @@
       ],
       "segments": [
         "company_news"
-      ],
-      "region": "Regional"
-    },
-    {
-      "title": "Inflación no olvida al año viejo: Supermercados buscan ‘salvar’ los precios de las cenas",
-      "summary": "Las cenas de año viejo serán 17 por ciento más caras respecto a 2025.",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "distribution_execution"
       ],
       "region": "Regional"
     },
@@ -2245,7 +2223,7 @@
     },
     {
       "title": "Constellation Brands Q3 Earnings Preview: Beer Growth & Costs in Focus - TradingView",
-      "summary": "Constellation Brands Q3 Earnings Preview: Beer Growth & Costs in Focus TradingView",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "companies": [
         "Constellation Brands"
       ],
@@ -2300,18 +2278,6 @@
       "segments": [
         "consumer_market_trends",
         "packaging_sustainability"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "Heineken Invests R$400 Million to Acquire Better Drinks in Brazil - International Business Times",
-      "summary": "Heineken Invests R$400 Million to Acquire Better Drinks in Brazil International Business Times",
-      "companies": [
-        "Heineken"
-      ],
-      "segments": [
-        "consumer_market_trends",
-        "ma_and_strategy"
       ],
       "region": "Mundial"
     },
@@ -2379,8 +2345,8 @@
       "region": "Mundial"
     },
     {
-      "title": "Italian Sparkling Wine Sales Rose to Nearly 1.04 Billion Bottles in 2026",
-      "summary": "Sales climbed 3.8% from 2025, with about seven in 10 bottles destined for foreign markets, according to Unione Italiana Vini",
+      "title": "Nonalcoholic Wine Is Germany’s Only Growing Wine Segment",
+      "summary": "A wine economist puts its share at about 2% of still wine sales and 7% of sparkling wine sales",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2389,8 +2355,18 @@
       "region": "Mundial"
     },
     {
-      "title": "Nonalcoholic Wine Is Germany’s Only Growing Wine Segment",
-      "summary": "A wine economist puts its share at about 2% of still wine sales and 7% of sparkling wine sales",
+      "title": "Piedmont’s Wine Exports Rose 7.4% in the First Nine Months of 2026",
+      "summary": "Overseas wine sales reached nearly €875 million, putting Piedmont back in second place among Italy’s wine-exporting regions",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "financial_results"
+      ],
+      "region": "Mundial"
+    },
+    {
+      "title": "Italian Sparkling Wine Sales Rose to Nearly 1.04 Billion Bottles in 2026",
+      "summary": "Sales climbed 3.8% from 2025, with about seven in 10 bottles destined for foreign markets, according to Unione Italiana Vini",
       "companies": [],
       "segments": [
         "consumer_market_trends",
@@ -2460,10 +2436,10 @@
       "region": "Mundial"
     },
     {
-      "title": "Form 4 National Beverage Corp: Joseph G. Caporella (Director, President) For: 29 December - Investing.com India",
+      "title": "Dr Pepper Is Turning the Classic Ice Cream Float Into a Permanent Soda Flavor - Parade Magazine",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "companies": [
-        "National Beverage Corp"
+        "Keurig Dr Pepper"
       ],
       "segments": [
         "consumer_market_trends"
@@ -2471,10 +2447,10 @@
       "region": "Mundial"
     },
     {
-      "title": "Dr Pepper Is Turning the Classic Ice Cream Float Into a Permanent Soda Flavor - Parade Magazine",
+      "title": "Form 4 National Beverage Corp: Joseph G. Caporella (Director, President) For: 29 December - Investing.com Nigeria",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "companies": [
-        "Keurig Dr Pepper"
+        "National Beverage Corp"
       ],
       "segments": [
         "consumer_market_trends"
@@ -2502,6 +2478,16 @@
       "region": "Mundial"
     },
     {
+      "title": "India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1",
+      "summary": "British exporters will face a 6.1% basic duty on gin and several other spirits, with higher levies on some whiskies",
+      "companies": [],
+      "segments": [
+        "consumer_market_trends",
+        "regulation_tax_policy"
+      ],
+      "region": "Mundial"
+    },
+    {
       "title": "India Cuts Its Basic Tariff on Qualifying New Zealand Wine to 15% From 20%",
       "summary": "The cut took effect Jan. 1 under the trade pact, but a separate agricultural levy remains at 50% or 75%, depending on the wine’s import value",
       "companies": [],
@@ -2514,16 +2500,6 @@
     {
       "title": "India Rolls Out a Second Round of Tariff Cuts on British Spirits",
       "summary": "The cuts also cover qualifying British beer, with rates varying by customs classification under the trade pact",
-      "companies": [],
-      "segments": [
-        "consumer_market_trends",
-        "regulation_tax_policy"
-      ],
-      "region": "Mundial"
-    },
-    {
-      "title": "India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1",
-      "summary": "British exporters will face a 6.1% basic duty on gin and several other spirits, with higher levies on some whiskies",
       "companies": [],
       "segments": [
         "consumer_market_trends",
